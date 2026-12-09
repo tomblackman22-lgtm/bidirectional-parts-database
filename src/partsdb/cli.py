@@ -136,6 +136,57 @@ def cmd_marks(args: argparse.Namespace) -> int:
     return 0
 
 
+def _print_lookup(r: dict) -> None:
+    p = r["part"]
+    print(f"{p['brand']} {p['number']} ({p['kind']}): {p['part_type']}"
+          + (f", side {p['side']}" if p["side"] else ""))  # fmt: skip
+    print(f"  Direction: {r['direction']}")
+    for t in r.get("traced_oem", []):
+        print(f"  Traces to OEM {t['key']} in {t['hops']} hop(s): {' > '.join(t['trail'])}")
+    print(f"  Fits {len(r['vehicles'])} vehicle(s):")
+    for v in r["vehicles"]:
+        via = f"  (via {v['via']})" if "via" in v else ""
+        print(f"    {v['make']} {v['model']} {v['years']}, engine {v['engine']}{via}")
+    print(f"  Equivalent parts: {len(r['equivalents'])}")
+    for e in r["equivalents"]:
+        print(f"    {e['key']} ({e['kind']}): {' > '.join(e['trail'])}")
+    for c in r["conflicts"]:
+        print(f"  CONFLICT between {c['oem'][0]} and {c['oem'][1]}: {'; '.join(c['why'])}")
+        for t in c["trails"]:
+            print(f"    {' > '.join(t)}")
+    for o in r["other_links"]:
+        print(f"  Not passed on: {o['from']} > {o['to']} {o['status']} ({o['reason']})")
+
+
+def cmd_lookup(args: argparse.Namespace) -> int:
+    from partsdb.config import load_config, repo_path
+    from partsdb.database import connect
+    from partsdb.lookup import build_index, find, lookup
+    from partsdb.validator import Settings, decide
+
+    con = connect(repo_path(f"out/{args.seed}/parts.sqlite"))
+    index = build_index(con, decide(con, Settings.from_config(load_config())))
+    keys = find(index, args.number, args.brand)
+    if not keys:
+        print(f"No part numbered {args.number!r}" + (f" from {args.brand}" if args.brand else ""))
+        return 1
+    if len(keys) > 1:
+        print(f"{len(keys)} brands use this number; showing each.")
+    for k in keys:
+        _print_lookup(lookup(index, k))
+    return 0
+
+
+def cmd_roundtrip(args: argparse.Namespace) -> int:
+    from partsdb.evaluate import run_roundtrip
+
+    r = run_roundtrip()
+    print("Wrote results/lookup/")
+    print(json.dumps({k: r[k] for k in ("validator", "verdict", "summary", "conflicts",
+                                        "parts_in_conflict")}, indent=2))  # fmt: skip
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -157,8 +208,15 @@ def main(argv: list[str] | None = None) -> int:
     mk.add_argument("--stage", action="append", choices=["trial", "main"])
     marks = sub.add_parser("marks", help="Phase 4: compare the owner's marks with the truth")
     marks.add_argument("stage", choices=["trial", "main"])
+    lk = sub.add_parser("lookup", help="Phase 5: look up a part number in both directions")
+    lk.add_argument("number")
+    lk.add_argument("--brand")
+    lk.add_argument("--seed", type=int, default=101, help="which built world (default 101)")
+    sub.add_parser("roundtrip", help="Phase 5: H3 round trip and conflicts on held-out seeds")
     args = ap.parse_args(argv)
     commands = {
+        "lookup": cmd_lookup,
+        "roundtrip": cmd_roundtrip,
         "marks": cmd_marks,
         "marking": cmd_marking,
         "heldout": cmd_heldout,
