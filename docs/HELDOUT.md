@@ -122,5 +122,24 @@ These are ideas for a later version, recorded in [IDEAS.md](IDEAS.md), not chang
 
 `partsdb marking` writes `eval/marking/trial.html` (five links) and `eval/marking/main.html`
 (30 links), drawn from the held-out seeds, stratified by the validator's status, which the
-page does not show. The sample is in `eval/marking/selection.json`. Results are added here
-once the owner has marked them.
+page does not show. The sample is in `eval/marking/selection.json`. `partsdb marks <trial|main>` compares
+the owner's marks with the validator and the truth.
+
+**Trial (five links).** The owner marked all 5 links not trustworthy. All 5 are right
+links in the truth. The validator accepted 2, left 1 unvalidated and rejected 2: it agreed
+with the truth on
+40.0%<!-- src: results/heldout/marks_trial.json#validator_agrees_with_truth pct --> of
+them, and the owner on
+0.0%<!-- src: results/heldout/marks_trial.json#owner_agrees_with_truth pct -->. On each
+card the evidence disagreed somewhere. Three disagreements came from the story 7 and 8
+suppliers, one was a 2 mm size gap, and on one the cited part had no sizes. Seen one link at
+a time, a supplier-wide convention looks exactly like a bad link. The owner also judged
+more strictly than the validator: a 2 mm gap that the validator allows was not trusted.
+
+The owner's comment after the trial: attributes should carry more of the weight. The
+attributes that decide fit vary by part type, and more of them matching should mean more
+confidence. A match against the OEM part counts for more than a match against another
+aftermarket part. These ideas are recorded in [IDEAS.md](IDEAS.md). The owner decided not
+to build a second validator ([DECISIONS.md](DECISIONS.md)).
+
+**Main (30 links).** Added once marked.
