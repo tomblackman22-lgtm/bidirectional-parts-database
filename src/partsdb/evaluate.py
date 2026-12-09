@@ -748,6 +748,7 @@ def run_roundtrip(out_dir: Path | None = None) -> dict:
         for form, decisions in (("validated", validated), ("all_claims", trusted)):
             index = build_index(con, decisions)
             literal = passes = strict = 0
+            fails = {"reaches no OEM part": 0, "reaches only OEM parts outside its group": 0}
             for p in judged:
                 reached = traced_oem(index, p)
                 literal += all(p in traced_by(index, o) for o in reached)
@@ -755,10 +756,14 @@ def run_roundtrip(out_dir: Path | None = None) -> dict:
                 ok = any(o in true and p in traced_by(index, o) for o in reached)
                 passes += ok
                 strict += ok and set(reached) <= true
+                if not ok:
+                    fails["reaches no OEM part" if not reached
+                          else "reaches only OEM parts outside its group"] += 1  # fmt: skip
             n = len(judged)
             seed_result[form] = {"round_trip": round(passes / n, 4),
                                  "strict_round_trip": round(strict / n, 4),
-                                 "literal_round_trip": round(literal / n, 4)}  # fmt: skip
+                                 "literal_round_trip": round(literal / n, 4),
+                                 "failures": fails}  # fmt: skip
             if form == "validated":
                 in_conflict = 0
                 for p in parts:
@@ -773,6 +778,10 @@ def run_roundtrip(out_dir: Path | None = None) -> dict:
                             "same_true_group": group.get(c["oem"][0]) == group.get(c["oem"][1]),
                         })  # fmt: skip
                 seed_result["parts_in_conflict"] = in_conflict
+            else:
+                seed_result["parts_in_conflict_all_claims"] = sum(
+                    bool(conflicts(index, traced_oem(index, p))) for p in parts
+                )
         seed_result["judged_parts"] = len(judged)
         per_seed[str(seed)] = seed_result
         con.close()
@@ -800,6 +809,9 @@ def run_roundtrip(out_dir: Path | None = None) -> dict:
         },
         "conflicts": len(conflict_rows),
         "parts_in_conflict": spread([per_seed[s]["parts_in_conflict"] for s in per_seed]),
+        "parts_in_conflict_all_claims": spread(
+            [per_seed[s]["parts_in_conflict_all_claims"] for s in per_seed]
+        ),
         "per_seed": per_seed,
     }
     (out_dir / "summary.json").write_bytes(
