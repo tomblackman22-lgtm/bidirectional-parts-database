@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Results: bidirectional parts database (fictional data)</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+<nav aria-label="Pages"><a href="index.html">Lookup</a> <a href="results.html" aria-current="page">Results</a></nav>
+<p class="notice" role="note"><strong>All data on this site is fictional.</strong> Every make, model, brand and part number is invented. None is a real product.</p>
+<h1>Can fitment be passed safely along a chain of part-number links?</h1>
+</header>
+<main>
+<p>Results on five held-out seeds of the fictional catalogue, which the validator never saw
+while it was being built. Each figure is the mean over the five seeds, with the range.</p>
+
+<section aria-labelledby="h1-h">
+<h2 id="h1-h">H1: errors rise with chain length <span class="verdict">Supported</span></h2>
+<p>With every supplier claim trusted, the share of derived fitments that are wrong rises with
+the number of links between a part and the OEM part. It rises faster than compounding the
+one-link error rate would predict.</p>
+<figure>
+<svg viewBox="0 0 420 300" role="img" aria-labelledby="chart-title chart-desc" class="chart">
+<title id="chart-title">Wrong fitments by chain length, every claim trusted</title>
+<desc id="chart-desc">Bars for the measured wrong share at one, two, and three or more links, with the range over five held-out seeds; outlined bars for what compounding the one-link rate would predict. The table below gives every value.</desc>
+<line x1="36" x2="412" y1="256.0" y2="256.0" class="grid"/>
+<text x="30" y="261.0" class="tick" text-anchor="end">0</text>
+<line x1="36" x2="412" y1="184.0" y2="184.0" class="grid"/>
+<text x="30" y="189.0" class="tick" text-anchor="end">20</text>
+<line x1="36" x2="412" y1="112.0" y2="112.0" class="grid"/>
+<text x="30" y="117.0" class="tick" text-anchor="end">40</text>
+<line x1="36" x2="412" y1="40.0" y2="40.0" class="grid"/>
+<text x="30" y="45.0" class="tick" text-anchor="end">60</text>
+<rect x="78.7" y="229.9" width="40" height="26.1" rx="4" class="bar"><title>One link: measured</title></rect>
+<line x1="98.7" x2="98.7" y1="226.6" y2="233.8" class="whisker"/>
+<text x="98.7" y="220.6" class="value" text-anchor="middle">7.2%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.1.mean pct --></text>
+<text x="98.7" y="276" class="label" text-anchor="middle">One link</text>
+<rect x="178.0" y="185.7" width="40" height="70.3" rx="4" class="bar"><title>Two links: measured</title></rect>
+<line x1="198.0" x2="198.0" y1="175.3" y2="193.0" class="whisker"/>
+<text x="198.0" y="169.3" class="value" text-anchor="middle">19.5%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.2.mean pct --></text>
+<rect x="230.0" y="205.7" width="40" height="50.3" rx="4" class="predicted"><title>Two links: compounding predicts</title></rect>
+<text x="250.0" y="199.7" class="value" text-anchor="middle">14.0%<!-- src: results/heldout/summary.json#summary.compounding_prediction.2 pct --></text>
+<text x="224.0" y="276" class="label" text-anchor="middle">Two links</text>
+<rect x="303.3" y="81.2" width="40" height="174.8" rx="4" class="bar"><title>Three or more: measured</title></rect>
+<line x1="323.3" x2="323.3" y1="60.4" y2="91.6" class="whisker"/>
+<text x="323.3" y="54.4" class="value" text-anchor="middle">48.6%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.3+.mean pct --></text>
+<rect x="355.3" y="183.3" width="40" height="72.7" rx="4" class="predicted"><title>Three or more: compounding predicts</title></rect>
+<text x="375.3" y="177.3" class="value" text-anchor="middle">20.2%<!-- src: results/heldout/summary.json#summary.compounding_prediction.3+ pct --></text>
+<text x="349.3" y="276" class="label" text-anchor="middle">Three or more</text>
+<line x1="36" x2="412" y1="256.0" y2="256.0" class="axis"/>
+<text x="0" y="18" class="tick">Wrong share, per cent</text>
+</svg>
+<figcaption>
+<span class="key"><span class="swatch bar-swatch" aria-hidden="true"></span> Filled bar: measured
+(line: range over seeds)</span>
+<span class="key"><span class="swatch predicted-swatch" aria-hidden="true"></span> Outlined bar:
+what compounding the one-link rate predicts</span>
+</figcaption>
+</figure>
+<div class="scroll"><table>
+<caption>Wrong share of derived fitments, every claim trusted</caption>
+<thead><tr><th scope="col">Chain length</th><th scope="col">Measured</th><th scope="col">Compounding predicts</th></tr></thead>
+<tbody><tr><th scope="row">One link</th><td>7.2%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.1.mean pct --> <span class="range">(range 6.2%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.1.min pct --> to 8.2%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.1.max pct -->)</span></td><td>the measured rate</td></tr><tr><th scope="row">Two links</th><td>19.5%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.2.mean pct --> <span class="range">(range 17.5%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.2.min pct --> to 22.4%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.2.max pct -->)</span></td><td>14.0%<!-- src: results/heldout/summary.json#summary.compounding_prediction.2 pct --></td></tr><tr><th scope="row">Three or more</th><td>48.6%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.3+.mean pct --> <span class="range">(range 45.7%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.3+.min pct --> to 54.3%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share_by_chain_length.3+.max pct -->)</span></td><td>20.2%<!-- src: results/heldout/summary.json#summary.compounding_prediction.3+ pct --></td></tr></tbody>
+</table></div>
+</section>
+
+<section aria-labelledby="h2-h">
+<h2 id="h2-h">H2: the validator removes at least 80%<!-- src: config.yaml#hypotheses.h2.wrong_removed_min pct --> of wrong fitments and keeps at least 90%<!-- src: config.yaml#hypotheses.h2.correct_kept_min pct --> of right ones <span class="verdict">Not met</span></h2>
+<ul>
+<li>Wrong fitments removed: 87.2%<!-- src: results/heldout/summary.json#summary.wrong_removed.mean pct --> <span class="range">(range 81.3%<!-- src: results/heldout/summary.json#summary.wrong_removed.min pct --> to 91.8%<!-- src: results/heldout/summary.json#summary.wrong_removed.max pct -->)</span>. <span aria-hidden="true">✓</span> Target met.</li>
+<li>Right fitments kept: 65.5%<!-- src: results/heldout/summary.json#summary.right_kept.mean pct --> <span class="range">(range 60.7%<!-- src: results/heldout/summary.json#summary.right_kept.min pct --> to 74.5%<!-- src: results/heldout/summary.json#summary.right_kept.max pct -->)</span>. <span aria-hidden="true">✗</span> Target missed on every seed.</li>
+<li>Wrong share of what is passed on: 17.7%<!-- src: results/heldout/summary.json#summary.baseline_wrong_share.mean pct --> with every claim trusted,
+4.0%<!-- src: results/heldout/summary.json#summary.validator_wrong_share.mean pct --> with the validator.</li>
+</ul>
+<p>The validator checks part type, side and size. It cannot see build dates, trims or body
+styles, so wrong links whose attributes agree get through. It also cannot see a supplier's
+habits, such as naming sides the other way round or measuring with the packaging, so it
+rejects many right links. The held-out errors were written from the owner's own experience
+of how cross-references go wrong.</p>
+</section>
+
+<section aria-labelledby="h3-h">
+<h2 id="h3-h">H3: round trip through the OEM part, at least 99%<!-- src: config.yaml#hypotheses.h3.round_trip_min pct --> <span class="verdict">Not met</span></h2>
+<ul>
+<li>Over validated links: 57.3%<!-- src: results/lookup/summary.json#summary.validated.round_trip.mean pct --> <span class="range">(range 52.9%<!-- src: results/lookup/summary.json#summary.validated.round_trip.min pct --> to 61.8%<!-- src: results/lookup/summary.json#summary.validated.round_trip.max pct -->)</span>.</li>
+<li>Over every claim as stated: 87.0%<!-- src: results/lookup/summary.json#summary.all_claims.round_trip.mean pct --> <span class="range">(range 82.7%<!-- src: results/lookup/summary.json#summary.all_claims.round_trip.min pct --> to 90.5%<!-- src: results/lookup/summary.json#summary.all_claims.round_trip.max pct -->)</span>.</li>
+</ul>
+<p>The round trip starts from the OEM number on the car, as a buyer would, and asks whether
+the part is found. Almost every failure is a part whose every link the validator rejected.
+With validated links there was 1 conflict in five seeds;
+trusting every claim, a mean of 343.6 parts per seed would be in conflict.</p>
+</section>
+
+<section aria-labelledby="ex-h">
+<h2 id="ex-h">Reading the supplier data</h2>
+<p>Rules alone read 97.6%<!-- src: results/extraction/summary.json#rules_only_all_rows.claims_correct_share.mean pct --> <span class="range">(range 97.3%<!-- src: results/extraction/summary.json#rules_only_all_rows.claims_correct_share.min pct --> to 97.8%<!-- src: results/extraction/summary.json#rules_only_all_rows.claims_correct_share.max pct -->)</span> of cross-references
+correctly, with no silent errors. With a model reading the rows the rules could not, the
+labelled sample was 100.0%<!-- src: results/extraction/summary.json#labelled_sample.random.rules_plus_model_claims_correct_share.mean pct --> correct.</p>
+</section>
+
+<section aria-labelledby="m-h">
+<h2 id="m-h">A person marking the same links</h2>
+<p>The owner marked 30 links blind, with the same evidence plus vehicle fitment. They agreed
+with the validator on 83.3%<!-- src: results/heldout/marks_main.json#owner_agrees_with_validator pct --> of them. All 30 links
+turned out to be right ones, so this shows how cautious each is, not whether wrong links
+are caught.</p>
+</section>
+</main>
+<footer><p>Built from the results files in the repository. All data is fictional.</p></footer>
+</body>
+</html>
