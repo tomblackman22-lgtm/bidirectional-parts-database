@@ -70,3 +70,4 @@ figcaption { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .9em;
   .chart .bar { fill: CanvasText; }
   .bar-swatch { background: CanvasText; }
 }
+#result:focus { outline: none; } /* focus is moved here for screen readers, not as a visible cue */
