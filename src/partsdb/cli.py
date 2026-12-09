@@ -101,6 +101,41 @@ def cmd_run(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_heldout(args: argparse.Namespace) -> int:
+    from partsdb.evaluate import run_heldout, story_breakdown
+
+    r = run_heldout()
+    story_breakdown()
+    print("Wrote results/heldout/")
+    print(json.dumps({k: r[k] for k in ("validator", "verdict")}, indent=2))
+    print(json.dumps(r["summary"], indent=2))
+    print(json.dumps(r["stories"], indent=2))
+    print(
+        json.dumps(
+            {k: r[k] for k in ("wrong_links_accepted_by_type", "right_links_rejected_by_reason")},
+            indent=2,
+        )
+    )
+    return 0
+
+
+def cmd_marking(args: argparse.Namespace) -> int:
+    from partsdb.marking import write_pages
+
+    for path in write_pages(stages=tuple(args.stage or ("trial", "main"))):
+        print(f"Wrote {path}")
+    return 0
+
+
+def cmd_marks(args: argparse.Namespace) -> int:
+    from partsdb.evaluate import compare_marks
+
+    r = compare_marks(args.stage)
+    print(f"Wrote results/heldout/marks_{args.stage}.json")
+    print(json.dumps({k: v for k, v in r.items() if k not in ("rows", "validator")}, indent=2))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -117,8 +152,16 @@ def main(argv: list[str] | None = None) -> int:
     run = sub.add_parser("run", help="Phase 3: one logged fitment run over the development seeds")
     run.add_argument("mode", choices=["baseline", "baseline-number-only", "validator"])
     run.add_argument("--change", required=True, help="the one change this run makes")
+    sub.add_parser("heldout", help="Phase 4: held-out run of the baseline and validator-v1")
+    mk = sub.add_parser("marking", help="Phase 4: write the blind marking pages (after `heldout`)")
+    mk.add_argument("--stage", action="append", choices=["trial", "main"])
+    marks = sub.add_parser("marks", help="Phase 4: compare the owner's marks with the truth")
+    marks.add_argument("stage", choices=["trial", "main"])
     args = ap.parse_args(argv)
     commands = {
+        "marks": cmd_marks,
+        "marking": cmd_marking,
+        "heldout": cmd_heldout,
         "run": cmd_run,
         "preflight": cmd_preflight,
         "costs": cmd_costs,

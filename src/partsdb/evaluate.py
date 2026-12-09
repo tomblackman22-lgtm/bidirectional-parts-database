@@ -439,3 +439,274 @@ def run_fitment(mode: str, change: str, seeds: list[int] | None = None,
     path.write_bytes((json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8"))
     result["path"] = path.as_posix()
     return result
+
+
+# ---------------------------------------------------------------- Phase 4: held-out run
+
+FROZEN = [
+    "src/partsdb/validator.py",
+    "src/partsdb/fitment.py",
+    "src/partsdb/database.py",
+    "src/partsdb/extract.py",
+    "src/partsdb/identity.py",
+]
+
+
+def validator_unchanged(tag: str = "validator-v1") -> dict:
+    """Whether the validator's code and settings are exactly as at the tag."""
+    import subprocess
+
+    import yaml
+
+    root = repo_path(".")
+    code = subprocess.run(["git", "diff", "--quiet", tag, "--", *FROZEN], cwd=root).returncode == 0
+    then = subprocess.run(["git", "show", f"{tag}:config.yaml"], capture_output=True, text=True,
+                          cwd=root, check=True).stdout  # fmt: skip
+    settings = yaml.safe_load(then).get("validator") == load_config().get("validator")
+    return {"tag": tag, "code_unchanged": code, "settings_unchanged": settings}
+
+
+def _story_of(c: dict) -> str:
+    return c["error_type"] if c["error_type"].startswith("story") else c["looks_wrong"]
+
+
+def run_heldout(out_dir: Path | None = None) -> dict:
+    """Phase 4 in one command: build the held-out worlds with the owner's stories, run the
+    baseline and validator-v1 once on each, and write the results."""
+    from partsdb.database import build, connect
+    from partsdb.fitment import baseline, derive, listed_parts, oem_fitment
+    from partsdb.validator import Settings, decide, validated_edges
+    from partsdb.world.generate import generate, write
+    from partsdb.world.heldout import RIGHT_STORIES, WRONG_STORIES, apply_stories
+
+    frozen = validator_unchanged()
+    if not (frozen["code_unchanged"] and frozen["settings_unchanged"]):
+        raise SystemExit(f"The validator has changed since the tag: {frozen}")
+    cfg = load_config()
+    settings = Settings.from_config(cfg)
+    out_dir = out_dir or repo_path("results/heldout")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    per_seed, accepted_wrong, rejected_right = {}, [], []
+    story_status: dict[str, Counter] = {}
+    story_names = {f"story{k}": f"{k}. {v}" for k, v in WRONG_STORIES.items()}
+    looks_names = {v: f"{k}. {v}" for k, v in RIGHT_STORIES.items()}
+    looks_names["one-way replacement"] = "3. one-way replacement (right direction)"
+    for seed in cfg["seeds"]["heldout"]:
+        d = seed_dir(seed)
+        write(apply_stories(generate(seed), seed), d)
+        con = connect(build(d))
+        fit = oem_fitment(con)
+        truth = true_fitment(seed, fit)
+        base = measure(baseline(con), truth)
+        decisions = decide(con, settings)
+        val = measure(derive(validated_edges(decisions), fit, listed_parts(con)), truth)
+        con.close()
+        entry = {}
+        for name, m in (("baseline", base), ("validator", val)):
+            entry[name] = {k: v for k, v in m.items() if not k.startswith("_")}
+        entry["validator"]["wrong_removed"] = round(
+            1 - len(val["_wrong"] & base["_wrong"]) / len(base["_wrong"]), 4)  # fmt: skip
+        entry["validator"]["right_kept"] = round(
+            len(val["_right"] & base["_right"]) / len(base["_right"]), 4)  # fmt: skip
+        per_seed[str(seed)] = entry
+        # Link level: every claimed link, with its truth and the validator's decision.
+        links: dict[tuple[str, str], dict] = {}
+        with open(d / TRUTH_DIR / "claims.csv", encoding="utf-8", newline="") as f:
+            for c in csv.DictReader(f):
+                key = (c["from_key"], part_key(c["written_brand"], c["written_number"]))
+                prev = links.get(key)
+                if prev is None or c["correct"] == "0":
+                    links[key] = c
+        for key, c in sorted(links.items()):
+            dec = decisions.get(key)
+            status = dec.status if dec else "not loaded"
+            story = _story_of(c)
+            label = story_names.get(story) or looks_names.get(story)
+            if label:
+                story_status.setdefault(label, Counter())[status] += 1
+            row = {"seed": seed, "from_key": key[0], "to_key": key[1], "status": status,
+                   "error_type": c["error_type"], "looks_wrong": c["looks_wrong"],
+                   "evidence": json.dumps(dec.evidence, sort_keys=True) if dec else ""}  # fmt: skip
+            if c["correct"] == "0" and status == "validated":
+                accepted_wrong.append(row)
+            elif c["correct"] == "1" and status == "rejected":
+                rejected_right.append(row)
+
+    def over(name: str, key: str) -> dict:
+        return spread([v[name][key] for v in per_seed.values()])
+
+    def over_len(name: str, b: str) -> dict:
+        vals = [v[name]["by_chain_length"][b]["wrong_share"] for v in per_seed.values()]
+        vals = [x for x in vals if x is not None]
+        return spread(vals) if vals else {}
+
+    h2 = cfg["hypotheses"]["h2"]
+    p1 = statistics.mean(v["baseline"]["by_chain_length"]["1"]["wrong_share"]
+                         for v in per_seed.values())  # fmt: skip
+    removed, kept = over("validator", "wrong_removed"), over("validator", "right_kept")
+    result = {
+        "fictional": True,
+        "validator": frozen,
+        "seeds": per_seed,
+        "summary": {
+            "baseline_wrong_share": over("baseline", "wrong_share"),
+            "validator_wrong_share": over("validator", "wrong_share"),
+            "wrong_removed": removed,
+            "right_kept": kept,
+            "baseline_coverage": over("baseline", "coverage"),
+            "validator_coverage": over("validator", "coverage"),
+            "baseline_wrong_share_by_chain_length": {
+                b: over_len("baseline", b) for b in ("1", "2", "3+")
+            },
+            "compounding_prediction": {
+                "2": round(1 - (1 - p1) ** 2, 4),
+                "3+": round(1 - (1 - p1) ** 3, 4),
+            },  # fmt: skip
+        },
+        "verdict": {
+            "h2_wrong_removed_met": removed["mean"] >= h2["wrong_removed_min"],
+            "h2_right_kept_met": kept["mean"] >= h2["correct_kept_min"],
+            "h2_met_on_every_seed": removed["min"] >= h2["wrong_removed_min"]
+            and kept["min"] >= h2["correct_kept_min"],
+        },
+        "stories": {k: dict(sorted(v.items())) for k, v in sorted(story_status.items())},
+        "wrong_links_accepted": len(accepted_wrong),
+        "right_links_rejected": len(rejected_right),
+        "right_links_rejected_by_reason": dict(
+            sorted(
+                Counter(json.loads(r["evidence"]).get("failed", "") for r in rejected_right).items()
+            )
+        ),  # fmt: skip
+        "wrong_links_accepted_by_type": dict(
+            sorted(Counter(r["error_type"] for r in accepted_wrong).items())
+        ),  # fmt: skip
+    }
+    (out_dir / "summary.json").write_bytes(
+        (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8"))  # fmt: skip
+    fields = ["seed", "from_key", "to_key", "status", "error_type", "looks_wrong", "evidence"]
+    for name, rows in (("wrong_links_accepted", accepted_wrong),
+                       ("right_links_rejected", rejected_right)):  # fmt: skip
+        with open(out_dir / f"{name}.csv", "w", encoding="utf-8", newline="") as f:
+            writer = csv.DictWriter(f, fields, lineterminator="\n")
+            writer.writeheader()
+            writer.writerows(rows)
+    return result
+
+
+def story_breakdown(out_dir: Path | None = None) -> dict:
+    """How often the validator accepted each wrong-link story, split by whether the row
+    sat with the story 7 or story 8 supplier. Uses only the held-out run's output files and
+    the truth; the validator is not run again."""
+    from partsdb.world.heldout import MEASURE_SUPPLIER, SIDE_CONVENTION_SUPPLIER
+
+    out_dir = out_dir or repo_path("results/heldout")
+    accepted = set()
+    with open(out_dir / "wrong_links_accepted.csv", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            accepted.add((int(r["seed"]), r["from_key"], r["to_key"]))
+    counts: dict[str, dict[str, list[int]]] = {}
+    for seed in load_config()["seeds"]["heldout"]:
+        d = seed_dir(seed)
+        with open(d / WORLD_DIR / "suppliers.csv", encoding="utf-8", newline="") as f:
+            names = [r["supplier"] for r in csv.DictReader(f)]
+        odd = {names[SIDE_CONVENTION_SUPPLIER]: "side convention supplier",
+               names[MEASURE_SUPPLIER]: "measured differently supplier"}  # fmt: skip
+        with open(d / TRUTH_DIR / "claims.csv", encoding="utf-8", newline="") as f:
+            for c in csv.DictReader(f):
+                if not c["error_type"].startswith("story"):
+                    continue
+                where = odd.get(c["supplier"], "other suppliers")
+                key = (seed, c["from_key"], part_key(c["written_brand"], c["written_number"]))
+                cell = counts.setdefault(c["error_type"], {}).setdefault(where, [0, 0])
+                cell[0] += 1
+                cell[1] += key in accepted
+    result = {
+        story: {
+            where: {"links": n, "accepted": a, "accepted_share": round(a / n, 4)}
+            for where, (n, a) in sorted(by.items())
+        }
+        for story, by in sorted(counts.items())
+    }
+    ordinary = [result[s]["other suppliers"] for s in ("story1", "story2", "story3", "story5")]
+    links, acc = sum(v["links"] for v in ordinary), sum(v["accepted"] for v in ordinary)
+    result["stories_1_2_3_5_other_suppliers"] = {
+        "links": links,
+        "accepted": acc,
+        "accepted_share": round(acc / links, 4),
+    }
+    (out_dir / "story_breakdown.json").write_bytes(
+        (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    )
+    return result
+
+
+def compare_marks(stage: str, out_dir: Path | None = None) -> dict:
+    """The owner's blind marks set beside validator-v1's decisions and the truth.
+
+    The validator's decisions are recomputed with the frozen code and settings; they are
+    the same decisions as in the held-out run.
+    """
+    from partsdb.database import connect
+    from partsdb.validator import Settings, decide
+
+    frozen = validator_unchanged()
+    if not (frozen["code_unchanged"] and frozen["settings_unchanged"]):
+        raise SystemExit(f"The validator has changed since the tag: {frozen}")
+    marks_path = repo_path(f"eval/marking/owner_marks_{stage}.json")
+    marks = json.loads(marks_path.read_text(encoding="utf-8"))["marks"]
+    settings = Settings.from_config(load_config())
+    decisions: dict[int, dict] = {}
+    truth: dict[int, dict] = {}
+    rows = []
+    for m in marks:
+        seed = m["seed"]
+        if seed not in decisions:
+            con = connect(seed_dir(seed) / "parts.sqlite")
+            decisions[seed] = decide(con, settings)
+            con.close()
+            truth[seed] = {}
+            with open(seed_dir(seed) / TRUTH_DIR / "claims.csv", encoding="utf-8", newline="") as f:
+                for c in csv.DictReader(f):
+                    key = (c["from_key"], part_key(c["written_brand"], c["written_number"]))
+                    prev = truth[seed].get(key)
+                    if prev is None or c["correct"] == "0":
+                        truth[seed][key] = c
+        key = (m["from_key"], m["to_key"])
+        d, c = decisions[seed][key], truth[seed][key]
+        rows.append({
+            "id": m["id"], "owner_trusts": m["trustworthy"], "owner_note": m["note"],
+            "validator": d.status, "validator_reason": d.evidence.get("failed", ""),
+            "right": c["correct"] == "1", "planted_error": c["error_type"],
+            "looks_wrong": c["looks_wrong"],
+        })  # fmt: skip
+
+    def agree(a, b) -> float:
+        return round(sum(a(r) == b(r) for r in rows) / len(rows), 4)
+
+    def owner(r):
+        return r["owner_trusts"]
+
+    def validator(r):
+        return r["validator"] == "validated"
+
+    def right(r):
+        return r["right"]
+
+    result = {
+        "fictional": True,
+        "stage": stage,
+        "links": len(rows),
+        "right_links": sum(r["right"] for r in rows),
+        "owner_trusted": sum(r["owner_trusts"] for r in rows),
+        "validator_validated": sum(validator(r) for r in rows),
+        "owner_agrees_with_truth": agree(owner, right),
+        "validator_agrees_with_truth": agree(validator, right),
+        "owner_agrees_with_validator": agree(owner, validator),
+        "validator": frozen,
+        "rows": rows,
+    }
+    out_dir = out_dir or repo_path("results/heldout")
+    (out_dir / f"marks_{stage}.json").write_bytes(
+        (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    )
+    return result

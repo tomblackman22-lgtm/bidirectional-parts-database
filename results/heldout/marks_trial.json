@@ -1,0 +1,68 @@
+{
+  "fictional": true,
+  "links": 5,
+  "owner_agrees_with_truth": 0.0,
+  "owner_agrees_with_validator": 0.6,
+  "owner_trusted": 0,
+  "right_links": 5,
+  "rows": [
+    {
+      "id": "trial-01",
+      "looks_wrong": "measured differently",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "trial-02",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "trial-03",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    },
+    {
+      "id": "trial-04",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_b disagrees"
+    },
+    {
+      "id": "trial-05",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "side disagrees"
+    }
+  ],
+  "stage": "trial",
+  "validator": {
+    "code_unchanged": true,
+    "settings_unchanged": true,
+    "tag": "validator-v1"
+  },
+  "validator_agrees_with_truth": 0.4,
+  "validator_validated": 2
+}

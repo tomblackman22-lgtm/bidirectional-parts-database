@@ -1,0 +1,25 @@
+{
+  "fictional": true,
+  "pools": {
+    "rejected": {
+      "links": 16261,
+      "wrong": 1881,
+      "wrong_share": 0.1157
+    },
+    "unknown number (left out)": {
+      "links": 8520,
+      "wrong": 3071,
+      "wrong_share": 0.3604
+    },
+    "unvalidated": {
+      "links": 934,
+      "wrong": 10,
+      "wrong_share": 0.0107
+    },
+    "validated": {
+      "links": 23672,
+      "wrong": 312,
+      "wrong_share": 0.0132
+    }
+  }
+}

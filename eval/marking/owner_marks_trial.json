@@ -1,0 +1,47 @@
+{
+  "fictional": true,
+  "stage": "trial",
+  "marked_at": "2026-12-09T12:45:15.993Z",
+  "marks": [
+    {
+      "id": "trial-01",
+      "seed": 204,
+      "from_key": "VRIFAELL|828608W",
+      "to_key": "THOVROLL|CK20004179",
+      "trustworthy": false,
+      "note": ""
+    },
+    {
+      "id": "trial-02",
+      "seed": 204,
+      "from_key": "TALOKRUST|MT5048",
+      "to_key": "VIOPLIOLL|7000811",
+      "trustworthy": false,
+      "note": ""
+    },
+    {
+      "id": "trial-03",
+      "seed": 205,
+      "from_key": "STUKIGRUS|6635285",
+      "to_key": "NAELALL|949449D",
+      "trustworthy": false,
+      "note": ""
+    },
+    {
+      "id": "trial-04",
+      "seed": 204,
+      "from_key": "VRIFAELL|484984F",
+      "to_key": "RUBULL|405603ER9E",
+      "trustworthy": false,
+      "note": ""
+    },
+    {
+      "id": "trial-05",
+      "seed": 205,
+      "from_key": "PAEBIOTH|N21440",
+      "to_key": "NAELALL|586128K",
+      "trustworthy": false,
+      "note": ""
+    }
+  ]
+}

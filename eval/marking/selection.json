@@ -1,0 +1,2317 @@
+{
+  "fictional": true,
+  "links": [
+    {
+      "from": {
+        "brand": "Vrifaell",
+        "dim_a": null,
+        "dim_b": 12,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "82.8608-W",
+        "part_type": "Drop link",
+        "side": ""
+      },
+      "from_key": "VRIFAELL|828608W",
+      "id": "trial-01",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Thovroll",
+          "dim_a": 234,
+          "dim_b": 9,
+          "fits": [
+            "Thovroll Saex (2016-2025), engines TA29, TA62"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "PU-21124548",
+          "part_type": "Drop link",
+          "side": "",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "THOVROLL CK-20004179",
+          "description": "Drop link",
+          "dim_a": null,
+          "dim_b": 29,
+          "row": "DIF01496-0",
+          "side": "",
+          "supplier": "Difas"
+        }
+      ],
+      "seed": 204,
+      "stage": "trial",
+      "to": {
+        "brand": "Thovroll",
+        "dim_a": 313,
+        "dim_b": 12,
+        "fits": [
+          "Thovroll Vutra (2006-2012), engines TC19, TC56"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "CK-20004179",
+        "part_type": "Drop link",
+        "side": "",
+        "vehicles": 2
+      },
+      "to_key": "THOVROLL|CK20004179"
+    },
+    {
+      "from": {
+        "brand": "Talokrust",
+        "dim_a": 287,
+        "dim_b": 25,
+        "kind": "performance",
+        "known": true,
+        "number": "MT 5048",
+        "part_type": "Control arm",
+        "side": "R"
+      },
+      "from_key": "TALOKRUST|MT5048",
+      "id": "trial-02",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": " Vioplioll 700-0811",
+          "description": "Control arm",
+          "dim_a": 287,
+          "dim_b": 25,
+          "row": "KEN00408-0",
+          "side": "R",
+          "supplier": "Kenal"
+        }
+      ],
+      "seed": 204,
+      "stage": "trial",
+      "to": {
+        "brand": "Vioplioll",
+        "dim_a": 285,
+        "dim_b": 25,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "700-0811",
+        "oem_links": [],
+        "part_type": "Control arm",
+        "side": "R"
+      },
+      "to_key": "VIOPLIOLL|7000811"
+    },
+    {
+      "from": {
+        "brand": "Stukigrus",
+        "dim_a": 285,
+        "dim_b": 15,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "66 352 85",
+        "part_type": "Brake disc",
+        "side": ""
+      },
+      "from_key": "STUKIGRUS|6635285",
+      "id": "trial-03",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Kesax",
+          "dim_a": 285,
+          "dim_b": 14,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "16577",
+          "part_type": "Brake disc",
+          "side": ""
+        },
+        {
+          "brand": "Trefition",
+          "dim_a": 285,
+          "dim_b": 15,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "097-8280",
+          "part_type": "Brake disc",
+          "side": ""
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "naelall 94.9449-D",
+          "description": "Brake disc",
+          "dim_a": null,
+          "dim_b": 15,
+          "row": "VIP01020-0",
+          "side": "",
+          "supplier": "Viplikrav"
+        }
+      ],
+      "seed": 205,
+      "stage": "trial",
+      "to": {
+        "brand": "Naelall",
+        "dim_a": null,
+        "dim_b": null,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "94.9449-D",
+        "oem_links": [],
+        "part_type": "Brake disc",
+        "side": ""
+      },
+      "to_key": "NAELALL|949449D"
+    },
+    {
+      "from": {
+        "brand": "Vrifaell",
+        "dim_a": 358,
+        "dim_b": 30,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "48.4984-F",
+        "part_type": "Shock absorber",
+        "side": "L"
+      },
+      "from_key": "VRIFAELL|484984F",
+      "id": "trial-04",
+      "independent_suppliers": 2,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "40560-3ER9E",
+          "description": "Shock absorber",
+          "dim_a": 358,
+          "dim_b": null,
+          "row": "BIO01209-0",
+          "side": "R",
+          "supplier": "Biofionix"
+        },
+        {
+          "cross_reference": " Rubull 40560 3ER9E",
+          "description": "Shock absorber",
+          "dim_a": 375,
+          "dim_b": 30,
+          "row": "DIF01203-0",
+          "side": "L",
+          "supplier": "Difas"
+        }
+      ],
+      "seed": 204,
+      "stage": "trial",
+      "to": {
+        "brand": "Rubull",
+        "dim_a": 358,
+        "dim_b": 13,
+        "fits": [
+          "Rubull Fiosill (1998-2003), engines RC22, RC77",
+          "Rubull Thagriost (2017-2023), engines RC22, RC77"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "40560-3ER9E",
+        "part_type": "Shock absorber",
+        "side": "L",
+        "vehicles": 4
+      },
+      "to_key": "RUBULL|405603ER9E"
+    },
+    {
+      "from": {
+        "brand": "Paebioth",
+        "dim_a": null,
+        "dim_b": 14,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "N-21440",
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "from_key": "PAEBIOTH|N21440",
+      "id": "trial-05",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Kesax",
+          "dim_a": 122,
+          "dim_b": 14,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "81863",
+          "part_type": "Track rod end",
+          "side": "R"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "NAELALL 58.6128-K",
+          "description": "Track rod end",
+          "dim_a": null,
+          "dim_b": 14,
+          "row": "VIP00271-0",
+          "side": "L",
+          "supplier": "Viplikrav"
+        }
+      ],
+      "seed": 205,
+      "stage": "trial",
+      "to": {
+        "brand": "Naelall",
+        "dim_a": 122,
+        "dim_b": 14,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "58.6128-K",
+        "oem_links": [
+          {
+            "brand": "Novren",
+            "dim_a": 122,
+            "dim_b": 14,
+            "fits": [
+              "Novren Stund (2004-2008), engines NA20, NA31",
+              "Novren Taex (2000-2004), engines NA20, NA31"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "5110.KG.5520",
+            "part_type": "Track rod end",
+            "side": "L",
+            "vehicles": 4
+          }
+        ],
+        "part_type": "Track rod end",
+        "side": "R"
+      },
+      "to_key": "NAELALL|586128K"
+    },
+    {
+      "from": {
+        "brand": "Talokrust",
+        "dim_a": null,
+        "dim_b": 22,
+        "kind": "performance",
+        "known": true,
+        "number": "VK 3334",
+        "part_type": "Control arm",
+        "side": "L"
+      },
+      "from_key": "TALOKRUST|VK3334",
+      "id": "main-01",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Vioplioll",
+          "dim_a": 383,
+          "dim_b": 22,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "729-3671",
+          "part_type": "Control arm",
+          "side": "L"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "miorin 18790",
+          "description": "Control arm",
+          "dim_a": null,
+          "dim_b": 22,
+          "row": "KEN00480-0",
+          "side": "L",
+          "supplier": "Kenal"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Miorin",
+        "dim_a": 383,
+        "dim_b": null,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "18790",
+        "oem_links": [],
+        "part_type": "Control arm",
+        "side": "L"
+      },
+      "to_key": "MIORIN|18790"
+    },
+    {
+      "from": {
+        "brand": "Krithov",
+        "dim_a": 284,
+        "dim_b": null,
+        "kind": "performance",
+        "known": true,
+        "number": "07 563 62",
+        "part_type": "Control arm",
+        "side": "L"
+      },
+      "from_key": "KRITHOV|0756362",
+      "id": "main-02",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "KRIOBRAEME 737-3351",
+          "description": "Control arm",
+          "dim_a": 284,
+          "dim_b": null,
+          "row": "THU00389-0",
+          "side": "L",
+          "supplier": "Thukis"
+        }
+      ],
+      "seed": 202,
+      "stage": "main",
+      "to": {
+        "brand": "Kriobraeme",
+        "dim_a": 284,
+        "dim_b": 15,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "737-3351",
+        "oem_links": [],
+        "part_type": "Control arm",
+        "side": "L"
+      },
+      "to_key": "KRIOBRAEME|7373351"
+    },
+    {
+      "from": {
+        "brand": "Faekrus",
+        "dim_a": 341,
+        "dim_b": 16,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "389268",
+        "part_type": "Control arm",
+        "side": "R"
+      },
+      "from_key": "FAEKRUS|389268",
+      "id": "main-03",
+      "independent_suppliers": 2,
+      "other_links": [
+        {
+          "brand": "Dioplion",
+          "dim_a": 341,
+          "dim_b": 16,
+          "fits": [
+            "Dioplion Daetuth (2017-2025), engines DB10, DB56",
+            "Dioplion Nork (1999-2007), engines DB10, DB56"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "0752629404",
+          "part_type": "Control arm",
+          "side": "R",
+          "vehicles": 4
+        },
+        {
+          "brand": "Raelion",
+          "dim_a": 341,
+          "dim_b": 16,
+          "fits": [
+            "Raelion Stopa (2018-2023), engines RC14, RC66"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "CH-01657593",
+          "part_type": "Control arm",
+          "side": "R",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "66.03.3 240 059",
+          "description": "Control arm",
+          "dim_a": 362,
+          "dim_b": 37,
+          "row": "BRO00298-0",
+          "side": "L",
+          "supplier": "Bronuki"
+        },
+        {
+          "cross_reference": "PLOBRIOL 66.03.3 240 059",
+          "description": "Control arm",
+          "dim_a": 341,
+          "dim_b": null,
+          "row": "GRI00297-0",
+          "side": "R",
+          "supplier": "Grionerk"
+        },
+        {
+          "cross_reference": "PLOBRIOL 66.03.3 240 059",
+          "description": "Control arm",
+          "dim_a": 341,
+          "dim_b": null,
+          "row": "SAE00297-0",
+          "side": "R",
+          "supplier": "Saevith"
+        }
+      ],
+      "seed": 202,
+      "stage": "main",
+      "to": {
+        "brand": "Plobriol",
+        "dim_a": 341,
+        "dim_b": 16,
+        "fits": [
+          "Plobriol Duniond (2010-2018), engines PD14, PD67",
+          "Plobriol Theth (2015-2022), engines PD14, PD67"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "66.03.3 240 059",
+        "part_type": "Control arm",
+        "side": "R",
+        "vehicles": 4
+      },
+      "to_key": "PLOBRIOL|66033240059"
+    },
+    {
+      "from": {
+        "brand": "Lukrost",
+        "dim_a": null,
+        "dim_b": 25,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "976912",
+        "part_type": "Shock absorber",
+        "side": ""
+      },
+      "from_key": "LUKROST|976912",
+      "id": "main-04",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "mosirk 04098N",
+          "description": "Shock absorber",
+          "dim_a": null,
+          "dim_b": 25,
+          "row": "VOK00492-0",
+          "side": "",
+          "supplier": "Vokaethex"
+        }
+      ],
+      "seed": 201,
+      "stage": "main",
+      "to": {
+        "brand": "Mosirk",
+        "dim_a": 425,
+        "dim_b": 45,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "04098N",
+        "oem_links": [
+          {
+            "brand": "Padraell",
+            "dim_a": 405,
+            "dim_b": 25,
+            "fits": [
+              "Padraell Bark (2010-2017), engines PC21, PC41"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "2D1 414 987 L",
+            "part_type": "Shock absorber",
+            "side": "R",
+            "vehicles": 2
+          },
+          {
+            "brand": "Vobio",
+            "dim_a": 405,
+            "dim_b": 25,
+            "fits": [
+              "Vobio Laetruth (2009-2016), engines VD16, VD64",
+              "Vobio Pubaes (2008-2016), engines VD16, VD64"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "038046411X",
+            "part_type": "Shock absorber",
+            "side": "R",
+            "vehicles": 4
+          }
+        ],
+        "part_type": "Shock absorber",
+        "side": "R"
+      },
+      "to_key": "MOSIRK|04098N"
+    },
+    {
+      "from": {
+        "brand": "Vrifaell",
+        "dim_a": 56,
+        "dim_b": 121,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "26578M",
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "from_key": "VRIFAELL|26578M",
+      "id": "main-05",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "05839-8TR0K",
+          "description": "Brake caliper",
+          "dim_a": 56,
+          "dim_b": 121,
+          "row": "BIO00990-0",
+          "side": "R",
+          "supplier": "Biofionix"
+        },
+        {
+          "cross_reference": "05839-8TR0K",
+          "description": "Brake caliper",
+          "dim_a": 56,
+          "dim_b": 121,
+          "row": "LAN00990-0",
+          "side": "R",
+          "supplier": "Lanaepe"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Rubull",
+        "dim_a": 56,
+        "dim_b": 121,
+        "fits": [
+          "Rubull Fiosill (1998-2003), engines RC22, RC77",
+          "Rubull Saeplell (2016-2020), engines RC22, RC77"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "05839-8TR0K",
+        "part_type": "Brake caliper",
+        "side": "R",
+        "vehicles": 4
+      },
+      "to_key": "RUBULL|058398TR0K"
+    },
+    {
+      "from": {
+        "brand": "Laemind",
+        "dim_a": 89,
+        "dim_b": 36,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "47.1471-N",
+        "part_type": "Wheel bearing",
+        "side": ""
+      },
+      "from_key": "LAEMIND|471471N",
+      "id": "main-06",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Faplioth",
+          "dim_a": 89,
+          "dim_b": 36,
+          "fits": [
+            "Faplioth Vratriv (1999-2008), engines FC54, FC75"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "76504-4BU1G",
+          "part_type": "Wheel bearing",
+          "side": "",
+          "vehicles": 2
+        },
+        {
+          "brand": "SOTETHES",
+          "known": false,
+          "number": "419922"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Nurirk B738048",
+          "description": "Wheel bearing",
+          "dim_a": 89,
+          "dim_b": 36,
+          "row": "THA00415-2",
+          "side": "",
+          "supplier": "Thaemuvior"
+        }
+      ],
+      "seed": 203,
+      "stage": "main",
+      "to": {
+        "brand": "Nurirk",
+        "dim_a": 89,
+        "dim_b": 36,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "B738048",
+        "oem_links": [
+          {
+            "brand": "Faplioth",
+            "dim_a": 89,
+            "dim_b": 36,
+            "fits": [
+              "Faplioth Vratriv (1999-2008), engines FC54, FC75"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "76504-4BU1G",
+            "part_type": "Wheel bearing",
+            "side": "",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Wheel bearing",
+        "side": ""
+      },
+      "to_key": "NURIRK|B738048"
+    },
+    {
+      "from": {
+        "brand": "Naelall",
+        "dim_a": 38,
+        "dim_b": 120,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "48.7030-M",
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "from_key": "NAELALL|487030M",
+      "id": "main-07",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Lobroll",
+          "dim_a": 38,
+          "dim_b": 120,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "SR 1308",
+          "part_type": "Brake caliper",
+          "side": "L"
+        },
+        {
+          "brand": "Vrosabex",
+          "dim_a": 61,
+          "dim_b": 120,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "26194G",
+          "part_type": "Brake caliper",
+          "side": "L"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Kesax 53756",
+          "description": "Brake caliper",
+          "dim_a": null,
+          "dim_b": 120,
+          "row": "RAE00882-1",
+          "side": "R",
+          "supplier": "Raethal"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Kesax",
+        "dim_a": 38,
+        "dim_b": 120,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "53756",
+        "oem_links": [
+          {
+            "brand": "Trafior",
+            "dim_a": 38,
+            "dim_b": 120,
+            "fits": [
+              "Trafior Paer (2007-2014), engines TD57, TD80"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "6201702567",
+            "part_type": "Brake caliper",
+            "side": "L",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "to_key": "KESAX|53756"
+    },
+    {
+      "from": {
+        "brand": "Trefition",
+        "dim_a": null,
+        "dim_b": null,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "706-9774",
+        "part_type": "Drop link",
+        "side": ""
+      },
+      "from_key": "TREFITION|7069774",
+      "id": "main-08",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": " Kevaest 8A6 921 579 H",
+          "description": "Drop link",
+          "dim_a": null,
+          "dim_b": null,
+          "row": "BRU00457-0",
+          "side": "",
+          "supplier": "Bruthurk"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Kevaest",
+        "dim_a": 214,
+        "dim_b": 8,
+        "fits": [
+          "Kevaest Drivrios (2008-2016), engines KC23, KC77"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "8A6 921 579 H",
+        "part_type": "Drop link",
+        "side": "",
+        "vehicles": 2
+      },
+      "to_key": "KEVAEST|8A6921579H"
+    },
+    {
+      "from": {
+        "brand": "Paebioth",
+        "dim_a": 117,
+        "dim_b": null,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "R-78279",
+        "part_type": "Track rod end",
+        "side": "R"
+      },
+      "from_key": "PAEBIOTH|R78279",
+      "id": "main-09",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "KESAX 66276",
+          "description": "Track rod end",
+          "dim_a": 117,
+          "dim_b": null,
+          "row": "VIP00322-0",
+          "side": "R",
+          "supplier": "Viplikrav"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Kesax",
+        "dim_a": null,
+        "dim_b": 13,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "66276",
+        "oem_links": [
+          {
+            "brand": "Butrar",
+            "dim_a": 117,
+            "dim_b": 13,
+            "fits": [
+              "Butrar Tark (2018-2026), engines BD38, BD39"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "HE-69986625",
+            "part_type": "Track rod end",
+            "side": "R",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Track rod end",
+        "side": ""
+      },
+      "to_key": "KESAX|66276"
+    },
+    {
+      "from": {
+        "brand": "Vrubrion",
+        "dim_a": 35,
+        "dim_b": 127,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "LCA-6405",
+        "part_type": "Brake caliper",
+        "side": "L"
+      },
+      "from_key": "VRUBRION|LCA6405",
+      "id": "main-10",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Vrunork",
+          "dim_a": 35,
+          "dim_b": 127,
+          "fits": [
+            "Vrunork Pliost (2013-2017), engines VB53, VB90"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "4759.TZ.7989",
+          "part_type": "Brake caliper",
+          "side": "R",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "mosirk 30403V",
+          "description": "Brake caliper",
+          "dim_a": 35,
+          "dim_b": 127,
+          "row": "MOP00920-1",
+          "side": "",
+          "supplier": "Mopaex"
+        }
+      ],
+      "seed": 201,
+      "stage": "main",
+      "to": {
+        "brand": "Mosirk",
+        "dim_a": 55,
+        "dim_b": 147,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "30403V",
+        "oem_links": [
+          {
+            "brand": "Vrunork",
+            "dim_a": 35,
+            "dim_b": 127,
+            "fits": [
+              "Vrunork Pliost (2013-2017), engines VB53, VB90"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "4759.TZ.7989",
+            "part_type": "Brake caliper",
+            "side": "R",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "to_key": "MOSIRK|30403V"
+    },
+    {
+      "from": {
+        "brand": "Vioplioll",
+        "dim_a": 324,
+        "dim_b": 16,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "929-0965",
+        "part_type": "Coil spring",
+        "side": ""
+      },
+      "from_key": "VIOPLIOLL|9290965",
+      "id": "main-11",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Furaepael",
+          "dim_a": 341,
+          "dim_b": 33,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "63 011 31",
+          "part_type": "Coil spring",
+          "side": ""
+        },
+        {
+          "brand": "Vigriol",
+          "dim_a": 324,
+          "dim_b": 16,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "TKD-8851",
+          "part_type": "Coil spring",
+          "side": ""
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Vrifaell 60.2782-F",
+          "description": "Coil spring",
+          "dim_a": 324,
+          "dim_b": 16,
+          "row": "DRU01184-2",
+          "side": "",
+          "supplier": "Drudax"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Vrifaell",
+        "dim_a": 324,
+        "dim_b": 33,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "60.2782-F",
+        "oem_links": [
+          {
+            "brand": "Ziokreth",
+            "dim_a": 324,
+            "dim_b": 16,
+            "fits": [
+              "Ziokreth Thezand (2013-2017), engines ZD77, ZD99"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "9A2 720 525 K",
+            "part_type": "Coil spring",
+            "side": "",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Coil spring",
+        "side": ""
+      },
+      "to_key": "VRIFAELL|602782F"
+    },
+    {
+      "from": {
+        "brand": "Miorin",
+        "dim_a": 149,
+        "dim_b": 18,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "36117",
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "from_key": "MIORIN|36117",
+      "id": "main-12",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Vrifaell",
+          "dim_a": 149,
+          "dim_b": 18,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "81.2601-S",
+          "part_type": "Track rod end",
+          "side": "L"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Furaepael 47 234 01",
+          "description": "Track rod end",
+          "dim_a": 149,
+          "dim_b": 18,
+          "row": "DRU00197-0",
+          "side": "L",
+          "supplier": "Drudax"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Furaepael",
+        "dim_a": 166,
+        "dim_b": 33,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "47 234 01",
+        "oem_links": [],
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "to_key": "FURAEPAEL|4723401"
+    },
+    {
+      "from": {
+        "brand": "Vioplioll",
+        "dim_a": 333,
+        "dim_b": 14,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "005-8510",
+        "part_type": "Shock absorber",
+        "side": ""
+      },
+      "from_key": "VIOPLIOLL|0058510",
+      "id": "main-13",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": " Vigriol WNJ-4340",
+          "description": "Shock absorber",
+          "dim_a": 333,
+          "dim_b": 14,
+          "row": "DRU00539-0",
+          "side": "",
+          "supplier": "Drudax"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Vigriol",
+        "dim_a": null,
+        "dim_b": 14,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "WNJ-4340",
+        "oem_links": [
+          {
+            "brand": "Funend",
+            "dim_a": 333,
+            "dim_b": 14,
+            "fits": [
+              "Funend Drark (2014-2024), engines FB23, FB99"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "44.35.9 225 17X",
+            "part_type": "Shock absorber",
+            "side": "L",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Shock absorber",
+        "side": "R"
+      },
+      "to_key": "VIGRIOL|WNJ4340"
+    },
+    {
+      "from": {
+        "brand": "Lobroll",
+        "dim_a": 324,
+        "dim_b": 17,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "NY 7393",
+        "part_type": "Shock absorber",
+        "side": "R"
+      },
+      "from_key": "LOBROLL|NY7393",
+      "id": "main-14",
+      "independent_suppliers": 2,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "Vudris 03364-6KD7K",
+          "description": "Shock absorber",
+          "dim_a": 324,
+          "dim_b": 17,
+          "row": "DIO00437-0",
+          "side": "R",
+          "supplier": "Diokrugrio"
+        },
+        {
+          "cross_reference": "Vudris 03364-6KD7K",
+          "description": "Shock absorber",
+          "dim_a": 324,
+          "dim_b": 17,
+          "row": "PAE00437-0",
+          "side": "R",
+          "supplier": "Paevriost"
+        },
+        {
+          "cross_reference": "03364-6KD7K",
+          "description": "Shock absorber",
+          "dim_a": null,
+          "dim_b": 40,
+          "row": "STA00433-0",
+          "side": "R",
+          "supplier": "Stagrimux"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Vudris",
+        "dim_a": 324,
+        "dim_b": 17,
+        "fits": [
+          "Vudris Rosaer (2002-2012), engines VD16, VD92"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "03364-6KD7K",
+        "part_type": "Shock absorber",
+        "side": "R",
+        "vehicles": 2
+      },
+      "to_key": "VUDRIS|033646KD7K"
+    },
+    {
+      "from": {
+        "brand": "Vrosabex",
+        "dim_a": 411,
+        "dim_b": 30,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "08713F",
+        "part_type": "Shock absorber",
+        "side": "R"
+      },
+      "from_key": "VROSABEX|08713F",
+      "id": "main-15",
+      "independent_suppliers": 2,
+      "other_links": [
+        {
+          "brand": "Butrar",
+          "dim_a": 411,
+          "dim_b": 30,
+          "fits": [
+            "Butrar Gradrion (2017-2025), engines BD38, BD39",
+            "Butrar Mudul (2008-2015), engines BD38, BD39"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "VR-5314122X",
+          "part_type": "Shock absorber",
+          "side": "R",
+          "vehicles": 4
+        },
+        {
+          "brand": "Naelall",
+          "dim_a": null,
+          "dim_b": 30,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "62.6540-P",
+          "part_type": "Shock absorber",
+          "side": "L"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "lobroll LX 6567",
+          "description": "Shock absorber",
+          "dim_a": 411,
+          "dim_b": 30,
+          "row": "BRU00705-1",
+          "side": "R",
+          "supplier": "Bruthurk"
+        },
+        {
+          "cross_reference": " Lobroll LX 6567",
+          "description": "Shock absorber",
+          "dim_a": 434,
+          "dim_b": 53,
+          "row": "STA00813-1",
+          "side": "R",
+          "supplier": "Stagrimux"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Lobroll",
+        "dim_a": 434,
+        "dim_b": 53,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "LX 6567",
+        "oem_links": [],
+        "part_type": "Shock absorber",
+        "side": "R"
+      },
+      "to_key": "LOBROLL|LX6567"
+    },
+    {
+      "from": {
+        "brand": "Furaepael",
+        "dim_a": 63,
+        "dim_b": 131,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "60 096 98",
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "from_key": "FURAEPAEL|6009698",
+      "id": "main-16",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Vigriol",
+          "dim_a": 46,
+          "dim_b": 114,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "GJS-8956",
+          "part_type": "Brake caliper",
+          "side": "R"
+        },
+        {
+          "brand": "Vrifaell",
+          "dim_a": 46,
+          "dim_b": 114,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "36.9797-J",
+          "part_type": "Brake caliper",
+          "side": "R"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "draenix 0026813085",
+          "description": "Brake caliper",
+          "dim_a": 63,
+          "dim_b": 131,
+          "row": "DIF00429-0",
+          "side": "R",
+          "supplier": "Difas"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Draenix",
+        "dim_a": 46,
+        "dim_b": 114,
+        "fits": [
+          "Draenix Maedrior (2014-2019), engines DD43, DD82"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "0026813085",
+        "part_type": "Brake caliper",
+        "side": "R",
+        "vehicles": 2
+      },
+      "to_key": "DRAENIX|0026813085"
+    },
+    {
+      "from": {
+        "brand": "Kesax",
+        "dim_a": 449,
+        "dim_b": 246,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "74152",
+        "part_type": "Headlamp",
+        "side": "L"
+      },
+      "from_key": "KESAX|74152",
+      "id": "main-17",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Vudris",
+          "dim_a": 449,
+          "dim_b": 246,
+          "fits": [
+            "Vudris Saefiov (1999-2003), engines VB63, VB88",
+            "Vudris Stio (2018-2027), engines VB63, VB88"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "76331-5LU4A",
+          "part_type": "Headlamp",
+          "side": "R",
+          "vehicles": 4
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Vrosabex 77752N",
+          "description": "Headlamp",
+          "dim_a": 449,
+          "dim_b": 246,
+          "row": "RAE00480-1",
+          "side": "L",
+          "supplier": "Raethal"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Vrosabex",
+        "dim_a": 449,
+        "dim_b": 246,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "77752N",
+        "oem_links": [
+          {
+            "brand": "Vudris",
+            "dim_a": 449,
+            "dim_b": 246,
+            "fits": [
+              "Vudris Saefiov (1999-2003), engines VB63, VB88",
+              "Vudris Stio (2018-2027), engines VB63, VB88"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "76331-5LU4A",
+            "part_type": "Headlamp",
+            "side": "R",
+            "vehicles": 4
+          }
+        ],
+        "part_type": "Headlamp",
+        "side": "R"
+      },
+      "to_key": "VROSABEX|77752N"
+    },
+    {
+      "from": {
+        "brand": "Miorin",
+        "dim_a": 118,
+        "dim_b": 18,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "17160",
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "from_key": "MIORIN|17160",
+      "id": "main-18",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Furaepael",
+          "dim_a": 135,
+          "dim_b": 35,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "42 571 04",
+          "part_type": "Track rod end",
+          "side": "L"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": " Vrifaell 79.8094-W",
+          "description": "Track rod end",
+          "dim_a": null,
+          "dim_b": 18,
+          "row": "DRU00089-0",
+          "side": "L",
+          "supplier": "Drudax"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Vrifaell",
+        "dim_a": 135,
+        "dim_b": 18,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "79.8094-W",
+        "oem_links": [
+          {
+            "brand": "Thovroll",
+            "dim_a": 118,
+            "dim_b": 18,
+            "fits": [
+              "Thovroll Vost (2001-2006), engines TA29, TA62"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "LZ-22102840",
+            "part_type": "Track rod end",
+            "side": "L",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "to_key": "VRIFAELL|798094W"
+    },
+    {
+      "from": {
+        "brand": "Vrosabex",
+        "dim_a": 354,
+        "dim_b": 13,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "64601D",
+        "part_type": "Shock absorber",
+        "side": "R"
+      },
+      "from_key": "VROSABEX|64601D",
+      "id": "main-19",
+      "independent_suppliers": 3,
+      "other_links": [
+        {
+          "brand": "NAELALL",
+          "known": false,
+          "number": "072713S"
+        },
+        {
+          "brand": "NAELALL",
+          "known": false,
+          "number": "072913S"
+        },
+        {
+          "brand": "Vrosabex",
+          "dim_a": 331,
+          "dim_b": 13,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "89 415 43",
+          "part_type": "Shock absorber",
+          "side": "R"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": " Kevaest 3W3 181 212 K",
+          "description": "Shock absorber",
+          "dim_a": 331,
+          "dim_b": 13,
+          "row": "BRU00986-0",
+          "side": "R",
+          "supplier": "Bruthurk"
+        },
+        {
+          "cross_reference": "3W3 181 212 K / naelall 07.2713-S / Vrosabex 89 415 43",
+          "description": "Shock absorber",
+          "dim_a": null,
+          "dim_b": 13,
+          "row": "DIO01096-0",
+          "side": "R",
+          "supplier": "Diokrugrio"
+        },
+        {
+          "cross_reference": "3W3 181 212 K / naelall 07.2713-S / Vrosabex 89 415 43",
+          "description": "Shock absorber",
+          "dim_a": null,
+          "dim_b": 13,
+          "row": "PAE01096-0",
+          "side": "R",
+          "supplier": "Paevriost"
+        },
+        {
+          "cross_reference": "KEVAEST 3W3 181 212 K",
+          "description": "Shock absorber",
+          "dim_a": 354,
+          "dim_b": null,
+          "row": "STA01091-0",
+          "side": "R",
+          "supplier": "Stagrimux"
+        }
+      ],
+      "seed": 205,
+      "stage": "main",
+      "to": {
+        "brand": "Kevaest",
+        "dim_a": 331,
+        "dim_b": 13,
+        "fits": [
+          "Kevaest Stoth (1998-2005), engines KC23, KC77"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "3W3 181 212 K",
+        "part_type": "Shock absorber",
+        "side": "R",
+        "vehicles": 2
+      },
+      "to_key": "KEVAEST|3W3181212K"
+    },
+    {
+      "from": {
+        "brand": "Mekagrior",
+        "dim_a": 130,
+        "dim_b": 51,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "621-7731",
+        "part_type": "Water pump",
+        "side": ""
+      },
+      "from_key": "MEKAGRIOR|6217731",
+      "id": "main-20",
+      "independent_suppliers": 2,
+      "other_links": [
+        {
+          "brand": "Filer",
+          "dim_a": 130,
+          "dim_b": 51,
+          "fits": [
+            "Filer Kratrall (2001-2005), engines FA36, FA65"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "4W6 553 518 L",
+          "part_type": "Water pump",
+          "side": "",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": " Laemind 75.6685-U",
+          "description": "Water pump",
+          "dim_a": 144,
+          "dim_b": null,
+          "row": "KRU01277-0",
+          "side": "",
+          "supplier": "Krunur"
+        },
+        {
+          "cross_reference": "laemind 75.6685-U",
+          "description": "Water pump",
+          "dim_a": 130,
+          "dim_b": 51,
+          "row": "TIB00387-1",
+          "side": "",
+          "supplier": "Tibrosiost"
+        }
+      ],
+      "seed": 203,
+      "stage": "main",
+      "to": {
+        "brand": "Laemind",
+        "dim_a": 130,
+        "dim_b": 65,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "75.6685-U",
+        "oem_links": [
+          {
+            "brand": "Filer",
+            "dim_a": 130,
+            "dim_b": 51,
+            "fits": [
+              "Filer Kratrall (2004-2005), engines FA36F, FA65F"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "2J2 732 042 D",
+            "part_type": "Water pump",
+            "side": "",
+            "vehicles": 2
+          },
+          {
+            "brand": "Filer",
+            "dim_a": 130,
+            "dim_b": 51,
+            "fits": [
+              "Filer Kratrall (2001-2005), engines FA36, FA65"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "4W6 553 518 L",
+            "part_type": "Water pump",
+            "side": "",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Water pump",
+        "side": ""
+      },
+      "to_key": "LAEMIND|756685U"
+    },
+    {
+      "from": {
+        "brand": "Thiodrael",
+        "dim_a": 395,
+        "dim_b": 196,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "57 599 90",
+        "part_type": "Headlamp",
+        "side": "R"
+      },
+      "from_key": "THIODRAEL|5759990",
+      "id": "main-21",
+      "independent_suppliers": 2,
+      "other_links": [
+        {
+          "brand": "PIOZAES",
+          "known": false,
+          "number": "442984R"
+        },
+        {
+          "brand": "Vobio",
+          "dim_a": 395,
+          "dim_b": 196,
+          "fits": [
+            "Vobio Mork (2009-2012), engines VB36F, VB49F"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "1244642795",
+          "part_type": "Headlamp",
+          "side": "R",
+          "vehicles": 2
+        },
+        {
+          "brand": "Vobio",
+          "dim_a": 395,
+          "dim_b": 196,
+          "fits": [
+            "Vobio Mork (2005-2012), engines VB36, VB49"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "2064814934",
+          "part_type": "Headlamp",
+          "side": "R",
+          "vehicles": 2
+        },
+        {
+          "brand": "Vrubrion",
+          "dim_a": 395,
+          "dim_b": 196,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "YVA-0166",
+          "part_type": "Headlamp",
+          "side": "L"
+        },
+        {
+          "brand": "VRUBRION",
+          "known": false,
+          "number": "YVA7166"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "4C4 545 816 H",
+          "description": "Headlamp",
+          "dim_a": 395,
+          "dim_b": 196,
+          "row": "LAT00904-1",
+          "side": "R",
+          "supplier": "Latrioth"
+        },
+        {
+          "cross_reference": "Padraell 4C4 545 816 H",
+          "description": "Headlamp",
+          "dim_a": null,
+          "dim_b": 196,
+          "row": "LEF00900-1",
+          "side": "R",
+          "supplier": "Lefelu"
+        },
+        {
+          "cross_reference": "4C4 545 816 H",
+          "description": "Headlamp",
+          "dim_a": 395,
+          "dim_b": 196,
+          "row": "STI00904-1",
+          "side": "R",
+          "supplier": "Stioplill"
+        }
+      ],
+      "seed": 201,
+      "stage": "main",
+      "to": {
+        "brand": "Padraell",
+        "dim_a": 395,
+        "dim_b": 196,
+        "fits": [
+          "Padraell Plex (2002-2008), engines PC21, PC41"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "4C4 545 816 H",
+        "part_type": "Headlamp",
+        "side": "R",
+        "vehicles": 2
+      },
+      "to_key": "PADRAELL|4C4545816H"
+    },
+    {
+      "from": {
+        "brand": "Vrifaell",
+        "dim_a": 416,
+        "dim_b": 17,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "26.7741-R",
+        "part_type": "Control arm",
+        "side": "L"
+      },
+      "from_key": "VRIFAELL|267741R",
+      "id": "main-22",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Ziokreth",
+          "dim_a": 416,
+          "dim_b": 17,
+          "fits": [
+            "Ziokreth Trioll (2009-2017), engines ZC68, ZC74"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "6C2 979 811 C",
+          "part_type": "Control arm",
+          "side": "L",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Vraerix H458683",
+          "description": "Control arm",
+          "dim_a": 433,
+          "dim_b": 34,
+          "row": "DIF01003-1",
+          "side": "L",
+          "supplier": "Difas"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Vraerix",
+        "dim_a": 416,
+        "dim_b": null,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "H458683",
+        "oem_links": [
+          {
+            "brand": "Ziokreth",
+            "dim_a": 416,
+            "dim_b": 17,
+            "fits": [
+              "Ziokreth Trioll (2009-2017), engines ZC68, ZC74"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "6C2 979 811 C",
+            "part_type": "Control arm",
+            "side": "L",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Control arm",
+        "side": ""
+      },
+      "to_key": "VRAERIX|H458683"
+    },
+    {
+      "from": {
+        "brand": "Kriobraeme",
+        "dim_a": 151,
+        "dim_b": 18,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "887-3822",
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "from_key": "KRIOBRAEME|8873822",
+      "id": "main-23",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Nurull",
+          "dim_a": 151,
+          "dim_b": 18,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "S-80658",
+          "part_type": "Track rod end",
+          "side": "L"
+        },
+        {
+          "brand": "STEKAS",
+          "known": false,
+          "number": "PU6623"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "Kruthioll N912889",
+          "description": "Track rod end",
+          "dim_a": 151,
+          "dim_b": 18,
+          "row": "PIO00545-0",
+          "side": "L",
+          "supplier": "Piodost"
+        }
+      ],
+      "seed": 202,
+      "stage": "main",
+      "to": {
+        "brand": "Kruthioll",
+        "dim_a": 151,
+        "dim_b": 18,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "N912889",
+        "oem_links": [
+          {
+            "brand": "Tretrir",
+            "dim_a": 151,
+            "dim_b": 18,
+            "fits": [
+              "Tretrir Fast (2006-2015), engines TB91, TB92",
+              "Tretrir Tost (2018-2023), engines TB91, TB92"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "15164-8SZ0J",
+            "part_type": "Track rod end",
+            "side": "L",
+            "vehicles": 4
+          }
+        ],
+        "part_type": "Track rod end",
+        "side": "L"
+      },
+      "to_key": "KRUTHIOLL|N912889"
+    },
+    {
+      "from": {
+        "brand": "Laemind",
+        "dim_a": 58,
+        "dim_b": 103,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "75.4863-N",
+        "part_type": "Brake caliper",
+        "side": "L"
+      },
+      "from_key": "LAEMIND|754863N",
+      "id": "main-24",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Thomoll",
+          "dim_a": 56,
+          "dim_b": 103,
+          "kind": "aftermarket",
+          "known": true,
+          "number": "91 384 76",
+          "part_type": "Brake caliper",
+          "side": "R"
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "MEKAGRIOR 493-4490",
+          "description": "Brake caliper",
+          "dim_a": 58,
+          "dim_b": null,
+          "row": "THA00649-0",
+          "side": "L",
+          "supplier": "Thaemuvior"
+        }
+      ],
+      "seed": 203,
+      "stage": "main",
+      "to": {
+        "brand": "Mekagrior",
+        "dim_a": 72,
+        "dim_b": 103,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "493-4490",
+        "oem_links": [
+          {
+            "brand": "Plibraen",
+            "dim_a": 58,
+            "dim_b": 103,
+            "fits": [
+              "Plibraen Drakrell (2001-2009), engines PB13, PB79",
+              "Plibraen Drustir (2016-2023), engines PB13, PB79"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "2639668331",
+            "part_type": "Brake caliper",
+            "side": "R",
+            "vehicles": 4
+          }
+        ],
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "to_key": "MEKAGRIOR|4934490"
+    },
+    {
+      "from": {
+        "brand": "Sekerox",
+        "dim_a": 305,
+        "dim_b": null,
+        "kind": "performance",
+        "known": true,
+        "number": "W-10162",
+        "part_type": "Brake disc",
+        "side": ""
+      },
+      "from_key": "SEKEROX|W10162",
+      "id": "main-25",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "MIORIN 40667",
+          "description": "Brake disc",
+          "dim_a": 305,
+          "dim_b": null,
+          "row": "KEN00234-0",
+          "side": "",
+          "supplier": "Kenal"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Miorin",
+        "dim_a": 305,
+        "dim_b": 23,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "40667",
+        "oem_links": [],
+        "part_type": "Brake disc",
+        "side": ""
+      },
+      "to_key": "MIORIN|40667"
+    },
+    {
+      "from": {
+        "brand": "Thiodrael",
+        "dim_a": 335,
+        "dim_b": 13,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "66 144 32",
+        "part_type": "Coil spring",
+        "side": ""
+      },
+      "from_key": "THIODRAEL|6614432",
+      "id": "main-26",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Kabu",
+          "dim_a": 335,
+          "dim_b": 13,
+          "fits": [
+            "Kabu Vaest (2002-2006), engines KD75, KD91"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "93326-1ED1G",
+          "part_type": "Coil spring",
+          "side": "",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": " Vrubrion NSA-1894",
+          "description": "Coil spring",
+          "dim_a": 335,
+          "dim_b": null,
+          "row": "LEF00963-1",
+          "side": "",
+          "supplier": "Lefelu"
+        }
+      ],
+      "seed": 201,
+      "stage": "main",
+      "to": {
+        "brand": "Vrubrion",
+        "dim_a": 335,
+        "dim_b": 13,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "NSA-1894",
+        "oem_links": [
+          {
+            "brand": "Kabu",
+            "dim_a": 335,
+            "dim_b": 13,
+            "fits": [
+              "Kabu Vaest (2002-2006), engines KD75, KD91"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "93326-1ED1G",
+            "part_type": "Coil spring",
+            "side": "",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Coil spring",
+        "side": ""
+      },
+      "to_key": "VRUBRION|NSA1894"
+    },
+    {
+      "from": {
+        "brand": "Furaepael",
+        "dim_a": 86,
+        "dim_b": 76,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "67 908 89",
+        "part_type": "Wheel bearing",
+        "side": ""
+      },
+      "from_key": "FURAEPAEL|6790889",
+      "id": "main-27",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "Rubull",
+          "dim_a": 69,
+          "dim_b": 59,
+          "fits": [
+            "Rubull Fiosill (1998-2003), engines RC22, RC77"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "34264-5AF9K",
+          "part_type": "Wheel bearing",
+          "side": "",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": " Vraerix F911321",
+          "description": "Wheel bearing",
+          "dim_a": 86,
+          "dim_b": null,
+          "row": "DIF00503-1",
+          "side": "",
+          "supplier": "Difas"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Vraerix",
+        "dim_a": 69,
+        "dim_b": 59,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "F911321",
+        "oem_links": [
+          {
+            "brand": "Draenix",
+            "dim_a": 99,
+            "dim_b": 49,
+            "fits": [
+              "Draenix Maedrior (2014-2019), engines DA45, DA95",
+              "Draenix Stust (2005-2010), engines DA45, DA95"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "0019787117",
+            "part_type": "Wheel bearing",
+            "side": "",
+            "vehicles": 4
+          }
+        ],
+        "part_type": "Wheel bearing",
+        "side": ""
+      },
+      "to_key": "VRAERIX|F911321"
+    },
+    {
+      "from": {
+        "brand": "Vioplioll",
+        "dim_a": 129,
+        "dim_b": 45,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "947-1811",
+        "part_type": "Water pump",
+        "side": ""
+      },
+      "from_key": "VIOPLIOLL|9471811",
+      "id": "main-28",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": " Vigriol VSC-9649",
+          "description": "Water pump",
+          "dim_a": 129,
+          "dim_b": 45,
+          "row": "DRU01198-0",
+          "side": "",
+          "supplier": "Drudax"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Vigriol",
+        "dim_a": null,
+        "dim_b": 45,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "VSC-9649",
+        "oem_links": [],
+        "part_type": "Water pump",
+        "side": ""
+      },
+      "to_key": "VIGRIOL|VSC9649"
+    },
+    {
+      "from": {
+        "brand": "Vigriol",
+        "dim_a": 34,
+        "dim_b": 106,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "KUF-8128",
+        "part_type": "Brake caliper",
+        "side": "R"
+      },
+      "from_key": "VIGRIOL|KUF8128",
+      "id": "main-29",
+      "independent_suppliers": 1,
+      "other_links": [
+        {
+          "brand": "FURAEPAEL",
+          "known": false,
+          "number": "1944363"
+        },
+        {
+          "brand": "Rubull",
+          "dim_a": 34,
+          "dim_b": 106,
+          "fits": [
+            "Rubull Saeplell (2016-2020), engines RA65, RA67"
+          ],
+          "kind": "oem",
+          "known": true,
+          "number": "32517-1TR0H",
+          "part_type": "Brake caliper",
+          "side": "R",
+          "vehicles": 2
+        }
+      ],
+      "rows": [
+        {
+          "cross_reference": "ziokreth 4N2 712 080 K / Furaepael 19 443 63",
+          "description": "Brake caliper",
+          "dim_a": 34,
+          "dim_b": null,
+          "row": "BIO00329-1",
+          "side": "R",
+          "supplier": "Biofionix"
+        },
+        {
+          "cross_reference": "ziokreth 4N2 712 080 K / Furaepael 19 443 63",
+          "description": "Brake caliper",
+          "dim_a": 34,
+          "dim_b": null,
+          "row": "LAN00329-1",
+          "side": "R",
+          "supplier": "Lanaepe"
+        }
+      ],
+      "seed": 204,
+      "stage": "main",
+      "to": {
+        "brand": "Ziokreth",
+        "dim_a": 34,
+        "dim_b": 106,
+        "fits": [
+          "Ziokreth Trimaest (1998-2007), engines ZB13, ZB34",
+          "Ziokreth Vrion (2013-2020), engines ZB13, ZB34"
+        ],
+        "kind": "oem",
+        "known": true,
+        "number": "4N2 712 080 K",
+        "part_type": "Brake caliper",
+        "side": "R",
+        "vehicles": 4
+      },
+      "to_key": "ZIOKRETH|4N2712080K"
+    },
+    {
+      "from": {
+        "brand": "Lukrost",
+        "dim_a": null,
+        "dim_b": 22,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "155613",
+        "part_type": "Shock absorber",
+        "side": ""
+      },
+      "from_key": "LUKROST|155613",
+      "id": "main-30",
+      "independent_suppliers": 1,
+      "other_links": [],
+      "rows": [
+        {
+          "cross_reference": "Thiodrael 40 271 57",
+          "description": "Shock absorber",
+          "dim_a": null,
+          "dim_b": 22,
+          "row": "VOK00099-0",
+          "side": "",
+          "supplier": "Vokaethex"
+        }
+      ],
+      "seed": 201,
+      "stage": "main",
+      "to": {
+        "brand": "Thiodrael",
+        "dim_a": 546,
+        "dim_b": 22,
+        "kind": "aftermarket",
+        "known": true,
+        "number": "40 271 57",
+        "oem_links": [
+          {
+            "brand": "Tobios",
+            "dim_a": 546,
+            "dim_b": 22,
+            "fits": [
+              "Tobios Tesu (2003-2010), engines TC70, TC89"
+            ],
+            "kind": "oem",
+            "known": true,
+            "number": "97.67.3 515 499",
+            "part_type": "Shock absorber",
+            "side": "L",
+            "vehicles": 2
+          }
+        ],
+        "part_type": "Shock absorber",
+        "side": "L"
+      },
+      "to_key": "THIODRAEL|4027157"
+    }
+  ],
+  "sample_seed": 11
+}

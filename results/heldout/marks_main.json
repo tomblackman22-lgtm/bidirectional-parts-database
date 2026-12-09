@@ -1,0 +1,318 @@
+{
+  "fictional": true,
+  "links": 30,
+  "owner_agrees_with_truth": 0.3667,
+  "owner_agrees_with_validator": 0.8333,
+  "owner_trusted": 11,
+  "right_links": 30,
+  "rows": [
+    {
+      "id": "main-01",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-02",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-03",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-04",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_b disagrees"
+    },
+    {
+      "id": "main-05",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-06",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-07",
+      "looks_wrong": "side convention",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-08",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-09",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-10",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "side disagrees"
+    },
+    {
+      "id": "main-11",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_b disagrees"
+    },
+    {
+      "id": "main-12",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_a disagrees"
+    },
+    {
+      "id": "main-13",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-14",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-15",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_a disagrees"
+    },
+    {
+      "id": "main-16",
+      "looks_wrong": "measured differently",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_a disagrees"
+    },
+    {
+      "id": "main-17",
+      "looks_wrong": "side convention",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "side disagrees"
+    },
+    {
+      "id": "main-18",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_a disagrees"
+    },
+    {
+      "id": "main-19",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_a disagrees"
+    },
+    {
+      "id": "main-20",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_b disagrees"
+    },
+    {
+      "id": "main-21",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-22",
+      "looks_wrong": "measured differently",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-23",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-24",
+      "looks_wrong": "side convention",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "side disagrees"
+    },
+    {
+      "id": "main-25",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-26",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-27",
+      "looks_wrong": "measured differently",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "rejected",
+      "validator_reason": "dim_a disagrees"
+    },
+    {
+      "id": "main-28",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-29",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": true,
+      "planted_error": "",
+      "right": true,
+      "validator": "validated",
+      "validator_reason": ""
+    },
+    {
+      "id": "main-30",
+      "looks_wrong": "",
+      "owner_note": "",
+      "owner_trusts": false,
+      "planted_error": "",
+      "right": true,
+      "validator": "unvalidated",
+      "validator_reason": ""
+    }
+  ],
+  "stage": "main",
+  "validator": {
+    "code_unchanged": true,
+    "settings_unchanged": true,
+    "tag": "validator-v1"
+  },
+  "validator_agrees_with_truth": 0.4,
+  "validator_validated": 12
+}

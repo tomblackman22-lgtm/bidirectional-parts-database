@@ -141,3 +141,9 @@ Known limits, accepted as they are:
 **Why:** in runs 02 and 03, most of the right fitments the validator lost came from links stated by one supplier with one attribute missing. Across the development seeds there were 6,688 such right links and 42 wrong ones. The plan's rule ("two independent suppliers, or every attribute known and agreeing") left all of them unvalidated.
 
 **Limits:** the level is tuned on the development seeds only, one value per run, and frozen at `validator-v1`. The held-out seeds then test it.
+
+## Phase 4: no second validator
+
+**Decision (9 December 2026, owner):** no `validator-v2`. The project continues with `validator-v1` as tested on the held-out seeds.
+
+After the trial marks, the owner pointed out that attributes should do more of the work. The attributes that decide fit vary by part type. More matching attributes should mean more confidence. A match against the OEM part is worth more than a match against another aftermarket part, because the OEM part is the most accurate source. These ideas are recorded in [IDEAS.md](IDEAS.md) and are not built. Building them would need new development runs and fresh held-out seeds.

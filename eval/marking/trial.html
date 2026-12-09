@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-GB"><head><meta charset="utf-8"><title>Blind link marking (trial)</title>
+<style>
+body{font-family:system-ui,sans-serif;max-width:900px;margin:2em auto;padding:0 1em;color:#222}
+.notice{background:#fff4d6;padding:.6em 1em;border-radius:6px}
+table{border-collapse:collapse;width:100%;margin:.6em 0}
+td,th{border:1px solid #ccc;padding:.35em .5em;text-align:left;vertical-align:top}
+th{background:#f3f3f3}
+button{font-size:1.05em;padding:.5em 1.2em;margin:.3em .4em .3em 0;cursor:pointer}
+textarea{width:100%;height:4em}
+.progress{color:#666}
+</style></head><body>
+<p class="notice"><b>All data on this page is fictional.</b> No real make, brand, part number
+or vehicle.</p>
+<h1>Blind link marking: trial</h1>
+<p>Each card is one cross-reference: a supplier says the listed part is equivalent to the cited
+part. You see the same evidence the validator saw, but not its verdict. Mark whether you would
+trust this link to pass fitment on. Add a note if it helps.</p>
+<p class="progress" id="progress"></p>
+<div id="card"></div>
+<div id="done" hidden><p>All marked. Download the file and send it back in the chat.</p>
+<button onclick="download()">Download owner_marks_trial.json</button></div>
+<script>
+const LINKS = [{"id": "trial-01", "stage": "trial", "seed": 204, "from_key": "VRIFAELL|828608W", "to_key": "THOVROLL|CK20004179", "from": {"known": true, "brand": "Vrifaell", "kind": "aftermarket", "number": "82.8608-W", "part_type": "Drop link", "side": "", "dim_a": null, "dim_b": 12}, "to": {"known": true, "brand": "Thovroll", "kind": "oem", "number": "CK-20004179", "part_type": "Drop link", "side": "", "dim_a": 313, "dim_b": 12, "vehicles": 2}, "rows": [{"supplier": "Difas", "row": "DIF01496-0", "description": "Drop link", "side": "", "dim_a": null, "dim_b": 29, "cross_reference": "THOVROLL CK-20004179"}], "independent_suppliers": 1}, {"id": "trial-02", "stage": "trial", "seed": 204, "from_key": "TALOKRUST|MT5048", "to_key": "VIOPLIOLL|7000811", "from": {"known": true, "brand": "Talokrust", "kind": "performance", "number": "MT 5048", "part_type": "Control arm", "side": "R", "dim_a": 287, "dim_b": 25}, "to": {"known": true, "brand": "Vioplioll", "kind": "aftermarket", "number": "700-0811", "part_type": "Control arm", "side": "R", "dim_a": 285, "dim_b": 25}, "rows": [{"supplier": "Kenal", "row": "KEN00408-0", "description": "Control arm", "side": "R", "dim_a": 287, "dim_b": 25, "cross_reference": " Vioplioll 700-0811"}], "independent_suppliers": 1}, {"id": "trial-03", "stage": "trial", "seed": 205, "from_key": "STUKIGRUS|6635285", "to_key": "NAELALL|949449D", "from": {"known": true, "brand": "Stukigrus", "kind": "aftermarket", "number": "66 352 85", "part_type": "Brake disc", "side": "", "dim_a": 285, "dim_b": 15}, "to": {"known": true, "brand": "Naelall", "kind": "aftermarket", "number": "94.9449-D", "part_type": "Brake disc", "side": "", "dim_a": null, "dim_b": null}, "rows": [{"supplier": "Viplikrav", "row": "VIP01020-0", "description": "Brake disc", "side": "", "dim_a": null, "dim_b": 15, "cross_reference": "naelall 94.9449-D"}], "independent_suppliers": 1}, {"id": "trial-04", "stage": "trial", "seed": 204, "from_key": "VRIFAELL|484984F", "to_key": "RUBULL|405603ER9E", "from": {"known": true, "brand": "Vrifaell", "kind": "aftermarket", "number": "48.4984-F", "part_type": "Shock absorber", "side": "L", "dim_a": 358, "dim_b": 30}, "to": {"known": true, "brand": "Rubull", "kind": "oem", "number": "40560-3ER9E", "part_type": "Shock absorber", "side": "L", "dim_a": 358, "dim_b": 13, "vehicles": 4}, "rows": [{"supplier": "Biofionix", "row": "BIO01209-0", "description": "Shock absorber", "side": "R", "dim_a": 358, "dim_b": null, "cross_reference": "40560-3ER9E"}, {"supplier": "Difas", "row": "DIF01203-0", "description": "Shock absorber", "side": "L", "dim_a": 375, "dim_b": 30, "cross_reference": " Rubull 40560 3ER9E"}], "independent_suppliers": 2}, {"id": "trial-05", "stage": "trial", "seed": 205, "from_key": "PAEBIOTH|N21440", "to_key": "NAELALL|586128K", "from": {"known": true, "brand": "Paebioth", "kind": "aftermarket", "number": "N-21440", "part_type": "Track rod end", "side": "L", "dim_a": null, "dim_b": 14}, "to": {"known": true, "brand": "Naelall", "kind": "aftermarket", "number": "58.6128-K", "part_type": "Track rod end", "side": "R", "dim_a": 122, "dim_b": 14}, "rows": [{"supplier": "Viplikrav", "row": "VIP00271-0", "description": "Track rod end", "side": "L", "dim_a": null, "dim_b": 14, "cross_reference": "NAELALL 58.6128-K"}], "independent_suppliers": 1}];
+const marks = {};
+let i = 0;
+function cell(v){return (v===null||v===undefined||v==="")?"<i>not given</i>":String(v)}
+function part(p){
+  if(!p.known) return `<tr><td colspan=6>${p.brand} ${p.number}: <b>not in any catalogue
+    or the OEM list</b></td></tr>`;
+  const fits = p.vehicles!==undefined ? ` (fits ${p.vehicles} vehicles)` : "";
+  return `<tr><td>${p.brand} (${p.kind})</td><td>${p.number}${fits}</td><td>${cell(p.part_type)}</td>
+    <td>${cell(p.side)}</td><td>${cell(p.dim_a)}</td><td>${cell(p.dim_b)}</td></tr>`;
+}
+function show(){
+  if(i>=LINKS.length){document.getElementById("card").innerHTML="";
+    document.getElementById("done").hidden=false;
+    document.getElementById("progress").textContent=`${LINKS.length} of ${LINKS.length}`;return}
+  const l=LINKS[i];
+  document.getElementById("progress").textContent=`Link ${i+1} of ${LINKS.length} (${l.id})`;
+  const rows=l.rows.map(r=>`<tr><td>${r.supplier}</td><td>${r.description}</td><td>${cell(r.side)}</td>
+    <td>${cell(r.dim_a)}</td><td>${cell(r.dim_b)}</td><td><code>${r.cross_reference}</code></td></tr>`).join("");
+  document.getElementById("card").innerHTML=`
+  <h2>Listed part and cited part</h2>
+  <table><tr><th>Brand</th><th>Number</th><th>Part type</th><th>Side</th><th>Size A (mm)</th>
+  <th>Size B (mm)</th></tr>${part(l.from)}${part(l.to)}</table>
+  <p>Listed part: most common values across every supplier row that lists it.</p>
+  <h2>Supplier rows making this claim</h2>
+  <table><tr><th>Supplier</th><th>Description</th><th>Side</th><th>Size A</th><th>Size B</th>
+  <th>Cross-reference text</th></tr>${rows}</table>
+  <p>Independent suppliers (rows copied word for word from another supplier count once):
+  <b>${l.independent_suppliers}</b></p>
+  <textarea id="note" placeholder="Note (optional)"></textarea><br>
+  <button onclick="mark(true)">Trustworthy</button>
+  <button onclick="mark(false)">Not trustworthy</button>`;
+}
+function mark(ok){
+  const l=LINKS[i];
+  marks[l.id]={id:l.id,seed:l.seed,from_key:l.from_key,to_key:l.to_key,trustworthy:ok,
+    note:document.getElementById("note").value.trim()};
+  i++;show();
+}
+function download(){
+  const body=JSON.stringify({fictional:true,stage:"trial",marked_at:new Date().toISOString(),
+    marks:Object.values(marks)},null,2);
+  const a=document.createElement("a");
+  a.href=URL.createObjectURL(new Blob([body],{type:"application/json"}));
+  a.download="owner_marks_trial.json";a.click();
+}
+show();
+</script></body></html>
