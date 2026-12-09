@@ -163,7 +163,7 @@ textarea{width:100%;height:4em}
 or vehicle.</p>
 <h1>Blind link marking: __STAGE__</h1>
 <p>Each card is one cross-reference: a supplier says the listed part is equivalent to the cited
-part. You see the same evidence the validator saw, but not its verdict. Mark whether you would
+part. You see the evidence the validator saw (plus vehicle fitment, on the main page, which the validator does not use), but not its verdict. Mark whether you would
 trust this link to pass fitment on. Add a note if it helps.</p>
 <p class="progress" id="progress"></p>
 <div id="card"></div>
