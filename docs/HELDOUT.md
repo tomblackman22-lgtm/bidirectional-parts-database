@@ -142,4 +142,33 @@ confidence. A match against the OEM part counts for more than a match against an
 aftermarket part. These ideas are recorded in [IDEAS.md](IDEAS.md). The owner decided not
 to build a second validator ([DECISIONS.md](DECISIONS.md)).
 
-**Main (30 links).** Added once marked.
+**Main (30 links).** These cards also showed vehicle fitment, which the owner asked for:
+what the cited part fits and what the listed part's other cross-references fit. The
+validator does not use fitment, so on this page the owner had more evidence than it did.
+The owner trusted 11 of the 30 links and the validator accepted 12. The two agreed on
+83.3%<!-- src: results/heldout/marks_main.json#owner_agrees_with_validator pct --> of
+links. Against the truth, the owner was right on
+36.7%<!-- src: results/heldout/marks_main.json#owner_agrees_with_truth pct --> and the
+validator on
+40.0%<!-- src: results/heldout/marks_main.json#validator_agrees_with_truth pct -->.
+
+**A flaw in the sample: all 35 marked links are right links.** The marks therefore measure
+only how many right links each keeps, not whether wrong ones are caught. There are two
+causes:
+
+- Links citing a number found in no catalogue were left out, because there is nothing to
+  judge. Most planted wrong links are typos of that kind, so they never reached the pool.
+- The sample was drawn by the validator's status, not by the truth. Among the remaining
+  links, wrong ones are rare:
+  1.3%<!-- src: results/heldout/marks_pools.json#pools.validated.wrong_share pct --> of validated,
+  11.6%<!-- src: results/heldout/marks_pools.json#pools.rejected.wrong_share pct --> of rejected and
+  1.1%<!-- src: results/heldout/marks_pools.json#pools.unvalidated.wrong_share pct --> of unvalidated
+  links (counts in `results/heldout/marks_pools.json`). About two wrong links were
+  expected in the 35, and none came up.
+
+What the marks do show: shown one link at a time, the owner is about as cautious as the
+validator, and mostly for the same reasons. Of the 14 links the validator rejected for a
+side or size disagreement, the owner trusted 1. Most of those disagreements came from
+ordinary measuring gaps or from the story 7 and 8 suppliers' conventions. With fitment
+shown, the owner trusted 6 of 12 links and 5 of 18 without it. The numbers are too small
+to say whether fitment helped.
