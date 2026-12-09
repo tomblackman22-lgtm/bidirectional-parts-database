@@ -13,3 +13,8 @@ Good ideas that are out of scope for this build. Recorded here, not built.
   - Compare part types through a list of wordings, not exact text (story 6).
   - Check that the two parts' vehicle lists overlap (build years, trims, body styles) before
     passing fitment on, and store a replacement as one-way (stories 1, 2, 3 and 5).
+- From the owner, after the Phase 4 trial marks (not built; see DECISIONS.md):
+  - Give each part type its own set of fit-deciding attributes, each marked as exact or
+    within a stated tolerance.
+  - Make confidence grow with the number of matching attributes.
+  - Weight a match against the OEM part above a match against another aftermarket part.
