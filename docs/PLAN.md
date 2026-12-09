@@ -1,7 +1,7 @@
 # Plan (Phase 0)
 
-Status: **proposed, awaiting the owner's approval.** Once approved, this plan is followed
-phase by phase; any change to it is recorded in [DECISIONS.md](DECISIONS.md).
+Status: **approved by the owner on 9 Dec 2026.** This plan is followed phase by phase;
+any change to it is recorded in [DECISIONS.md](DECISIONS.md).
 
 All names and numbers below are fictional.
 
@@ -235,7 +235,7 @@ share a number across brands, which is the reason for the composite key.
 2. Set an API key in `PARTSDB_ANTHROPIC_KEY`, and confirm Anthropic credit above the
    £10<!-- src: config.yaml#budget.cap_gbp --> cap. Then `make preflight` makes one small
    paid call.
-3. Approve this plan, especially sections 1, 4, 5 and 8.
+3. Approve this plan. Done 9 Dec 2026, including the extra run in section 8.
 4. Approve the real-name block-list (shown in chat, not committed).
 5. Data question: decided on 9 Dec (option B, section 3.1). For Phase 1, the owner names
    the source folders and confirms the business owns them.

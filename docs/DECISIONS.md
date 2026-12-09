@@ -103,3 +103,12 @@ in this file, `docs/IDEAS.md` and the generated `docs/COSTS.md`.
 **Reused setup.** The CI checks, cost ledger, preflight and resumable-run code come from
 the owner's previous portfolio project, where they were proven. They were adapted rather
 than rewritten, and a check for real names was added.
+
+**Plan approved (owner, 9 Dec 2026).** The owner approved [PLAN.md](PLAN.md) as written,
+including:
+- the `BRAND|NUMBER` identity key;
+- the planted errors;
+- the evidence a link needs before it is validated;
+- the extra "number-only key" baseline run added to the planned runs.
+
+Any later change to the plan is recorded here before it is made.
