@@ -1,0 +1,37 @@
+[project]
+name = "bidirectional-parts-database"
+version = "0.1.0"
+description = "A parts lookup that works in both directions, measured on a fictional parts catalogue with planted cross-reference errors."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "anthropic==2.13.0",
+    "pyyaml>=6.0,<7",
+]
+
+[project.scripts]
+partsdb = "partsdb.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2,<10",
+    "ruff>=0.17,<0.18",
+]
+
+[build-system]
+requires = ["uv_build>=0.11,<0.12"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "partsdb"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

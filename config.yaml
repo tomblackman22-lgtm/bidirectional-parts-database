@@ -1,0 +1,40 @@
+# All tunables live here. Paths are relative to the repository root.
+
+# Hypothesis thresholds from the brief. Documents quote these through source tags.
+hypotheses:
+  h2:
+    wrong_removed_min: 0.80   # share of the baseline's wrong fitments the validator removes
+    correct_kept_min: 0.90    # share of true fitments the validator keeps
+  h3:
+    round_trip_min: 0.99      # share of parts whose OEM round trip returns the start part
+
+# Part-number identity (owner's decision, 9 Dec 2026; docs/PLAN.md section 1).
+identity:
+  key_separator: "|"          # key = BRAND|NUMBER, both normalised
+
+# Data seeds. Development seeds are used for tuning; held-out seeds are generated only
+# after the validator-v1 tag exists (brief, section E5).
+seeds:
+  development: [101, 102, 103, 104, 105]
+
+budget:
+  cap_gbp: 10.00
+
+# Model name and prices checked against Anthropic's model documentation on 2026-12-09.
+models:
+  extract: claude-opus-5-5
+pricing_usd_per_mtok:   # cache_write is the 5-minute rate
+  claude-opus-5-5: {input: 4.00, output: 20.00, cache_write: 5.00, cache_read: 0.20}
+usd_to_gbp: 0.79
+
+paths:
+  ledger: runs/ledger.jsonl   # every paid API call, committed
+  costs_doc: docs/COSTS.md    # generated from the ledger
+
+# Commit identity rules checked in CI.
+git_identity:
+  allowed_author_emails:
+    - 296997766+tomblackman22-lgtm@users.noreply.github.com
+  allowed_committer_emails:
+    - 296997766+tomblackman22-lgtm@users.noreply.github.com
+    - noreply@github.com   # GitHub's own committer on web merges
