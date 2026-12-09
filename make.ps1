@@ -1,6 +1,6 @@
 # Windows equivalent of the Makefile. Usage: powershell -File make.ps1 <target>
 # Targets: check (default), lint, test, scan, names, emails, numbers, generate, calibrate,
-#          extraction, preflight, costs, heldout, roundtrip
+#          extraction, preflight, costs, heldout, roundtrip, site, site-check
 param([string]$Target = "check")
 $ErrorActionPreference = "Stop"
 
@@ -24,6 +24,8 @@ $targets = @{
     costs     = { Invoke-Step uv, run, --locked, partsdb, costs }
     heldout   = { Invoke-Step uv, run, --locked, partsdb, heldout }
     roundtrip = { Invoke-Step uv, run, --locked, partsdb, roundtrip }
+    site      = { Invoke-Step uv, run, --locked, partsdb, site }
+    "site-check" = { Invoke-Step uv, run, --locked, python, scripts/check_site_offline.py }
 }
 
 if ($Target -eq "check") {
