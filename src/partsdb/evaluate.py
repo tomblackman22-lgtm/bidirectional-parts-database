@@ -638,3 +638,75 @@ def story_breakdown(out_dir: Path | None = None) -> dict:
         (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
     )
     return result
+
+
+def compare_marks(stage: str, out_dir: Path | None = None) -> dict:
+    """The owner's blind marks set beside validator-v1's decisions and the truth.
+
+    The validator's decisions are recomputed with the frozen code and settings; they are
+    the same decisions as in the held-out run.
+    """
+    from partsdb.database import connect
+    from partsdb.validator import Settings, decide
+
+    frozen = validator_unchanged()
+    if not (frozen["code_unchanged"] and frozen["settings_unchanged"]):
+        raise SystemExit(f"The validator has changed since the tag: {frozen}")
+    marks_path = repo_path(f"eval/marking/owner_marks_{stage}.json")
+    marks = json.loads(marks_path.read_text(encoding="utf-8"))["marks"]
+    settings = Settings.from_config(load_config())
+    decisions: dict[int, dict] = {}
+    truth: dict[int, dict] = {}
+    rows = []
+    for m in marks:
+        seed = m["seed"]
+        if seed not in decisions:
+            con = connect(seed_dir(seed) / "parts.sqlite")
+            decisions[seed] = decide(con, settings)
+            con.close()
+            truth[seed] = {}
+            with open(seed_dir(seed) / TRUTH_DIR / "claims.csv", encoding="utf-8", newline="") as f:
+                for c in csv.DictReader(f):
+                    key = (c["from_key"], part_key(c["written_brand"], c["written_number"]))
+                    prev = truth[seed].get(key)
+                    if prev is None or c["correct"] == "0":
+                        truth[seed][key] = c
+        key = (m["from_key"], m["to_key"])
+        d, c = decisions[seed][key], truth[seed][key]
+        rows.append({
+            "id": m["id"], "owner_trusts": m["trustworthy"], "owner_note": m["note"],
+            "validator": d.status, "validator_reason": d.evidence.get("failed", ""),
+            "right": c["correct"] == "1", "planted_error": c["error_type"],
+            "looks_wrong": c["looks_wrong"],
+        })  # fmt: skip
+
+    def agree(a, b) -> float:
+        return round(sum(a(r) == b(r) for r in rows) / len(rows), 4)
+
+    def owner(r):
+        return r["owner_trusts"]
+
+    def validator(r):
+        return r["validator"] == "validated"
+
+    def right(r):
+        return r["right"]
+
+    result = {
+        "fictional": True,
+        "stage": stage,
+        "links": len(rows),
+        "right_links": sum(r["right"] for r in rows),
+        "owner_trusted": sum(r["owner_trusts"] for r in rows),
+        "validator_validated": sum(validator(r) for r in rows),
+        "owner_agrees_with_truth": agree(owner, right),
+        "validator_agrees_with_truth": agree(validator, right),
+        "owner_agrees_with_validator": agree(owner, validator),
+        "validator": frozen,
+        "rows": rows,
+    }
+    out_dir = out_dir or repo_path("results/heldout")
+    (out_dir / f"marks_{stage}.json").write_bytes(
+        (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    )
+    return result
