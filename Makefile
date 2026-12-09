@@ -1,4 +1,4 @@
-.PHONY: check lint test scan names emails numbers generate calibrate preflight costs
+.PHONY: check lint test scan names emails numbers generate calibrate extraction preflight costs
 
 # Everything CI runs that needs no API key. On Windows: powershell -File make.ps1 <target>
 check: lint test scan names emails numbers
@@ -29,6 +29,10 @@ generate:
 # Private: reads the owner's own data from PARTSDB_CALIBRATION_SOURCE. Never run in CI.
 calibrate:
 	uv run --locked --group calibrate python calibrate/measure.py
+
+# Paid: Phase 2 extraction measurement (model calls on the labelled sample; resumable).
+extraction:
+	uv run --locked partsdb extraction
 
 # Paid: one minimal model call. Needs an API key.
 preflight:
