@@ -8,6 +8,20 @@ was built and measured on a fictional parts catalogue where the right answers ar
 **All data in this repository is fictional.** No real vehicle, maker, brand, part number or
 fitment appears anywhere ([why](#about-the-data)).
 
+> **For demonstration only.** This project shows how a bidirectional parts database works
+> and how its checks can be measured. It is not a parts catalogue and must not be used to
+> choose a part for a vehicle. The results come from a small generated sample, and its
+> limits are known and stated up front:
+>
+> - The catalogue is invented. Its error mix is set from aggregate figures, but the rate of
+>   wrong links is assumed, because real files do not record which links are wrong.
+> - Supplier notes come from a handful of templates, so they are far tidier than real ones.
+> - The sample is small: five development worlds and five held-out worlds, so the ranges are
+>   wide.
+> - The checks were tuned on the development worlds and lost accuracy on the held-out ones.
+>
+> The full list is in [Limits, and what real data would need](#limits-and-what-real-data-would-need).
+
 ## Terms
 
 - **Manufacturer (OEM) part:** a part number issued by a vehicle maker.

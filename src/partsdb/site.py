@@ -33,7 +33,9 @@ KIND = {"oem": "o", "aftermarket": "a", "performance": "p"}
 STATUS = {"validated": "v", "unvalidated": "u", "rejected": "r"}
 NOTICE = (
     '<p class="notice" role="note"><strong>All data on this site is fictional.</strong> '
-    "Every make, model, brand and part number is invented. None is a real product.</p>"
+    "Every make, model, brand and part number is invented. None is a real product. "
+    "This is a demonstration built on a small generated sample, not a parts catalogue: "
+    "do not use it to choose a part for a vehicle.</p>"
 )
 
 
