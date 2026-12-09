@@ -1,0 +1,73 @@
+/* Demo site. Colours from the reference chart palette; nothing relies on colour alone. */
+:root {
+  color-scheme: light dark;
+  --surface: #ffffff; --text: #191919; --text-2: #666666; --line: #e7e7e7; --axis: #c2c2c2;
+  --series-1: #257de0; --notice: #fff4d6; --notice-text: #191919; --warn: #fdecec;
+  --link: #1859a8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #191919; --text: #efefef; --text-2: #9c9c9c; --line: #303030; --axis: #474747;
+    --series-1: #3a8eea; --notice: #3a3214; --notice-text: #efefef; --warn: #3a1d1d;
+    --link: #8cbcf5;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0 auto; max-width: 52rem; padding: 0 1rem 2rem; background: var(--surface);
+  color: var(--text); font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+a { color: var(--link); }
+nav { display: flex; gap: 1rem; padding: .75rem 0; }
+nav a[aria-current="page"] { font-weight: 700; text-decoration: none; }
+nav a[aria-current="page"]::before { content: "▸ "; }
+.notice { background: var(--notice); color: var(--notice-text); padding: .6rem .9rem;
+  border-radius: 6px; border-left: 4px solid var(--text-2); }
+h1 { font-size: 1.5rem; line-height: 1.25; }
+h2 { font-size: 1.2rem; margin-top: 1.8rem; }
+h3 { font-size: 1.05rem; margin-top: 1.4rem; }
+label { font-weight: 700; display: block; margin-bottom: .3rem; }
+.row { display: flex; gap: .5rem; }
+input[type="search"] { flex: 1; min-width: 0; font-size: 1.05rem; padding: .55rem .6rem;
+  border: 1px solid var(--axis); border-radius: 6px; background: var(--surface); color: var(--text); }
+button { font-size: 1rem; padding: .55rem 1rem; border-radius: 6px; border: 1px solid var(--text-2);
+  background: var(--text); color: var(--surface); cursor: pointer; }
+:focus-visible { outline: 3px solid var(--series-1); outline-offset: 2px; }
+.hint, .range, .attrs, .kind, footer { color: var(--text-2); }
+.kind { font-size: .85em; }
+.examples { padding-left: 1.2rem; }
+.trail { list-style: none; padding: .5rem .75rem; margin: .5rem 0; border: 1px solid var(--line);
+  border-radius: 6px; }
+.trail li.link { margin: .25rem 0 .25rem 1.2rem; padding-left: .6rem; border-left: 2px solid var(--axis);
+  font-size: .95em; }
+.mark { font-weight: 700; display: inline-block; width: 1.1em; text-align: center; }
+.conflict { background: var(--warn); border: 2px solid var(--text); border-radius: 6px; padding: .2rem .9rem; }
+.other li { margin: .3rem 0; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; margin: .5rem 0; font-size: .95em; }
+th, td { text-align: left; padding: .35rem .5rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+caption { text-align: left; font-weight: 700; padding: .3rem 0; }
+.verdict { display: inline-block; font-size: .8em; font-weight: 700; border: 1.5px solid var(--text);
+  border-radius: 4px; padding: 0 .4rem; margin-left: .3rem; }
+figure { margin: 1rem 0; }
+.chart { width: 100%; height: auto; max-width: 480px; display: block; }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .axis { stroke: var(--axis); stroke-width: 1; }
+.chart .bar { fill: var(--series-1); }
+.chart .predicted { fill: none; stroke: var(--text-2); stroke-width: 2; stroke-dasharray: 5 3; }
+.chart .whisker { stroke: var(--text); stroke-width: 2; }
+.chart text { fill: var(--text); font-size: 17px; }
+.chart .tick { fill: var(--text-2); font-size: 15px; }
+figcaption { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .9em; color: var(--text-2); }
+.swatch { display: inline-block; width: 1rem; height: .8rem; vertical-align: -1px; border-radius: 2px; }
+.bar-swatch { background: var(--series-1); }
+.predicted-swatch { border: 2px dashed var(--text-2); }
+.legend ul { padding-left: 1.2rem; }
+@media (max-width: 30rem) {
+  body { font-size: 15px; }
+  .row { flex-direction: column; }
+  button { width: 100%; }
+}
+@media (forced-colors: active) {
+  .chart .bar { fill: CanvasText; }
+  .bar-swatch { background: CanvasText; }
+}
+#result:focus { outline: none; } /* focus is moved here for screen readers, not as a visible cue */

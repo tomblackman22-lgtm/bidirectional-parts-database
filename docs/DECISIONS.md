@@ -158,3 +158,11 @@ After the trial marks, the owner pointed out that attributes should do more of t
 - **Strict round trip** also requires that the part reaches no OEM part outside its true group.
 
 Both are reported over validated links (`validator-v1`) and over all claims as stated (the baseline), as the mean and range over the five held-out seeds. The literal round trip is also reported, to show that it is 100%. Parts whose true group has no OEM part are counted and left out. The validator code and settings must match the tag, as in Phase 4.
+
+## Phase 6: the demo site
+
+- **Data:** held-out seed 201, with `validator-v1`'s decisions. It is the data the results describe, and it includes the owner's stories and the one conflict. It is about 0.7 MB of embedded script, small enough for a phone.
+- **No fetching:** the data is a script file, not JSON fetched at run time. Browsers refuse to fetch local files when a page is opened from the file system, and the brief requires that it works that way.
+- **One lookup, two languages:** the page's lookup is JavaScript, so it is a second copy of `lookup.py`. A test runs it under Node on 300 parts and requires the same answers as the Python lookup.
+- **Checking it offline:** the browser pane in the development app does not run scripts on local files, so `scripts/check_site_offline.py` opens each page in headless Chrome with the network blocked. CI runs it too. The phone layout was checked at 375 pixels wide, served locally, with no horizontal overflow.
+- **Hosting:** GitHub Pages serves `docs/` (`.nojekyll` stops it reprocessing the pages). Pages needs the repository to be public, so the demo link is set up at publication (Phase 8).

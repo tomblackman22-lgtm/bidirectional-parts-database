@@ -1,0 +1,3500 @@
+{
+ "answers": [
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|0014980",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|0766057",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|2066421",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|3002696",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|28940",
+    "LUKROST|895472",
+    "THIODRAEL|3011519"
+   ],
+   "key": "BIOGRIOND|4608143",
+   "traced_oem": [
+    "RIOPLER|DH51907244"
+   ],
+   "vehicles": [
+    158,
+    159
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|5511750",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|6348131",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|7453163",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|001253",
+    "VRUBRION|FPC0730"
+   ],
+   "key": "BIOGRIOND|8374501",
+   "traced_oem": [
+    "RIOPLER|DK52450789"
+   ],
+   "vehicles": [
+    170,
+    171
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "BIOGRIOND|9570667",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|01006",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|D641775",
+    "THIODRAEL|0716162",
+    "VRUBRION|LKA4828"
+   ],
+   "key": "GREDIOR|06526",
+   "traced_oem": [
+    "TOBIOS|7812682282X"
+   ],
+   "vehicles": [
+    32,
+    33
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|15871",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|23028",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|5834755",
+    "LUKROST|594958",
+    "THIODRAEL|3518298",
+    "VRUBRION|EAN2903"
+   ],
+   "key": "GREDIOR|29213",
+   "traced_oem": [
+    "TOBIOS|26486134177"
+   ],
+   "vehicles": [
+    10,
+    11
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|854677",
+    "RAEDRI|F13856",
+    "THIODRAEL|2021750",
+    "VRUBRION|ADY0080"
+   ],
+   "key": "GREDIOR|37011",
+   "traced_oem": [
+    "PADRAELL|5F7804728E",
+    "VOBIO|8093536550"
+   ],
+   "vehicles": [
+    38,
+    39,
+    92,
+    93,
+    110,
+    111
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|45467",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|56052",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|Z859524",
+    "THIODRAEL|5169380"
+   ],
+   "key": "GREDIOR|62885",
+   "traced_oem": [
+    "VOBIO|7207247981"
+   ],
+   "vehicles": [
+    54,
+    55,
+    60,
+    61
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|9872875",
+    "TAEMITIS|Z851925",
+    "VRUBRION|VGJ7473"
+   ],
+   "key": "GREDIOR|72456",
+   "traced_oem": [
+    "RIOPLER|TY36940982"
+   ],
+   "vehicles": [
+    180,
+    181
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|79089",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|85789",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|93810",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "GREDIOR|SNF5296",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|5733535"
+   ],
+   "key": "KABU|050259KJ5C",
+   "traced_oem": [],
+   "vehicles": [
+    116,
+    117,
+    124,
+    125
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|101218CG7A",
+   "traced_oem": [],
+   "vehicles": [
+    114,
+    115
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|142472VA4C",
+   "traced_oem": [],
+   "vehicles": [
+    116,
+    117
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|8345981"
+   ],
+   "key": "KABU|211127JK4K",
+   "traced_oem": [],
+   "vehicles": [
+    144,
+    145
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|24102E",
+    "GREDIOR|43708",
+    "TAEMITIS|S455551",
+    "THIODRAEL|9927553"
+   ],
+   "key": "KABU|295821AC2A",
+   "traced_oem": [],
+   "vehicles": [
+    126,
+    127,
+    144,
+    145
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|362560MA4A",
+   "traced_oem": [],
+   "vehicles": [
+    128,
+    129
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|F769080",
+    "THIODRAEL|6227797"
+   ],
+   "key": "KABU|429608VU5G",
+   "traced_oem": [],
+   "vehicles": [
+    126,
+    127,
+    144,
+    145
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|520090GA9G",
+   "traced_oem": [],
+   "vehicles": [
+    120,
+    121
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|607329VC5A",
+   "traced_oem": [],
+   "vehicles": [
+    136,
+    137
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|S664929",
+    "VRUBRION|EKE1667"
+   ],
+   "key": "KABU|669434BP9B",
+   "traced_oem": [],
+   "vehicles": [
+    244,
+    245
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|G413653",
+    "VRUBRION|XPZ1713"
+   ],
+   "key": "KABU|738968FV1F",
+   "traced_oem": [],
+   "vehicles": [
+    120,
+    121
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|827345MY7E",
+   "traced_oem": [],
+   "vehicles": [
+    114,
+    115
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|906664WF4D",
+   "traced_oem": [],
+   "vehicles": [
+    122,
+    123
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "KABU|991612KS8F",
+   "traced_oem": [],
+   "vehicles": [
+    138,
+    139
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|W356044",
+    "VRUBRION|AMT0948"
+   ],
+   "key": "LUKROST|024840",
+   "traced_oem": [
+    "RIOPLER|PZ55060626"
+   ],
+   "vehicles": [
+    164,
+    165
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|064885",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|099033F",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|134534",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|59186",
+    "RAEDRI|S83993",
+    "THIODRAEL|5426949",
+    "VRUBRION|KBC3646"
+   ],
+   "key": "LUKROST|173085",
+   "traced_oem": [
+    "KABU|363217VS3D",
+    "KABU|532901PU6F",
+    "TOBIOS|07290019413",
+    "VOBIO|6304573064"
+   ],
+   "vehicles": [
+    26,
+    27,
+    50,
+    51,
+    130,
+    131,
+    286,
+    287
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|V58968",
+    "THIODRAEL|6030199"
+   ],
+   "key": "LUKROST|222178",
+   "traced_oem": [
+    "KABU|549934ND4H"
+   ],
+   "vehicles": [
+    118,
+    119
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|269615",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|314745",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|365771",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|412716",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|462968",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|D938358",
+    "TAEMITIS|ZAS6622",
+    "THIODRAEL|8444342",
+    "VRUBRION|ZBE4089"
+   ],
+   "key": "LUKROST|518703",
+   "traced_oem": [
+    "TOBIOS|72215916511",
+    "VOBIO|8665588360"
+   ],
+   "vehicles": [
+    10,
+    11,
+    56,
+    57
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|578638",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|630068",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|681863",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|H89891"
+   ],
+   "key": "LUKROST|724656",
+   "traced_oem": [
+    "KABU|186173CH9L",
+    "KABU|729321PD6B"
+   ],
+   "vehicles": [
+    128,
+    129,
+    134,
+    135
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|762327",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|9608522",
+    "RAEDRI|G42437",
+    "THIODRAEL|3589470"
+   ],
+   "key": "LUKROST|802894",
+   "traced_oem": [
+    "VOBIO|4855986669",
+    "VOBIO|7932917275"
+   ],
+   "vehicles": [
+    48,
+    49,
+    52,
+    53
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|840033",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|911776",
+    "THIODRAEL|0025896",
+    "VRUBRION|JAR0847"
+   ],
+   "key": "LUKROST|884425",
+   "traced_oem": [
+    "RIOPLER|CV70902135"
+   ],
+   "vehicles": [
+    170,
+    171,
+    178,
+    179
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|5911667",
+    "GREDIOR|88646",
+    "THIODRAEL|1527797"
+   ],
+   "key": "LUKROST|952850",
+   "traced_oem": [
+    "VOBIO|6422716503"
+   ],
+   "vehicles": [
+    64,
+    65
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "LUKROST|999411",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|03237M",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|08063T",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|11729E",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|14922K",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|18678T",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|23801B",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|26534R",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|29104A",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|32501X",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|35343K",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|37944Y",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|41319L",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|43872M",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|46308M",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|51704F",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|55539Y",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|59894X",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|63437V",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|66853J",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|70412M",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|73434Z",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|76768G",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|79639B",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|82977F",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|86167X",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|88942T",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|91981P",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|95540G",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MOSIRK|98812M",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|13696V",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|1499034"
+   ],
+   "key": "MUVAST|BD9078",
+   "traced_oem": [
+    "RIOPLER|AP4326418X"
+   ],
+   "vehicles": [
+    182,
+    183
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|EP7108",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|737363",
+    "TAEMITIS|S957317",
+    "THIODRAEL|4457573"
+   ],
+   "key": "MUVAST|GW2190",
+   "traced_oem": [
+    "PADRAELL|6T9702987C"
+   ],
+   "vehicles": [
+    104,
+    105
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|KD1434",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|520158",
+    "RAEDRI|H43475",
+    "THIODRAEL|5239508"
+   ],
+   "key": "MUVAST|MA8744",
+   "traced_oem": [
+    "VOBIO|7336442707"
+   ],
+   "vehicles": [
+    54,
+    55,
+    60,
+    61
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|PY0024",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|SS6280",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|UT5767",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|WX1643",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "MUVAST|YX5093",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|W93000",
+    "TAEMITIS|J202631",
+    "VRUBRION|KGM2105"
+   ],
+   "key": "PADRAELL|0H9749790A",
+   "traced_oem": [],
+   "vehicles": [
+    74,
+    75
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|0Y9434057F",
+   "traced_oem": [],
+   "vehicles": [
+    90,
+    91,
+    102,
+    103
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|1M3071777B",
+   "traced_oem": [],
+   "vehicles": [
+    100,
+    101
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|9969686"
+   ],
+   "key": "PADRAELL|1Y8325560C",
+   "traced_oem": [],
+   "vehicles": [
+    72,
+    73
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "VRUBRION|GAR7939"
+   ],
+   "key": "PADRAELL|2P9503735A",
+   "traced_oem": [],
+   "vehicles": [
+    84,
+    85
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|3F4890644B",
+   "traced_oem": [],
+   "vehicles": [
+    94,
+    95
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|3R4202239F",
+   "traced_oem": [],
+   "vehicles": [
+    84,
+    85
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "VRUBRION|KWJ4092"
+   ],
+   "key": "PADRAELL|4F4143472K",
+   "traced_oem": [],
+   "vehicles": [
+    76,
+    77
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|4W3891800L",
+   "traced_oem": [],
+   "vehicles": [
+    94,
+    95
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "MUVAST|ZZ2169",
+    "RAEDRI|P11796"
+   ],
+   "key": "PADRAELL|5K3441242K",
+   "traced_oem": [],
+   "vehicles": [
+    94,
+    95
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "VRUBRION|TFF9624"
+   ],
+   "key": "PADRAELL|5Y6722945B",
+   "traced_oem": [],
+   "vehicles": [
+    112,
+    113
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|6M4491428J",
+   "traced_oem": [],
+   "vehicles": [
+    76,
+    77
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|7C8512673F",
+   "traced_oem": [],
+   "vehicles": [
+    74,
+    75,
+    112,
+    113
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|C46819"
+   ],
+   "key": "PADRAELL|7W0622960A",
+   "traced_oem": [],
+   "vehicles": [
+    78,
+    79,
+    86,
+    87
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|8P3177091F",
+   "traced_oem": [],
+   "vehicles": [
+    80,
+    81
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|S38386",
+    "THIODRAEL|5691977"
+   ],
+   "key": "PADRAELL|9E7520532E",
+   "traced_oem": [],
+   "vehicles": [
+    84,
+    85
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "PADRAELL|9X6853814G",
+   "traced_oem": [],
+   "vehicles": [
+    68,
+    69
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|A37542",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|B06522",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|8709196"
+   ],
+   "key": "RAEDRI|B90604",
+   "traced_oem": [
+    "VOBIO|1514274068"
+   ],
+   "vehicles": [
+    52,
+    53,
+    66,
+    67
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|207112",
+    "THIODRAEL|4408626"
+   ],
+   "key": "RAEDRI|C99641",
+   "traced_oem": [
+    "PADRAELL|4T4167820E"
+   ],
+   "vehicles": [
+    80,
+    81
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|4445736"
+   ],
+   "key": "RAEDRI|D79154",
+   "traced_oem": [
+    "TOBIOS|28361591269",
+    "TOBIOS|65010089659",
+    "TOBIOS|78088659537"
+   ],
+   "vehicles": [
+    0,
+    1,
+    6,
+    7,
+    16,
+    17
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|3928531"
+   ],
+   "key": "RAEDRI|F10247",
+   "traced_oem": [
+    "VOBIO|8742808697",
+    "VOBIO|9676279412"
+   ],
+   "vehicles": [
+    50,
+    51,
+    60,
+    61
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|971073",
+    "THIODRAEL|0271129"
+   ],
+   "key": "RAEDRI|F90675",
+   "traced_oem": [
+    "RIOPLER|ZC56426272"
+   ],
+   "vehicles": [
+    148,
+    149,
+    160,
+    161
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|G63066",
+   "traced_oem": [
+    "KABU|784657AX1A"
+   ],
+   "vehicles": [
+    138,
+    139
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|H62635",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|3947794"
+   ],
+   "key": "RAEDRI|J47571",
+   "traced_oem": [
+    "PADRAELL|7N1934926L"
+   ],
+   "vehicles": [
+    78,
+    79
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|2702003",
+    "LUKROST|590154",
+    "TAEMITIS|H066438",
+    "THIODRAEL|2126143",
+    "VRUBRION|WRT6103"
+   ],
+   "key": "RAEDRI|J94448",
+   "traced_oem": [
+    "KABU|700364BU1B",
+    "TOBIOS|33730812995"
+   ],
+   "vehicles": [
+    14,
+    15,
+    114,
+    115
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|K41689",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|S909263",
+    "VRUBRION|BGS2581"
+   ],
+   "key": "RAEDRI|L33632",
+   "traced_oem": [
+    "PADRAELL|4Z4756780H"
+   ],
+   "vehicles": [
+    82,
+    83,
+    92,
+    93
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|M52146",
+   "traced_oem": [
+    "VOBIO|462074031X"
+   ],
+   "vehicles": [
+    44,
+    45
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|Y269887",
+    "THIODRAEL|0515218",
+    "VRUBRION|LVK1032"
+   ],
+   "key": "RAEDRI|N56719",
+   "traced_oem": [
+    "VOBIO|5364794640"
+   ],
+   "vehicles": [
+    50,
+    51
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|P16567",
+   "traced_oem": [
+    "RIOPLER|LZ26034351"
+   ],
+   "vehicles": [
+    180,
+    181,
+    184,
+    185
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|939060",
+    "THIODRAEL|7746507"
+   ],
+   "key": "RAEDRI|R16996",
+   "traced_oem": [
+    "VRUNORK|6506ZM303X"
+   ],
+   "vehicles": [
+    204,
+    205
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|8717829"
+   ],
+   "key": "RAEDRI|R81676",
+   "traced_oem": [
+    "PADRAELL|4M0018978J",
+    "PADRAELL|5E0731556G"
+   ],
+   "vehicles": [
+    76,
+    77,
+    350,
+    351
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|W17897"
+   ],
+   "key": "RAEDRI|S38800",
+   "traced_oem": [
+    "VOBIO|8604894922"
+   ],
+   "vehicles": [
+    64,
+    65
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|1751899",
+    "VRUBRION|MVG1389"
+   ],
+   "key": "RAEDRI|T15216",
+   "traced_oem": [
+    "VOBIO|6082762181"
+   ],
+   "vehicles": [
+    62,
+    63,
+    66,
+    67
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|U40466",
+   "traced_oem": [
+    "RIOPLER|BT15626438"
+   ],
+   "vehicles": [
+    154,
+    155
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|C424548"
+   ],
+   "key": "RAEDRI|V98549",
+   "traced_oem": [
+    "VOBIO|557114527X"
+   ],
+   "vehicles": [
+    42,
+    43,
+    56,
+    57
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|W83855",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|X70470",
+   "traced_oem": [
+    "TOBIOS|89212351645"
+   ],
+   "vehicles": [
+    8,
+    9
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RAEDRI|Y61371",
+   "traced_oem": [
+    "PADRAELL|2C1297304H"
+   ],
+   "vehicles": [
+    76,
+    77,
+    96,
+    97
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|G941487",
+    "VRUBRION|GHE2517"
+   ],
+   "key": "RAEDRI|Z22436",
+   "traced_oem": [
+    "PADRAELL|6T1845418A",
+    "VOBIO|0043461141"
+   ],
+   "vehicles": [
+    46,
+    47,
+    54,
+    55,
+    104,
+    105
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|B67017"
+   ],
+   "key": "RIOPLER|AD40847578",
+   "traced_oem": [],
+   "vehicles": [
+    152,
+    153,
+    172,
+    173
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|V733378",
+    "THIODRAEL|5868809",
+    "VRUBRION|GDS8410"
+   ],
+   "key": "RIOPLER|BC26343841",
+   "traced_oem": [],
+   "vehicles": [
+    146,
+    147
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|856095",
+    "TAEMITIS|T715266",
+    "THIODRAEL|5310391"
+   ],
+   "key": "RIOPLER|CT09565709",
+   "traced_oem": [],
+   "vehicles": [
+    180,
+    181
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|6934583"
+   ],
+   "key": "RIOPLER|DT10092136",
+   "traced_oem": [],
+   "vehicles": [
+    170,
+    171
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RIOPLER|FB50466499",
+   "traced_oem": [],
+   "vehicles": [
+    160,
+    161
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|149387",
+    "VRUBRION|SHT6450"
+   ],
+   "key": "RIOPLER|GH80071219",
+   "traced_oem": [],
+   "vehicles": [
+    150,
+    151
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|007068",
+    "MUVAST|DA2206",
+    "THIODRAEL|1174229"
+   ],
+   "key": "RIOPLER|HN82412595",
+   "traced_oem": [],
+   "vehicles": [
+    182,
+    183
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RIOPLER|KG74570392",
+   "traced_oem": [],
+   "vehicles": [
+    180,
+    181
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|P16567"
+   ],
+   "key": "RIOPLER|LZ26034351",
+   "traced_oem": [],
+   "vehicles": [
+    180,
+    181,
+    184,
+    185
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RIOPLER|PB69891380",
+   "traced_oem": [],
+   "vehicles": [
+    168,
+    169,
+    186,
+    187
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|4403031"
+   ],
+   "key": "RIOPLER|RJ80165129",
+   "traced_oem": [],
+   "vehicles": [
+    158,
+    159,
+    174,
+    175
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RIOPLER|SN88683051",
+   "traced_oem": [],
+   "vehicles": [
+    160,
+    161
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|9872875",
+    "GREDIOR|72456",
+    "TAEMITIS|Z851925",
+    "VRUBRION|VGJ7473"
+   ],
+   "key": "RIOPLER|TY36940982",
+   "traced_oem": [],
+   "vehicles": [
+    180,
+    181
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "RIOPLER|UZ71265221",
+   "traced_oem": [],
+   "vehicles": [
+    150,
+    151
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|P99398"
+   ],
+   "key": "RIOPLER|WM76117245",
+   "traced_oem": [],
+   "vehicles": [
+    156,
+    157
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|38447",
+    "LUKROST|050985",
+    "THIODRAEL|5785495"
+   ],
+   "key": "RIOPLER|XS29934537",
+   "traced_oem": [],
+   "vehicles": [
+    170,
+    171
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|9941958",
+    "VRUBRION|VTP0849"
+   ],
+   "key": "RIOPLER|YP13900181",
+   "traced_oem": [],
+   "vehicles": [
+    158,
+    159,
+    170,
+    171
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|571234",
+    "RAEDRI|F63969",
+    "THIODRAEL|0545118"
+   ],
+   "key": "TAEMITIS|76157S",
+   "traced_oem": [
+    "VRUNORK|8282WC0832"
+   ],
+   "vehicles": [
+    206,
+    207
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|5347040"
+   ],
+   "key": "TAEMITIS|A564739",
+   "traced_oem": [
+    "VOBIO|0448922405"
+   ],
+   "vehicles": [
+    36,
+    37
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|B519408",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|8587837",
+    "VRUBRION|JJF6739"
+   ],
+   "key": "TAEMITIS|C332380",
+   "traced_oem": [
+    "KABU|643835TV6B"
+   ],
+   "vehicles": [
+    138,
+    139
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|D384536",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|D950002",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|E857729",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|8625670",
+    "THIODRAEL|1144182",
+    "VRUBRION|XJC6172"
+   ],
+   "key": "TAEMITIS|F889420",
+   "traced_oem": [
+    "VRUNORK|5396WL2495"
+   ],
+   "vehicles": [
+    202,
+    203
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|G774883",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|2981068",
+    "GREDIOR|54888",
+    "LUKROST|503688",
+    "VRUBRION|UFV3739"
+   ],
+   "key": "TAEMITIS|H413713",
+   "traced_oem": [
+    "VRUNORK|1208DC0285"
+   ],
+   "vehicles": [
+    200,
+    201
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|J447758",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|U950780",
+    "THIODRAEL|5020183",
+    "VRUBRION|VLZ0330"
+   ],
+   "key": "TAEMITIS|K13196",
+   "traced_oem": [
+    "RIOPLER|XW02250503"
+   ],
+   "vehicles": [
+    184,
+    185
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|5664573",
+    "GREDIOR|35663",
+    "RAEDRI|X93172"
+   ],
+   "key": "TAEMITIS|L009990",
+   "traced_oem": [
+    "RIOPLER|UP05274160"
+   ],
+   "vehicles": [
+    146,
+    147
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|J70861"
+   ],
+   "key": "TAEMITIS|M257216",
+   "traced_oem": [
+    "VRUNORK|1450VX9994"
+   ],
+   "vehicles": [
+    214,
+    215,
+    220,
+    221
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|N016821",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|P294864",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|R275723",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|N04560",
+    "THIODRAEL|4453000"
+   ],
+   "key": "TAEMITIS|S061754",
+   "traced_oem": [
+    "KABU|953318JT3E"
+   ],
+   "vehicles": [
+    134,
+    135
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|7883158"
+   ],
+   "key": "TAEMITIS|S956823",
+   "traced_oem": [
+    "VRUNORK|0719LM3546"
+   ],
+   "vehicles": [
+    204,
+    205
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|T640921",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|C89694"
+   ],
+   "key": "TAEMITIS|U432754",
+   "traced_oem": [
+    "KABU|967514RJ8K"
+   ],
+   "vehicles": [
+    134,
+    135
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|D25535",
+    "THIODRAEL|0599276"
+   ],
+   "key": "TAEMITIS|V504795",
+   "traced_oem": [
+    "RIOPLER|HY89242288"
+   ],
+   "vehicles": [
+    152,
+    153,
+    168,
+    169
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|W560790",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|X301775",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|Y820730",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TAEMITIS|Z650430",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|0043086",
+   "traced_oem": [
+    "VOBIO|9470070266"
+   ],
+   "vehicles": [
+    38,
+    39
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|0276233",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|571234",
+    "RAEDRI|F63969",
+    "TAEMITIS|76157S"
+   ],
+   "key": "THIODRAEL|0545118",
+   "traced_oem": [
+    "VRUNORK|8282WC0832"
+   ],
+   "vehicles": [
+    206,
+    207
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|0768469",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|4448252",
+    "TAEMITIS|T578964"
+   ],
+   "key": "THIODRAEL|0994314",
+   "traced_oem": [
+    "PADRAELL|1A5631219F"
+   ],
+   "vehicles": [
+    68,
+    69
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|1203654",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|H51986",
+    "TAEMITIS|G832721"
+   ],
+   "key": "THIODRAEL|1479460",
+   "traced_oem": [
+    "RIOPLER|WY13131652"
+   ],
+   "vehicles": [
+    188,
+    189
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|1807854",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|2241718",
+   "traced_oem": [
+    "PADRAELL|1R6265700K"
+   ],
+   "vehicles": [
+    108,
+    109
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|451681",
+    "RAEDRI|E05700"
+   ],
+   "key": "THIODRAEL|2460760",
+   "traced_oem": [
+    "VRUNORK|1992XB6591"
+   ],
+   "vehicles": [
+    212,
+    213
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|G93777"
+   ],
+   "key": "THIODRAEL|2731096",
+   "traced_oem": [
+    "TOBIOS|8006342095X"
+   ],
+   "vehicles": [
+    6,
+    7
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|2989827",
+   "traced_oem": [
+    "PADRAELL|9T6137684C"
+   ],
+   "vehicles": [
+    72,
+    73
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|F16115",
+    "TAEMITIS|H500859"
+   ],
+   "key": "THIODRAEL|3289567",
+   "traced_oem": [
+    "TOBIOS|90119505339",
+    "VRUNORK|2579UM8007"
+   ],
+   "vehicles": [
+    28,
+    29,
+    196,
+    197
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|9608522",
+    "LUKROST|802894",
+    "RAEDRI|G42437"
+   ],
+   "key": "THIODRAEL|3589470",
+   "traced_oem": [
+    "VOBIO|4855986669",
+    "VOBIO|7932917275"
+   ],
+   "vehicles": [
+    48,
+    49,
+    52,
+    53
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|X879492",
+    "VRUBRION|XJS6273"
+   ],
+   "key": "THIODRAEL|3809823",
+   "traced_oem": [
+    "TOBIOS|24474228653"
+   ],
+   "vehicles": [
+    4,
+    5,
+    20,
+    21
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|4108762",
+   "traced_oem": [
+    "VRUNORK|2409XP9025"
+   ],
+   "vehicles": [
+    220,
+    221
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|2983321",
+    "VRUBRION|YCV7060"
+   ],
+   "key": "THIODRAEL|4325543",
+   "traced_oem": [
+    "RIOPLER|WU09355326"
+   ],
+   "vehicles": [
+    158,
+    159
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|4561531",
+   "traced_oem": [
+    "VOBIO|5620941893"
+   ],
+   "vehicles": [
+    48,
+    49
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|J529105",
+    "VRUBRION|UXA9474"
+   ],
+   "key": "THIODRAEL|4821007",
+   "traced_oem": [
+    "KABU|043166YD9C"
+   ],
+   "vehicles": [
+    114,
+    115
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|H57474"
+   ],
+   "key": "THIODRAEL|5079561",
+   "traced_oem": [
+    "KABU|017648BS7L"
+   ],
+   "vehicles": [
+    124,
+    125
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|5365092",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|53238",
+    "LUKROST|964189",
+    "MUVAST|UA2350"
+   ],
+   "key": "THIODRAEL|5595217",
+   "traced_oem": [
+    "KABU|181590JY8G"
+   ],
+   "vehicles": [
+    116,
+    117,
+    124,
+    125
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|K76554",
+    "TAEMITIS|U610170"
+   ],
+   "key": "THIODRAEL|5947694",
+   "traced_oem": [
+    "PADRAELL|0F9479432C"
+   ],
+   "vehicles": [
+    98,
+    99
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|G36369",
+    "TAEMITIS|S267222"
+   ],
+   "key": "THIODRAEL|6155594",
+   "traced_oem": [
+    "VOBIO|3009028683"
+   ],
+   "vehicles": [
+    40,
+    41
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "VRUBRION|FDL7720"
+   ],
+   "key": "THIODRAEL|6486437",
+   "traced_oem": [
+    "KABU|256326JA4J",
+    "RIOPLER|XV88140791"
+   ],
+   "vehicles": [
+    148,
+    149,
+    176,
+    177,
+    234,
+    235,
+    236,
+    237
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|K659824"
+   ],
+   "key": "THIODRAEL|6769816",
+   "traced_oem": [
+    "PADRAELL|1Y4491727E"
+   ],
+   "vehicles": [
+    92,
+    93,
+    98,
+    99
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|G905120",
+    "VRUBRION|ERN8452"
+   ],
+   "key": "THIODRAEL|6999497",
+   "traced_oem": [
+    "TOBIOS|61591400877"
+   ],
+   "vehicles": [
+    12,
+    13
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|7196259",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|433999",
+    "MUVAST|FZ3050"
+   ],
+   "key": "THIODRAEL|7395590",
+   "traced_oem": [
+    "PADRAELL|3U7152510B"
+   ],
+   "vehicles": [
+    92,
+    93
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|77549",
+    "LUKROST|019650",
+    "MUVAST|WA4688",
+    "RAEDRI|U11881",
+    "TAEMITIS|B090380",
+    "VRUBRION|JMG5738"
+   ],
+   "key": "THIODRAEL|7710433",
+   "traced_oem": [
+    "PADRAELL|3H8434847G"
+   ],
+   "vehicles": [
+    92,
+    93
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|8062254",
+   "traced_oem": [
+    "KABU|067253EN1C"
+   ],
+   "vehicles": [
+    118,
+    119
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|S09949",
+    "VRUBRION|JUZ9345"
+   ],
+   "key": "THIODRAEL|8345008",
+   "traced_oem": [
+    "RIOPLER|WG97901023"
+   ],
+   "vehicles": [
+    166,
+    167
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|092464",
+    "RAEDRI|A33371",
+    "VRUBRION|MHE4461"
+   ],
+   "key": "THIODRAEL|8617444",
+   "traced_oem": [
+    "PADRAELL|3R3020398L"
+   ],
+   "vehicles": [
+    72,
+    73,
+    104,
+    105
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "THIODRAEL|8805198",
+   "traced_oem": [
+    "PADRAELL|4C7243668L"
+   ],
+   "vehicles": [
+    68,
+    69,
+    86,
+    87,
+    100,
+    101
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|016708",
+    "MUVAST|XL2969"
+   ],
+   "key": "THIODRAEL|9104488",
+   "traced_oem": [
+    "RIOPLER|JZ75670317"
+   ],
+   "vehicles": [
+    184,
+    185
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|W75385"
+   ],
+   "key": "THIODRAEL|9323226",
+   "traced_oem": [
+    "PADRAELL|2J8032714G"
+   ],
+   "vehicles": [
+    76,
+    77
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|068397",
+    "TAEMITIS|J444883"
+   ],
+   "key": "THIODRAEL|9677193",
+   "traced_oem": [
+    "TOBIOS|56319759293"
+   ],
+   "vehicles": [
+    2,
+    3
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|S35646"
+   ],
+   "key": "THIODRAEL|9922306",
+   "traced_oem": [
+    "KABU|374453FW4J"
+   ],
+   "vehicles": [
+    132,
+    133
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|Y09697",
+    "THIODRAEL|2372579"
+   ],
+   "key": "TOBIOS|02319386540",
+   "traced_oem": [],
+   "vehicles": [
+    14,
+    15,
+    20,
+    21
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|6119774",
+    "GREDIOR|87747",
+    "LUKROST|264174",
+    "MUVAST|VZ0758",
+    "TAEMITIS|L288980",
+    "THIODRAEL|7207933"
+   ],
+   "key": "TOBIOS|08305260224",
+   "traced_oem": [],
+   "vehicles": [
+    8,
+    9
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|300501",
+    "VRUBRION|BFX5497"
+   ],
+   "key": "TOBIOS|15788784888",
+   "traced_oem": [],
+   "vehicles": [
+    2,
+    3
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|20683822869",
+   "traced_oem": [],
+   "vehicles": [
+    14,
+    15,
+    34,
+    35
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|04469",
+    "LUKROST|097613",
+    "VRUBRION|UFD7442"
+   ],
+   "key": "TOBIOS|26644503169",
+   "traced_oem": [],
+   "vehicles": [
+    2,
+    3
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|32301679164",
+   "traced_oem": [],
+   "vehicles": [
+    2,
+    3,
+    28,
+    29
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|G83026"
+   ],
+   "key": "TOBIOS|38114661519",
+   "traced_oem": [],
+   "vehicles": [
+    20,
+    21
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|43455",
+    "THIODRAEL|0531135"
+   ],
+   "key": "TOBIOS|43434942536",
+   "traced_oem": [],
+   "vehicles": [
+    10,
+    11,
+    24,
+    25
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|L44549"
+   ],
+   "key": "TOBIOS|50723810083",
+   "traced_oem": [],
+   "vehicles": [
+    28,
+    29
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|58599034445",
+   "traced_oem": [],
+   "vehicles": [
+    12,
+    13
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|64323205920",
+   "traced_oem": [],
+   "vehicles": [
+    12,
+    13
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|69811097187",
+   "traced_oem": [],
+   "vehicles": [
+    6,
+    7
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|76818571158",
+   "traced_oem": [],
+   "vehicles": [
+    12,
+    13,
+    24,
+    25
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "TOBIOS|80771169205",
+   "traced_oem": [],
+   "vehicles": [
+    10,
+    11,
+    24,
+    25
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|8998245"
+   ],
+   "key": "TOBIOS|88961607501",
+   "traced_oem": [],
+   "vehicles": [
+    12,
+    13
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "GREDIOR|04469",
+    "LUKROST|097613",
+    "VRUBRION|UFD7442"
+   ],
+   "key": "TOBIOS|97053720971",
+   "traced_oem": [],
+   "vehicles": [
+    24,
+    25
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VOBIO|0390034822",
+   "traced_oem": [],
+   "vehicles": [
+    40,
+    41
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|M39758",
+    "THIODRAEL|6895220",
+    "VRUBRION|KCF9020"
+   ],
+   "key": "VOBIO|1373648988",
+   "traced_oem": [],
+   "vehicles": [
+    36,
+    37
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|U16894",
+    "THIODRAEL|7656218"
+   ],
+   "key": "VOBIO|1862779165",
+   "traced_oem": [],
+   "vehicles": [
+    40,
+    41
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|B681263",
+    "THIODRAEL|4719295"
+   ],
+   "key": "VOBIO|3007339282",
+   "traced_oem": [],
+   "vehicles": [
+    40,
+    41
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|1759982"
+   ],
+   "key": "VOBIO|3708346771",
+   "traced_oem": [],
+   "vehicles": [
+    48,
+    49,
+    56,
+    57
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|6209360",
+    "TAEMITIS|J388623",
+    "THIODRAEL|3804239",
+    "THIODRAEL|WVF4367",
+    "VRUBRION|CDZ1259"
+   ],
+   "key": "VOBIO|4561703383",
+   "traced_oem": [],
+   "vehicles": [
+    36,
+    37
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|N42277"
+   ],
+   "key": "VOBIO|5755266010",
+   "traced_oem": [],
+   "vehicles": [
+    44,
+    45
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|853311",
+    "THIODRAEL|7235899"
+   ],
+   "key": "VOBIO|6236805474",
+   "traced_oem": [],
+   "vehicles": [
+    48,
+    49
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "VRUBRION|EED8693"
+   ],
+   "key": "VOBIO|6733905105",
+   "traced_oem": [],
+   "vehicles": [
+    44,
+    45,
+    60,
+    61,
+    66,
+    67
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|520158",
+    "MUVAST|MA8744",
+    "RAEDRI|H43475",
+    "THIODRAEL|5239508"
+   ],
+   "key": "VOBIO|7336442707",
+   "traced_oem": [],
+   "vehicles": [
+    54,
+    55,
+    60,
+    61
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|V77440"
+   ],
+   "key": "VOBIO|8351994313",
+   "traced_oem": [],
+   "vehicles": [
+    40,
+    41
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|3184429",
+    "RAEDRI|D72447",
+    "TAEMITIS|P048055"
+   ],
+   "key": "VOBIO|9215400325",
+   "traced_oem": [],
+   "vehicles": [
+    40,
+    41
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VOBIO|9946896346",
+   "traced_oem": [],
+   "vehicles": [
+    38,
+    39
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|AEC0006",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|APF7038",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|BFR1535",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "BIOGRIOND|5368510",
+    "TAEMITIS|B260614",
+    "THIODRAEL|0238626"
+   ],
+   "key": "VRUBRION|BXG5921",
+   "traced_oem": [
+    "KABU|234617JX2L"
+   ],
+   "vehicles": [
+    120,
+    121,
+    132,
+    133
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|CKT7303",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|CYN2994",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|T489785"
+   ],
+   "key": "VRUBRION|DUC9857",
+   "traced_oem": [
+    "TOBIOS|39299383419",
+    "VRUNORK|1657WU8163",
+    "VRUNORK|7282MA7990"
+   ],
+   "vehicles": [
+    14,
+    15,
+    208,
+    209,
+    308,
+    309
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|EEL7807",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|EPH2686",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|EZN0055",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|FKJ3183",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|FXW6704",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|GRD3092",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|HDR8678",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|HVR7632",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|JGN1080",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|JST6104",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|C09917"
+   ],
+   "key": "VRUBRION|KGM7879",
+   "traced_oem": [
+    "PADRAELL|1P8774902H"
+   ],
+   "vehicles": [
+    84,
+    85
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|KVH6985",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|LER0840",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|760419"
+   ],
+   "key": "VRUBRION|LWS3352",
+   "traced_oem": [
+    "TOBIOS|68515150688"
+   ],
+   "vehicles": [
+    28,
+    29
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|999044"
+   ],
+   "key": "VRUBRION|MHD2208",
+   "traced_oem": [
+    "VRUNORK|7997XV7798"
+   ],
+   "vehicles": [
+    202,
+    203
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|MWL0282",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|NMB9715",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|PAA9573",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|Z97263",
+    "TAEMITIS|T488634"
+   ],
+   "key": "VRUBRION|PMS5299",
+   "traced_oem": [
+    "TOBIOS|26631222977"
+   ],
+   "vehicles": [
+    12,
+    13
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|7539831"
+   ],
+   "key": "VRUBRION|RDB4604",
+   "traced_oem": [
+    "TOBIOS|41441617397"
+   ],
+   "vehicles": [
+    4,
+    5
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|RTW8321",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|W47383",
+    "THIODRAEL|7072007"
+   ],
+   "key": "VRUBRION|SEJ6027",
+   "traced_oem": [
+    "KABU|622628EP3L",
+    "VOBIO|6049148303"
+   ],
+   "vehicles": [
+    44,
+    45,
+    116,
+    117,
+    124,
+    125
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|SNY4642",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|TFJ5799",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|TXS8550",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|UMG8339",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|VAE8259",
+   "traced_oem": [
+    "RIOPLER|PW5403686X"
+   ],
+   "vehicles": [
+    172,
+    173
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|VUG8645",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|WHY9099",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|WZS7761",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|N879773",
+    "THIODRAEL|1670769"
+   ],
+   "key": "VRUBRION|XNN0097",
+   "traced_oem": [
+    "KABU|150234PB6E"
+   ],
+   "vehicles": [
+    130,
+    131
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|N18974",
+    "THIODRAEL|9837453"
+   ],
+   "key": "VRUBRION|YDL5613",
+   "traced_oem": [
+    "TOBIOS|3612057031X"
+   ],
+   "vehicles": [
+    12,
+    13
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|YYM2570",
+   "traced_oem": [],
+   "vehicles": []
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUBRION|ZSF8794",
+   "traced_oem": [
+    "KABU|097044PL0F"
+   ],
+   "vehicles": [
+    116,
+    117,
+    124,
+    125
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "VRUBRION|SLD3026"
+   ],
+   "key": "VRUNORK|0494ES9095",
+   "traced_oem": [],
+   "vehicles": [
+    324,
+    325
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|1210XE5105",
+   "traced_oem": [],
+   "vehicles": [
+    216,
+    217
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|1730NZ5433",
+   "traced_oem": [],
+   "vehicles": [
+    204,
+    205
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|U04412"
+   ],
+   "key": "VRUNORK|2358GS1988",
+   "traced_oem": [],
+   "vehicles": [
+    198,
+    199
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|669750",
+    "VRUBRION|TUM9506"
+   ],
+   "key": "VRUNORK|2877XR8509",
+   "traced_oem": [],
+   "vehicles": [
+    200,
+    201
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|3418KF7208",
+   "traced_oem": [],
+   "vehicles": [
+    210,
+    211
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|4066RJ1689",
+   "traced_oem": [],
+   "vehicles": [
+    202,
+    203
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|4693XD7727",
+   "traced_oem": [],
+   "vehicles": [
+    192,
+    193
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|P92855",
+    "TAEMITIS|B201160",
+    "THIODRAEL|5989364",
+    "VRUBRION|ZEB8239"
+   ],
+   "key": "VRUNORK|5365JF8442",
+   "traced_oem": [],
+   "vehicles": [
+    224,
+    225
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|5887BP9714",
+   "traced_oem": [],
+   "vehicles": [
+    218,
+    219,
+    220,
+    221
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|Z04038"
+   ],
+   "key": "VRUNORK|6581ZM0739",
+   "traced_oem": [],
+   "vehicles": [
+    206,
+    207
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "TAEMITIS|T489785",
+    "VRUBRION|DUC9857"
+   ],
+   "key": "VRUNORK|7282MA7990",
+   "traced_oem": [],
+   "vehicles": [
+    308,
+    309
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "RAEDRI|R92607"
+   ],
+   "key": "VRUNORK|7891PU2965",
+   "traced_oem": [],
+   "vehicles": [
+    198,
+    199
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "THIODRAEL|4305539"
+   ],
+   "key": "VRUNORK|8564XN925X",
+   "traced_oem": [],
+   "vehicles": [
+    208,
+    209
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [
+    "LUKROST|788701",
+    "RAEDRI|K16305",
+    "THIODRAEL|4916415"
+   ],
+   "key": "VRUNORK|9134KV1329",
+   "traced_oem": [],
+   "vehicles": [
+    206,
+    207
+   ]
+  },
+  {
+   "conflicts": 0,
+   "equivalents": [],
+   "key": "VRUNORK|9947UX559X",
+   "traced_oem": [],
+   "vehicles": [
+    190,
+    191,
+    206,
+    207
+   ]
+  }
+ ],
+ "fictional": true,
+ "seed": 201
+}

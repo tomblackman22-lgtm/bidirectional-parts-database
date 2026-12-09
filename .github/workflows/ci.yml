@@ -33,6 +33,8 @@ jobs:
       - run: make test
       - name: Figures in docs trace to results files
         run: make numbers
+      - name: Demo site opens from the file system, network blocked, no console errors
+        run: make site-check
 
   secret-scan:
     runs-on: ubuntu-latest

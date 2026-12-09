@@ -187,6 +187,14 @@ def cmd_roundtrip(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_site(args: argparse.Namespace) -> int:
+    from partsdb.site import build
+
+    for path in build():
+        print(f"Wrote {path}")
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -213,8 +221,10 @@ def main(argv: list[str] | None = None) -> int:
     lk.add_argument("--brand")
     lk.add_argument("--seed", type=int, default=101, help="which built world (default 101)")
     sub.add_parser("roundtrip", help="Phase 5: H3 round trip and conflicts on held-out seeds")
+    sub.add_parser("site", help="Phase 6: build the demo site into docs/ (after `heldout`)")
     args = ap.parse_args(argv)
     commands = {
+        "site": cmd_site,
         "lookup": cmd_lookup,
         "roundtrip": cmd_roundtrip,
         "marks": cmd_marks,

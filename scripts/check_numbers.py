@@ -1,4 +1,4 @@
-"""Fail if a figure in README.md or docs/ does not trace to a results or config file.
+"""Fail if a figure in README.md, docs/ or the demo pages does not trace to a results file.
 
 A traced figure carries a source tag straight after it:
 
@@ -93,6 +93,7 @@ def check_file(rel: str, text: str) -> list[Problem]:
 
 def documents() -> list[Path]:
     docs = sorted((ROOT / "docs").glob("**/*.md")) if (ROOT / "docs").exists() else []
+    docs += sorted((ROOT / "docs").glob("*.html"))  # the demo site's pages
     readme = ROOT / "README.md"
     return ([readme] if readme.exists() else []) + docs
 

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lookup: bidirectional parts database (fictional data)</title>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+<nav aria-label="Pages"><a href="index.html" aria-current="page">Lookup</a> <a href="results.html">Results</a></nav>
+<p class="notice" role="note"><strong>All data on this site is fictional.</strong> Every make, model, brand and part number is invented. None is a real product.</p>
+<h1>Look up a part number, in either direction</h1>
+<p>Enter an OEM number to see the vehicles it fits and the parts that trace to it. Enter an
+aftermarket or performance number to see the OEM parts it traces to, the vehicles those fit,
+and its equivalents. Each link shows why it is trusted or not.</p>
+</header>
+<main>
+<form id="search" role="search">
+<label for="q">Part number</label>
+<div class="row"><input id="q" name="q" type="search" autocomplete="off" spellcheck="false"
+placeholder="for example 61 908 92"><button type="submit">Look up</button></div>
+<p class="hint">Spaces, dots, dashes and case do not matter.</p>
+</form>
+<section aria-labelledby="ex-h">
+<h2 id="ex-h">Examples</h2>
+<ul class="examples"><li><a href="#k=VRUNORK%7C3104JH0418">An OEM part, out to its equivalents</a></li><li><a href="#k=BIOGRIOND%7C0064756">A part that traces back along a chain</a></li><li><a href="#k=THIODRAEL%7C6190892">A part in conflict</a></li><li><a href="#k=BIOGRIOND%7C3143273">A part whose only link was rejected</a></li></ul>
+</section>
+<section id="result" tabindex="-1" aria-live="polite"></section>
+<section aria-labelledby="key-h" class="legend">
+<h2 id="key-h">How links are marked</h2>
+<ul>
+<li><span aria-hidden="true">✓</span> <b>Trusted:</b> passes fitment on.</li>
+<li><span aria-hidden="true">?</span> <b>Not enough support:</b> shown, passes on nothing.</li>
+<li><span aria-hidden="true">✗</span> <b>Rejected:</b> shown with the reason, passes on nothing.</li>
+<li><span aria-hidden="true">⚠</span> <b>Conflict:</b> trusted links reach OEM parts that cannot both be right.</li>
+</ul>
+</section>
+</main>
+<footer><p>Held-out seed 201, with the frozen validator's decisions. All data is fictional.</p></footer>
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
