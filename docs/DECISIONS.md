@@ -15,7 +15,7 @@ stands:
 - no data from any employer;
 - no real catalogue standard imitated.
 
-The method is in [PLAN.md](PLAN.md) section 3.1. The options considered:
+The method is in [DATA.md](DATA.md) (Calibration). The options considered:
    - **A. Fictional only, as briefed.** No real data anywhere. The cleanest repo to make
      public, but the error rates are invented.
    - **B. Real data used privately to set the generator. Chosen.** Real catalogues are read
@@ -36,8 +36,8 @@ upper-cased, with hyphens, full stops, spaces and other characters that are not 
 digits removed. The raw form is kept beside it. A part's identity is brand plus
 normalised number, so one number used by two brands gives two parts. Proposed with it: a
 `|` separator in the key, so that two different brand and number pairs cannot produce the
-same key. See [PLAN.md](PLAN.md) section 1. Considered: number-only identity. Rejected,
-because different brands reuse numbers. The extra baseline run in PLAN.md section 8
+same key. See [ARCHITECTURE.md](ARCHITECTURE.md) (Part identity). Considered: number-only identity. Rejected,
+because different brands reuse numbers. The extra number-only baseline run
 measures what that rejection is worth.
 
 **Database: SQLite.** It ships with Python, its recursive queries walk chains, and the
@@ -107,7 +107,7 @@ in this file, `docs/IDEAS.md` and the generated `docs/COSTS.md`.
 the owner's previous portfolio project, where they were proven. They were adapted rather
 than rewritten, and a check for real names was added.
 
-**Plan approved (owner, 9 Dec 2026).** The owner approved [PLAN.md](PLAN.md) as written,
+**Plan approved (owner, 9 Dec 2026).** The owner approved the Phase 0 plan as written,
 including:
 - the `BRAND|NUMBER` identity key;
 - the planted errors;
@@ -134,7 +134,7 @@ Known limits, accepted as they are:
 - **Option A:** rules plus the model on all five development seeds. This costs about £4.50 now, and about the same again for the held-out seeds in Phase 4, which would take total spend past the £10 cap.
 - **Option B (chosen):** rules only. This costs nothing. Phase 2 found that the rules read no row wrongly, so leaving rows out loses some claims but adds no errors.
 
-## Phase 3: support rule (change to PLAN.md section 5)
+## Phase 3: support rule (change to the planned validator rules)
 
 **Decision (9 December 2026), made before run 04:** a link can also count as supported when one supplier makes it and its confidence is at least a set level (`single_supplier_min_confidence`).
 
@@ -166,3 +166,26 @@ Both are reported over validated links (`validator-v1`) and over all claims as s
 - **One lookup, two languages:** the page's lookup is JavaScript, so it is a second copy of `lookup.py`. A test runs it under Node on 300 parts and requires the same answers as the Python lookup.
 - **Checking it offline:** the browser pane in the development app does not run scripts on local files, so `scripts/check_site_offline.py` opens each page in headless Chrome with the network blocked. CI runs it too. The phone layout was checked at 375 pixels wide, served locally, with no horizontal overflow.
 - **Hosting:** GitHub Pages serves `docs/` (`.nojekyll` stops it reprocessing the pages). Pages needs the repository to be public, so the demo link is set up at publication (Phase 8).
+
+## Phase 7: documentation
+
+- **The plan is folded into the documents.** The Phase 0 plan (`docs/PLAN.md`) is removed.
+  Its design moved to [ARCHITECTURE.md](ARCHITECTURE.md) and its calibration method to
+  [DATA.md](DATA.md), each describing what was built where it differs from the plan (for
+  example, copy detection compares whole rows). The original stays in the git history.
+- **The README explains the idea before the results** (owner, 9 December 2026). The
+  owner's aim for the repository is to explain how a bidirectional parts database works. So
+  the README's "How it works" adds a worked example from held-out world 201 after the
+  brief's diagram and five lines: one chain looked up forward and in reverse, and what a
+  rejected link does.
+- **Real listings offered, not used** (owner, 9 December 2026). The owner offered real
+  marketplace listings as extra data. They were declined under the fictional-data rule,
+  and the owner agreed. Patterns from them, in invented form, are in [IDEAS.md](IDEAS.md).
+- **The screenshot is in `docs/images/`**, not `docs/assets/`, because the site's tests read
+  every asset as text.
+- **Four frozen files still name `PLAN.md`.** The opening comments of `validator.py`,
+  `fitment.py`, `database.py` and `identity.py` point to plan sections. Those files must
+  match the `validator-v1` tag byte for byte, so the comments are left as they are. Section 1
+  is now [ARCHITECTURE.md](ARCHITECTURE.md) (Part identity), section 2 its Data model and
+  section 5 its Validator. The plan itself can be read at the tag:
+  `git show validator-v1:docs/PLAN.md`.

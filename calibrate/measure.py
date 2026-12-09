@@ -1,4 +1,4 @@
-"""Measure aggregate figures from the owner's own business data, privately (PLAN.md 3.1).
+"""Measure aggregate figures from the owner's own business data, privately (docs/DATA.md).
 
 Reads supplier spreadsheets under the folder named in PARTSDB_CALIBRATION_SOURCE and writes
 `calibration/measured.json`: aggregate shares and distributions only. No brand, make, part

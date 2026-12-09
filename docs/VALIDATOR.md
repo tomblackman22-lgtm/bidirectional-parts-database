@@ -5,7 +5,7 @@
 ## What is built
 
 - `src/partsdb/database.py` loads one world into SQLite with the tables in
-  [PLAN.md](PLAN.md) section 2. Claims come from the extraction rules
+  [ARCHITECTURE.md](ARCHITECTURE.md) (Data model). Claims come from the extraction rules
   ([DECISIONS.md](DECISIONS.md)).
 - `src/partsdb/fitment.py` derives fitment for every aftermarket and performance part a
   supplier lists: the vehicles of every OEM part reached by following links, as stated.

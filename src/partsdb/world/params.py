@@ -1,7 +1,7 @@
 """Generator settings: measured from real data where possible, otherwise assumed.
 
 `calibration/measured.json` holds aggregate figures measured privately from the owner's own
-business data (docs/PLAN.md section 3.1). Any setting it does not provide falls back to the
+business data (docs/DATA.md, Calibration). Any setting it does not provide falls back to the
 assumed default below. Every setting records which of the two it came from, and the
 generator writes that record next to the data it produces.
 """

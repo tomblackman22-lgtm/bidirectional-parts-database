@@ -11,9 +11,33 @@ byte-identical files; a test checks this. The development seeds are listed in
 `config.yaml`. Held-out seeds are created only after the validator is frozen (Phase 4).
 
 The generator's settings are of two kinds. *Measured* settings come from aggregate figures
-measured privately from the owner's own business data ([PLAN.md](PLAN.md) section 3.1).
+measured privately from the owner's own business data (see [Calibration](#calibration)).
 *Assumed* settings are chosen by hand. Each generated world records which settings were
 which, in `truth/generation.json`.
+
+## Calibration
+
+The owner decided on 9 December 2026 that the generator should be shaped by real figures
+without any real data entering the repository ([DECISIONS.md](DECISIONS.md), Phase 0).
+
+1. **Sources.** The owner chose the files and confirmed the business owns them. Anything
+   licensed from a third party, or held for an employer, was left out.
+2. **A separate script**, `calibrate/measure.py`, reads them from a path in an environment
+   variable. It contains no data and no paths, runs only on the owner's machine and never
+   in CI.
+3. **Aggregates only.** It writes `calibration/measured.json`: the share of each numbering
+   style (labelled `style_1` to `style_n`), the length of normalised numbers, how many
+   numbers one cell holds, the separators and labels used, how often a number appears under
+   more than one brand, and cross-references per part. No brand, make, part number, model
+   or record appears in it, and groups under 20 records are merged or dropped.
+4. **The owner reviewed the file** before it was committed. The real-name and
+   personal-data checks run over it like every other file.
+5. **The generator reads only `measured.json`**, plus its own invented names and numbers.
+
+Eight settings came from the measurement. The rest are assumed, because the source files
+do not record which cross-references are wrong. So the formats and chain shapes are
+grounded in real figures, but the error rates, attributes and fitment are invented. The
+known limits of the measurement are in [DECISIONS.md](DECISIONS.md) (Phase 1).
 
 ## The two folders
 
@@ -114,3 +138,10 @@ seed 101 has
 which
 7.7%<!-- src: results/world_summary.json#seeds.101.wrong_claim_share pct --> are wrong
 before any checking.
+
+## The held-out seeds
+
+Seeds 201 to 205 were created only after `validator-v1` was tagged. They are built the same
+way, plus the owner's eight stories of how cross-references go wrong in practice, planted
+by `world/heldout.py`. How each story was modelled is in [HELDOUT.md](HELDOUT.md). The demo
+site shows seed 201.
