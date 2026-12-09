@@ -1,0 +1,187 @@
+{
+  "change": "identity is the number alone",
+  "commit": "ca76193",
+  "fictional": true,
+  "mode": "baseline-number-only",
+  "seeds": {
+    "101": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6948,
+          "wrong": 558,
+          "wrong_share": 0.0803
+        },
+        "2": {
+          "pairs": 4718,
+          "wrong": 1100,
+          "wrong_share": 0.2331
+        },
+        "3+": {
+          "pairs": 2556,
+          "wrong": 1720,
+          "wrong_share": 0.6729
+        }
+      },
+      "coverage": 0.8208,
+      "pairs": 14222,
+      "right_kept": 1.0,
+      "right_pairs": 10844,
+      "true_pairs": 13212,
+      "wrong_pairs": 3378,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.2375
+    },
+    "102": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 8078,
+          "wrong": 718,
+          "wrong_share": 0.0889
+        },
+        "2": {
+          "pairs": 6016,
+          "wrong": 1518,
+          "wrong_share": 0.2523
+        },
+        "3+": {
+          "pairs": 4830,
+          "wrong": 3590,
+          "wrong_share": 0.7433
+        }
+      },
+      "coverage": 0.8548,
+      "pairs": 18924,
+      "right_kept": 1.0,
+      "right_pairs": 13098,
+      "true_pairs": 15322,
+      "wrong_pairs": 5826,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.3079
+    },
+    "103": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 8382,
+          "wrong": 670,
+          "wrong_share": 0.0799
+        },
+        "2": {
+          "pairs": 6030,
+          "wrong": 1482,
+          "wrong_share": 0.2458
+        },
+        "3+": {
+          "pairs": 4714,
+          "wrong": 3570,
+          "wrong_share": 0.7573
+        }
+      },
+      "coverage": 0.8455,
+      "pairs": 19126,
+      "right_kept": 1.0,
+      "right_pairs": 13404,
+      "true_pairs": 15854,
+      "wrong_pairs": 5722,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.2992
+    },
+    "104": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 8422,
+          "wrong": 598,
+          "wrong_share": 0.071
+        },
+        "2": {
+          "pairs": 5648,
+          "wrong": 1448,
+          "wrong_share": 0.2564
+        },
+        "3+": {
+          "pairs": 4100,
+          "wrong": 3222,
+          "wrong_share": 0.7859
+        }
+      },
+      "coverage": 0.8836,
+      "pairs": 18170,
+      "right_kept": 1.0,
+      "right_pairs": 12902,
+      "true_pairs": 14602,
+      "wrong_pairs": 5268,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.2899
+    },
+    "105": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 7014,
+          "wrong": 548,
+          "wrong_share": 0.0781
+        },
+        "2": {
+          "pairs": 4790,
+          "wrong": 1054,
+          "wrong_share": 0.22
+        },
+        "3+": {
+          "pairs": 3096,
+          "wrong": 2056,
+          "wrong_share": 0.6641
+        }
+      },
+      "coverage": 0.8609,
+      "pairs": 14900,
+      "right_kept": 1.0,
+      "right_pairs": 11242,
+      "true_pairs": 13058,
+      "wrong_pairs": 3658,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.2455
+    }
+  },
+  "settings": null,
+  "summary": {
+    "compounding_prediction": {
+      "2": 0.1529,
+      "3+": 0.2204
+    },
+    "coverage": {
+      "max": 0.8836,
+      "mean": 0.8531,
+      "min": 0.8208
+    },
+    "right_kept": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0
+    },
+    "wrong_removed": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0
+    },
+    "wrong_share": {
+      "max": 0.3079,
+      "mean": 0.276,
+      "min": 0.2375
+    },
+    "wrong_share_by_chain_length": {
+      "1": {
+        "max": 0.0889,
+        "mean": 0.0796,
+        "min": 0.071
+      },
+      "2": {
+        "max": 0.2564,
+        "mean": 0.2415,
+        "min": 0.22
+      },
+      "3+": {
+        "max": 0.7859,
+        "mean": 0.7247,
+        "min": 0.6641
+      }
+    }
+  }
+}
