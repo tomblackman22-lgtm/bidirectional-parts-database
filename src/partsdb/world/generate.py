@@ -18,6 +18,7 @@ import csv
 import io
 import json
 import random
+import shutil
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -65,7 +66,7 @@ FREE_TEXT = [
     "as per {ref} but LH only",
     "replaces {ref} - check fitting",
     "use {ref} on later models",
-    "equiv. to {ref} (superseding stock)",
+    "equiv. to {ref} (old stock)",
     "fits as {ref}, see note",
 ]
 
@@ -412,7 +413,9 @@ def _render_row(
             style = OEM_STYLES[[m["make"] for m in w.makes].index(target.make)]
             text = style.regroup(written_number, rng)
             looks = looks or "unusual grouping"
-        if not is_oem or rng.random() < float(p["oem_brand_prefix_rate"]):
+        # Only a maker's own number may be written without its brand.
+        written_is_oem = written_brand in {m["make"] for m in w.makes}
+        if not written_is_oem or rng.random() < float(p["oem_brand_prefix_rate"]):
             text = f"{_brand_case(rng, written_brand)} {text}"
         if rng.random() < float(p["label_rate"]):
             text = f"{rng.choice(LABELS)} {text}"
@@ -586,6 +589,9 @@ def _put(path: Path, text: str) -> None:
 def write(w: World, out_dir: Path) -> None:
     """Write `world/` (inputs) and `truth/` (answers) under out_dir."""
     world, truth = out_dir / WORLD_DIR, out_dir / TRUTH_DIR
+    for folder in (world, truth):  # leave nothing behind from an earlier world
+        if folder.exists():
+            shutil.rmtree(folder)
     notice = "All data in this folder is fictional. No real vehicle, brand or part number.\n"
     _put(world / "README.txt", notice)
     _put(truth / "README.txt", notice + "Answers. Read only by the evaluation.\n")
