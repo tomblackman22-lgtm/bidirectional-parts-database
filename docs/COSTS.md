@@ -7,6 +7,10 @@ Spending cap: £10.00. Prices and the exchange rate are in `config.yaml`.
 
 | Date | Run | Calls | Cost | Running total |
 |---|---|---|---|---|
-| 2026-12-09 | preflight | 1 | £0.0002 | £0.0002 |
+| 2026-12-09 | extract-run1 | 119 | £0.3678 | £0.3678 |
+| 2026-12-09 | extract-run2 | 119 | £0.3673 | £0.7350 |
+| 2026-12-09 | extract-run3 | 119 | £0.3678 | £1.1028 |
+| 2026-12-09 | extract-trial | 10 | £0.0302 | £1.1330 |
+| 2026-12-09 | preflight | 1 | £0.0002 | £1.1331 |
 
-Total: £0.0002 of £10.00.
+Total: £1.1331 of £10.00.
