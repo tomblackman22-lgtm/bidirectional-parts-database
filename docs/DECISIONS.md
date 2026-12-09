@@ -1,0 +1,117 @@
+# Decisions
+
+Each entry gives the decision, the reason and what was considered instead. Newest last.
+
+## Phase 0: data source
+
+**Real data calibrates the generator privately; everything published is fictional (owner's
+decision, 9 Dec 2026, option B below).** The brief said fictional only, with nothing from
+the owner's past work. On 9 Dec the owner said the build should draw on data the owner's own
+business holds. The owner chose option B, which changes brief section D in one respect.
+Real data from the owner's own business may be read on the owner's machine, solely to
+measure aggregate figures that set the fictional generator. Everything else in section D
+stands:
+- no real make, brand, part number, vehicle or fitment in the repo;
+- no data from any employer;
+- no real catalogue standard imitated.
+
+The method is in [PLAN.md](PLAN.md) section 3.1. The options considered:
+   - **A. Fictional only, as briefed.** No real data anywhere. The cleanest repo to make
+     public, but the error rates are invented.
+   - **B. Real data used privately to set the generator. Chosen.** Real catalogues are read
+     on the owner's machine only, to measure things like the mix of number formats, how
+     often cross-references are wrong, and how long chains get. Only those aggregate figures
+     enter the repo, and they set the fictional generator. The published data stays
+     fictional, but its error mix is grounded in reality.
+   - **C. Anonymised real records in the repo.** Real cross-references with names and
+     numbers replaced. The most realistic, but the hardest to make safe. Number formats and
+     chain shapes can identify real brands, and supplier catalogue content may be licensed
+     to the business rather than owned by it. It also conflicts with the block-list and the
+     "fictional data" notice the brief requires on every page.
+
+## Phase 0: setup
+
+**Part-number identity (owner's decision, 9 Dec 2026).** Every number is normalised:
+upper-cased, with hyphens, full stops, spaces and other characters that are not letters or
+digits removed. The raw form is kept beside it. A part's identity is brand plus
+normalised number, so one number used by two brands gives two parts. Proposed with it: a
+`|` separator in the key, so that two different brand and number pairs cannot produce the
+same key. See [PLAN.md](PLAN.md) section 1. Considered: number-only identity. Rejected,
+because different brands reuse numbers. The extra baseline run in PLAN.md section 8
+measures what that rejection is worth.
+
+**Database: SQLite.** It ships with Python, its recursive queries walk chains, and the
+data is small. Considered: DuckDB, which is faster for analysis, but that speed does not
+matter at about ten thousand parts, and it would add a dependency.
+
+**Real names kept out with a hashed block-list.** The brief bans real vehicle makes and
+parts brands anywhere in the repo, so the list that enforces this cannot be committed in
+plain text. It is committed as SHA-256 hashes of lower-cased names, or of their Title and
+UPPER forms for names that are also ordinary words (so the common word passes and the
+brand does not). The hashes do not hide the names, since anyone can hash a guess. They
+only keep the words themselves out of the files. The plain list lives in a git-ignored
+local file. Every run of one to three words in every file version and commit message is
+checked. A known false positive can be allowed per file in `.real-names-allow`.
+Considered: holding the list in a repository secret, as the personal strings are. Rejected,
+because then a fresh clone could not run the check.
+
+**Commit identity.** All commits use the owner's GitHub no-reply address, set in the
+repo's local git config. Merges are made locally and pushed, not with GitHub's merge
+button. CI checks the author and committer address of every commit. On an earlier project,
+merges made on the website were recorded under a personal address. On 9 Dec 2026 the owner
+confirmed that both GitHub settings are on: "Keep my email addresses private" and "Block
+command line pushes that expose my email". The first commit and the test merge on the
+Phase 0 branch both show the no-reply address.
+
+**Personal-data scan without writing the personal data down.** The owner's personal email
+address and employer names are held in a GitHub Actions secret, `PII_PATTERNS`, and
+locally in a git-ignored file. The scan never prints what it matched for those strings, and
+CI fails if the secret is missing. Built-in checks cover email addresses outside an
+allow-list, Windows user paths and UK postcode patterns, over the full history. Considered:
+hashes, as for real names. Rejected here because a short private string can be recovered
+from its hash by guessing, and these strings, unlike brand names, are private.
+
+**Secret scan.** Gitleaks 8.30.1, downloaded as the release binary in CI and run over the
+full history. Actions are pinned to commit SHAs.
+
+**Line endings.** `.gitattributes` forces LF for all text, including CSV, so generated
+files hash the same on Windows and Linux. This makes the "same seed gives identical data"
+test meaningful on both.
+
+**API key.** The code reads `ANTHROPIC_API_KEY`, then `PARTSDB_ANTHROPIC_KEY`. The Claude
+desktop app removes `ANTHROPIC_API_KEY` from the shells it starts, so a project-specific
+name keeps the key in the environment without a key file on disk.
+
+**Model.** `claude-opus-5-5`, set in `config.yaml` and checked against Anthropic's model
+documentation on 2026-12-09: $4 per million input tokens and $20 per million output. It
+is used only for supplier text the rules cannot parse, which should be a small share of a
+few thousand claims. A cheaper model (Claude Haiku 5.5) could do the same job, so
+switching is the owner's call once Phase 2 shows the volume. Server-side refusal fallbacks
+will be added with the extractor in Phase 2. Parsing part-number text is very unlikely to
+trigger a refusal, and the cost ledger must price the fallback model correctly first.
+
+**Costs traced to a ledger.** Every paid call appends a line to `runs/ledger.jsonl` before
+the caller sees the reply. `docs/COSTS.md` is generated from the ledger, and CI fails if
+the two disagree. `preflight` refuses to run once the ledger reaches the cap.
+
+**Resumable paid runs.** Each finished item is appended to a JSONL file as soon as it
+completes, and recorded items are skipped on restart, so nothing paid for is lost or paid
+for twice.
+
+**Figures in documents trace to files.** A figure is followed by a source tag such as
+`<!-- src: results/x.json#h2.removed_mean pct -->`. CI checks that the value matches the
+file at the precision shown. Untagged percentages and money amounts fail the build, except
+in this file, `docs/IDEAS.md` and the generated `docs/COSTS.md`.
+
+**Reused setup.** The CI checks, cost ledger, preflight and resumable-run code come from
+the owner's previous portfolio project, where they were proven. They were adapted rather
+than rewritten, and a check for real names was added.
+
+**Plan approved (owner, 9 Dec 2026).** The owner approved [PLAN.md](PLAN.md) as written,
+including:
+- the `BRAND|NUMBER` identity key;
+- the planted errors;
+- the evidence a link needs before it is validated;
+- the extra "number-only key" baseline run added to the planned runs.
+
+Any later change to the plan is recorded here before it is made.
