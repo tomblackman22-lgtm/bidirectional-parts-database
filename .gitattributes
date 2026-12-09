@@ -1,0 +1,22 @@
+# Force LF line endings for every text file, whatever the platform or git settings.
+* text=auto eol=lf
+
+*.py   text eol=lf
+*.sql  text eol=lf
+*.md   text eol=lf
+*.yaml text eol=lf
+*.yml  text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.csv  text eol=lf
+*.toml text eol=lf
+*.html text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.ps1  text eol=lf
+Makefile text eol=lf
+
+*.png binary
+*.jpg binary
+*.sqlite binary
+*.db binary

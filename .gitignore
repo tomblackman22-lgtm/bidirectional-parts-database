@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Secrets and local-only scan patterns
+.env
+.env.*
+.personal-patterns
+
+# Local build products (generated worlds and databases are rebuilt from a seed)
+*.sqlite
+*.sqlite-journal
+out/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
