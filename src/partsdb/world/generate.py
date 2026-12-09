@@ -376,12 +376,18 @@ def _catalogue(w: World, rng: random.Random, supplier: dict) -> list[dict]:
         if not targets:
             continue
         rng.shuffle(targets)
-        k = int(_pick(rng, p["refs_per_cell"]))
+        k = int(_pick(rng, p["refs_per_part"]))
         refs = targets[:k]
         if len(refs) < k and extra:
             refs += rng.sample(extra, min(len(extra), k - len(refs)))
-        row_id = f"{supplier['supplier'][:3].upper()}{n:05d}"
-        rows.append(_render_row(w, rng, supplier["supplier"], row_id, part, refs))
+        # A part's references are spread over one or more rows, a few numbers per cell.
+        line = 0
+        while refs:
+            size = max(1, int(_pick(rng, p["refs_per_cell"])))
+            chunk, refs = refs[:size], refs[size:]
+            row_id = f"{supplier['supplier'][:3].upper()}{n:05d}-{line}"
+            rows.append(_render_row(w, rng, supplier["supplier"], row_id, part, chunk))
+            line += 1
     return rows
 
 

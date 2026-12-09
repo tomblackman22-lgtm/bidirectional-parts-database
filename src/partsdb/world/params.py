@@ -18,7 +18,9 @@ MEASURED_FILE = "calibration/measured.json"
 
 # Assumed defaults. Each is replaced by a measured value when calibration provides one.
 ASSUMED: dict[str, object] = {
-    # How many numbers one cross-reference cell holds (share of cells).
+    # How many cross-references a listed part has in one catalogue (share of parts).
+    "refs_per_part": {"1": 0.45, "2": 0.25, "3": 0.15, "4": 0.08, "5": 0.07},
+    # How many of those numbers share one cell; the rest go on repeated rows for the part.
     "refs_per_cell": {"1": 0.45, "2": 0.25, "3": 0.15, "4": 0.08, "5": 0.07},
     # How numbers in one cell are separated (share of multi-number cells).
     "separators": {", ": 0.40, "; ": 0.20, " / ": 0.15, "\n": 0.10, " | ": 0.05, "  ": 0.10},
@@ -57,11 +59,22 @@ def load(path: Path | None = None) -> Params:
     path = path or repo_path(MEASURED_FILE)
     measured: dict[str, object] = {}
     if path.exists():
-        measured = json.loads(path.read_text(encoding="utf-8")).get("generator_settings", {})
+        doc = json.loads(path.read_text(encoding="utf-8"))
+        measured = dict(doc.get("generator_settings", {}))
+        observed = doc.get("observations", {}).get("references_per_listed_part")
+        if "refs_per_part" not in measured and observed:
+            folded: dict[str, float] = {}
+            for k, v in observed.items():
+                bucket = str(min(int(k), 5)) if k.isdigit() else "5"
+                folded[bucket] = round(folded.get(bucket, 0) + v, 4)
+            measured["refs_per_part"] = folded
     values, source = {}, {}
     for key, default in ASSUMED.items():
-        if key in measured:
-            values[key], source[key] = measured[key], "measured"
+        value = measured.get(key)
+        if key in ("refs_per_cell", "refs_per_part") and isinstance(value, dict):
+            value = {k: v for k, v in value.items() if k.isdigit()} or None
+        if value is not None:
+            values[key], source[key] = value, "measured"
         else:
             values[key], source[key] = default, "assumed"
     return Params(values, source)
