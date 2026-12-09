@@ -6,3 +6,10 @@ Good ideas that are out of scope for this build. Recorded here, not built.
   dates. The brief uses "cross-reference" only, so this is left out.
 - Let a parts seller set a different confidence threshold per part type, for example
   stricter for safety-critical braking parts than for trim.
+- From the Phase 4 held-out run (not applied: `validator-v1` stays frozen):
+  - Learn each supplier's conventions. A supplier whose sides disagree on nearly every sided
+    part, or whose sizes differ by a steady gap, is translated rather than rejected (owner's
+    stories 7 and 8).
+  - Compare part types through a list of wordings, not exact text (story 6).
+  - Check that the two parts' vehicle lists overlap (build years, trims, body styles) before
+    passing fitment on, and store a replacement as one-way (stories 1, 2, 3 and 5).
