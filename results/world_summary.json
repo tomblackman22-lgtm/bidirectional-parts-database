@@ -1,0 +1,104 @@
+{
+  "fictional": true,
+  "seeds": {
+    "101": {
+      "aftermarket_and_performance_parts": 6111,
+      "catalogue_rows": 8457,
+      "chain_lengths": {
+        "1": 3053,
+        "2": 1704,
+        "3": 400,
+        "4+": 24,
+        "none": 307
+      },
+      "claims": 13796,
+      "copied_claims": 1607,
+      "oem_parts": 1838,
+      "vehicles": 228,
+      "wrong_claim_share": 0.0819,
+      "wrong_claims": 1130
+    },
+    "102": {
+      "aftermarket_and_performance_parts": 6135,
+      "catalogue_rows": 7943,
+      "chain_lengths": {
+        "1": 2233,
+        "2": 1287,
+        "3": 307,
+        "4+": 15,
+        "none": 694
+      },
+      "claims": 12802,
+      "copied_claims": 1514,
+      "oem_parts": 1926,
+      "vehicles": 238,
+      "wrong_claim_share": 0.0783,
+      "wrong_claims": 1002
+    },
+    "103": {
+      "aftermarket_and_performance_parts": 6115,
+      "catalogue_rows": 8931,
+      "chain_lengths": {
+        "1": 2676,
+        "2": 1419,
+        "3": 316,
+        "4+": 19,
+        "none": 522
+      },
+      "claims": 14374,
+      "copied_claims": 1847,
+      "oem_parts": 1948,
+      "vehicles": 246,
+      "wrong_claim_share": 0.0785,
+      "wrong_claims": 1129
+    },
+    "104": {
+      "aftermarket_and_performance_parts": 6053,
+      "catalogue_rows": 8085,
+      "chain_lengths": {
+        "1": 3126,
+        "2": 1558,
+        "3": 229,
+        "4+": 18,
+        "none": 248
+      },
+      "claims": 13114,
+      "copied_claims": 1461,
+      "oem_parts": 1924,
+      "vehicles": 228,
+      "wrong_claim_share": 0.0829,
+      "wrong_claims": 1087
+    },
+    "105": {
+      "aftermarket_and_performance_parts": 6124,
+      "catalogue_rows": 7913,
+      "chain_lengths": {
+        "1": 2628,
+        "2": 1554,
+        "3": 420,
+        "4+": 39,
+        "none": 424
+      },
+      "claims": 12617,
+      "copied_claims": 1372,
+      "oem_parts": 1870,
+      "vehicles": 228,
+      "wrong_claim_share": 0.0801,
+      "wrong_claims": 1011
+    }
+  },
+  "settings_source": {
+    "attr_missing_rate": "assumed",
+    "attr_wrong_rate": "assumed",
+    "claim_error_rate": "assumed",
+    "copy_share": "assumed",
+    "cross_brand_reuse_rate": "assumed",
+    "error_mix": "assumed",
+    "free_text_rate": "assumed",
+    "label_rate": "assumed",
+    "oem_brand_prefix_rate": "assumed",
+    "refs_per_cell": "assumed",
+    "regroup_rate": "assumed",
+    "separators": "assumed"
+  }
+}
