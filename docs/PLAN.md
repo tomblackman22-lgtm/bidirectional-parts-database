@@ -88,6 +88,38 @@ code; a test enforces this.
   match. Suppliers restate attributes, sometimes wrongly.
 - The same seed always produces byte-identical files.
 
+### 3.1 Calibration from real data (owner's decision, 9 Dec 2026)
+
+The generator's settings come from real data held by the owner's own business. That data
+never enters the repository. It works like this:
+
+1. **Sources.** The owner names the folders and files that count, and confirms the
+   business owns them. Anything licensed from a third party, or held for an employer, is
+   left out.
+2. **A separate calibration script** (`calibrate/measure.py`) reads them from a path given
+   in an environment variable. The script is committed; it contains no data and no paths.
+   It runs only on the owner's machine and is never run in CI.
+3. **Aggregates only.** It writes `calibration/measured.json`, which holds:
+   - the share of each numbering style, labelled `style_1` to `style_n`;
+   - the length distribution of normalised numbers;
+   - how many numbers one cell holds;
+   - the separators and labels used;
+   - how often a number appears under more than one brand;
+   - the cross-references per part and chain lengths;
+   - where the data can show it, how often cross-references disagree.
+   No brand, make, part number, model or individual record appears in the file. Small
+   groups (fewer than 20 records) are merged or dropped, so that no figure describes one
+   identifiable item.
+4. **The owner reviews `measured.json`** before it is committed. The real-name and
+   personal-data checks run over it like every other file.
+5. **The generator reads only `measured.json`**, plus its own fictional name and number
+   inventions. Where a real figure cannot be measured, the setting is chosen by hand and
+   marked "assumed" in the file.
+
+What this means for the results: the error mix is realistic, but the fitment, the
+attributes and the errors themselves are still invented. The README will say that the
+hypotheses were tested on fictional data shaped by real figures, not on real data.
+
 ## 4. Planted errors
 
 | Error | What it looks like | Evidence that should catch it |
@@ -205,4 +237,5 @@ share a number across brands, which is the reason for the composite key.
    paid call.
 3. Approve this plan, especially sections 1, 4, 5 and 8.
 4. Approve the real-name block-list (shown in chat, not committed).
-5. Decide the data question in [DECISIONS.md](DECISIONS.md) (open question 1).
+5. Data question: decided on 9 Dec (option B, section 3.1). For Phase 1, the owner names
+   the source folders and confirms the business owns them.

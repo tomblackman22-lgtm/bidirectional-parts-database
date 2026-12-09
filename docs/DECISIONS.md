@@ -2,20 +2,27 @@
 
 Each entry gives the decision, the reason and what was considered instead. Newest last.
 
-## Open questions for the owner
+## Phase 0: data source
 
-1. **Where the data comes from.** The brief says the data is fictional only, and nothing
-   comes from the owner's past work. On 9 Dec the owner said the build uses anonymised
-   sample data drawn from data the owner's own business holds. These two cannot both stand
-   as written. Until the owner decides, the plan stays fictional-only, and nothing from
-   any real catalogue is read or committed. The options:
+**Real data calibrates the generator privately; everything published is fictional (owner's
+decision, 9 Dec 2026, option B below).** The brief said fictional only, with nothing from
+the owner's past work. On 9 Dec the owner said the build should draw on data the owner's own
+business holds. The owner chose option B, which changes brief section D in one respect.
+Real data from the owner's own business may be read on the owner's machine, solely to
+measure aggregate figures that set the fictional generator. Everything else in section D
+stands:
+- no real make, brand, part number, vehicle or fitment in the repo;
+- no data from any employer;
+- no real catalogue standard imitated.
+
+The method is in [PLAN.md](PLAN.md) section 3.1. The options considered:
    - **A. Fictional only, as briefed.** No real data anywhere. The cleanest repo to make
      public, but the error rates are invented.
-   - **B. Real data used privately to set the generator.** Real catalogues are read on the
-     owner's machine only, to measure things like the mix of number formats, how often
-     cross-references are wrong, and how long chains get. Only those aggregate figures enter
-     the repo, and they set the fictional generator. The published data stays fictional, but
-     its error mix is grounded in reality. *Recommended.*
+   - **B. Real data used privately to set the generator. Chosen.** Real catalogues are read
+     on the owner's machine only, to measure things like the mix of number formats, how
+     often cross-references are wrong, and how long chains get. Only those aggregate figures
+     enter the repo, and they set the fictional generator. The published data stays
+     fictional, but its error mix is grounded in reality.
    - **C. Anonymised real records in the repo.** Real cross-references with names and
      numbers replaced. The most realistic, but the hardest to make safe. Number formats and
      chain shapes can identify real brands, and supplier catalogue content may be licensed
