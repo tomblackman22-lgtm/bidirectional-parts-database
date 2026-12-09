@@ -122,7 +122,7 @@ def cmd_heldout(args: argparse.Namespace) -> int:
 def cmd_marking(args: argparse.Namespace) -> int:
     from partsdb.marking import write_pages
 
-    for path in write_pages():
+    for path in write_pages(stages=tuple(args.stage or ("trial", "main"))):
         print(f"Wrote {path}")
     return 0
 
@@ -153,7 +153,8 @@ def main(argv: list[str] | None = None) -> int:
     run.add_argument("mode", choices=["baseline", "baseline-number-only", "validator"])
     run.add_argument("--change", required=True, help="the one change this run makes")
     sub.add_parser("heldout", help="Phase 4: held-out run of the baseline and validator-v1")
-    sub.add_parser("marking", help="Phase 4: write the blind marking pages (after `heldout`)")
+    mk = sub.add_parser("marking", help="Phase 4: write the blind marking pages (after `heldout`)")
+    mk.add_argument("--stage", action="append", choices=["trial", "main"])
     marks = sub.add_parser("marks", help="Phase 4: compare the owner's marks with the truth")
     marks.add_argument("stage", choices=["trial", "main"])
     args = ap.parse_args(argv)

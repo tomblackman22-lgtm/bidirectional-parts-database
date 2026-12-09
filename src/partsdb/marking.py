@@ -23,6 +23,43 @@ MAIN = 30
 SAMPLE_SEED = 11
 
 
+def _vehicle_table(seed: int) -> dict[int, dict]:
+    import csv
+
+    path = repo_path(f"out/{seed}/world/vehicles.csv")
+    with open(path, encoding="utf-8", newline="") as f:
+        return {int(v["vehicle_id"]): v for v in csv.DictReader(f)}
+
+
+def _fits(con, key: str, vehicles: dict[int, dict]) -> list[str]:
+    """The vehicles an OEM part fits, one line per make and model."""
+    by_model: dict[tuple, dict] = {}
+    for (vid,) in con.execute("SELECT vehicle_id FROM oem_fitment WHERE part_key=?", (key,)):
+        v = vehicles[vid]
+        entry = by_model.setdefault((v["make"], v["model"]), {"years": set(), "engines": set()})
+        entry["years"].add((int(v["year_from"]), int(v["year_to"])))
+        entry["engines"].add(v["engine_code"])
+    lines = []
+    for (make, model), e in sorted(by_model.items()):
+        years = ", ".join(f"{a}-{b}" for a, b in sorted(e["years"]))
+        lines.append(f"{make} {model} ({years}), engines {', '.join(sorted(e['engines']))}")
+    return lines
+
+
+def _other_links(con, from_key: str, to_key: str, vehicles: dict[int, dict]) -> list[dict]:
+    """The listed part's other cross-references, with what each OEM number fits."""
+    out = []
+    for (other,) in con.execute(
+        "SELECT DISTINCT to_key FROM claim WHERE from_key=? AND to_key!=? ORDER BY to_key",
+        (from_key, to_key),
+    ):
+        rec = _record(con, other)
+        if rec.get("kind") == "oem":
+            rec["fits"] = _fits(con, other, vehicles)
+        out.append(rec)
+    return out
+
+
 def _record(con, key: str) -> dict:
     row = con.execute(
         "SELECT p.part_key, b.name, b.kind, p.number_raw, p.part_type, p.side, p.dim_a, p.dim_b "
@@ -92,10 +129,18 @@ def select() -> list[dict]:
                 )
             }
             indep = len({source[sid] for sid in sids})
+            vehicles = _vehicle_table(seed)
+            to = _record(con, b)
+            if to.get("kind") == "oem":
+                to["fits"] = _fits(con, b, vehicles)
+            else:
+                to["oem_links"] = [o for o in _other_links(con, b, a, vehicles)
+                                   if o.get("kind") == "oem"]  # fmt: skip
             out.append({
                 "id": f"{stage}-{i:02d}", "stage": stage, "seed": seed, "from_key": a,
-                "to_key": b, "from": _record(con, a), "to": _record(con, b),
+                "to_key": b, "from": _record(con, a), "to": to,
                 "rows": _rows(con, a, b), "independent_suppliers": indep,
+                "other_links": _other_links(con, a, b, vehicles),
             })  # fmt: skip
     for con in cons.values():
         con.close()
@@ -136,6 +181,27 @@ function part(p){
   return `<tr><td>${p.brand} (${p.kind})</td><td>${p.number}${fits}</td><td>${cell(p.part_type)}</td>
     <td>${cell(p.side)}</td><td>${cell(p.dim_a)}</td><td>${cell(p.dim_b)}</td></tr>`;
 }
+function fitsList(lines){
+  return (lines&&lines.length)?"<ul>"+lines.map(x=>`<li>${x}</li>`).join("")+"</ul>":"<p><i>No fitment recorded.</i></p>";
+}
+function fitment(l){
+  if(!("other_links" in l)) return "";
+  let html = "<h2>Vehicle fitment</h2>";
+  html += l.to.fits!==undefined
+    ? `<p><b>The cited part (${l.to.brand} ${l.to.number}) fits:</b></p>${fitsList(l.to.fits)}`
+    : `<p><b>The cited part</b> is not an OEM part, so no fitment of its own is recorded.</p>`
+      + ((l.to.oem_links||[]).length
+        ? `<p><b>OEM parts the cited part is cross-referenced to:</b></p>` + l.to.oem_links.map(o=>`<p>${o.brand} ${o.number}:</p>${fitsList(o.fits)}`).join("")
+        : (l.to.known ? `<p>The cited part has no cross-reference to an OEM part.</p>` : ""));
+  html += `<p><b>The listed part's other cross-references</b> (what the listed part is also said to match):</p>`;
+  if(!l.other_links.length) return html + "<p><i>None.</i></p>";
+  html += l.other_links.map(o=>{
+    const head = `${o.brand} ${o.number}${o.kind?" ("+o.kind+")":""}`;
+    if(!o.known) return `<p>${head}: not in any catalogue or the OEM list.</p>`;
+    return o.fits!==undefined ? `<p>${head}:</p>${fitsList(o.fits)}` : `<p>${head}: not an OEM part.</p>`;
+  }).join("");
+  return html;
+}
 function show(){
   if(i>=LINKS.length){document.getElementById("card").innerHTML="";
     document.getElementById("done").hidden=false;
@@ -154,6 +220,7 @@ function show(){
   <th>Cross-reference text</th></tr>${rows}</table>
   <p>Independent suppliers (rows copied word for word from another supplier count once):
   <b>${l.independent_suppliers}</b></p>
+  ${fitment(l)}
   <textarea id="note" placeholder="Note (optional)"></textarea><br>
   <button onclick="mark(true)">Trustworthy</button>
   <button onclick="mark(false)">Not trustworthy</button>`;
@@ -176,7 +243,7 @@ show();
 """
 
 
-def write_pages(out_dir: Path | None = None) -> list[Path]:
+def write_pages(out_dir: Path | None = None, stages=("trial", "main")) -> list[Path]:
     out_dir = out_dir or repo_path("eval/marking")
     out_dir.mkdir(parents=True, exist_ok=True)
     links = select()
@@ -191,7 +258,7 @@ def write_pages(out_dir: Path | None = None) -> list[Path]:
         ).encode("utf-8")  # fmt: skip
     )
     paths = []
-    for stage in ("trial", "main"):
+    for stage in stages:
         data = [x for x in links if x["stage"] == stage]
         file = f"owner_marks_{stage}.json"
         html = (PAGE.replace("__DATA__", json.dumps(data))
