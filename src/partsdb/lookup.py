@@ -1,4 +1,4 @@
-"""Lookup in both directions (PLAN.md sections 2 and 5).
+"""Lookup in both directions (docs/ARCHITECTURE.md, The lookup).
 
 Enter any part number and get back:
 

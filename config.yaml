@@ -8,7 +8,7 @@ hypotheses:
   h3:
     round_trip_min: 0.99      # share of parts whose OEM round trip returns the start part
 
-# Part-number identity (owner's decision, 9 Dec 2026; docs/PLAN.md section 1).
+# Part-number identity (owner's decision, 9 Dec 2026; docs/ARCHITECTURE.md, Part identity).
 identity:
   key_separator: "|"          # key = BRAND|NUMBER, both normalised
 
@@ -40,7 +40,7 @@ git_identity:
     - 296997766+tomblackman22-lgtm@users.noreply.github.com
     - noreply@github.com   # GitHub's own committer on web merges
 
-# Validator settings (PLAN.md section 5). Each logged run changes one of these, in its own
+# Validator settings (docs/ARCHITECTURE.md, The validator). Each logged run changes one of these, in its own
 # commit, and writes results/validator/runs/NN-*.json. Frozen at the validator-v1 tag.
 validator:
   dim_tolerance: 2       # mm a dimension may differ and still agree

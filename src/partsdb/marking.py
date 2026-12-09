@@ -1,4 +1,4 @@
-"""Blind marking pages for the owner (PLAN.md section 9).
+"""Blind marking pages for the owner (docs/HELDOUT.md, Owner's blind marks).
 
 Draws links from the held-out databases and writes a self-contained HTML page that shows
 one link at a time with the evidence the validator saw, but not its verdict. The owner
