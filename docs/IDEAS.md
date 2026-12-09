@@ -18,3 +18,11 @@ Good ideas that are out of scope for this build. Recorded here, not built.
     within a stated tolerance.
   - Make confidence grow with the number of matching attributes.
   - Weight a match against the OEM part above a match against another aftermarket part.
+- Generator v2: patterns seen in real disc listings the owner shared (December). The listings
+  themselves are not used or kept; only these patterns, to be rebuilt in invented forms:
+  - Front or rear axle as a fit-deciding attribute, working like left and right.
+  - A second size (thickness) that separates parts sharing the first size.
+  - Grade variants: the same brand and sizes with a suffix for a better material or finish.
+    Whether a grade variant is a valid cross-reference is a decision for the parts seller.
+  - Suppliers that leave out attributes, such as the axle, rather than state them.
+  - Number formats with spaces, dots and dashes, and sizes written with a decimal comma.
