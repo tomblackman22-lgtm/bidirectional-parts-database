@@ -710,3 +710,117 @@ def compare_marks(stage: str, out_dir: Path | None = None) -> dict:
         (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
     )
     return result
+
+
+def run_roundtrip(out_dir: Path | None = None) -> dict:
+    """H3 on the held-out seeds (DECISIONS.md, Phase 5), plus every conflict the lookup
+    shows over validated links."""
+    from partsdb.database import connect
+    from partsdb.fitment import all_claims, listed_parts
+    from partsdb.lookup import build_index, conflicts, traced_by, traced_oem
+    from partsdb.validator import Decision, Settings, decide
+
+    frozen = validator_unchanged()
+    if not (frozen["code_unchanged"] and frozen["settings_unchanged"]):
+        raise SystemExit(f"The validator has changed since the tag: {frozen}")
+    cfg = load_config()
+    settings = Settings.from_config(cfg)
+    out_dir = out_dir or repo_path("results/lookup")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    per_seed: dict[str, dict] = {}
+    conflict_rows = []
+    for seed in cfg["seeds"]["heldout"]:
+        con = connect(seed_dir(seed) / "parts.sqlite")
+        group, oem_in = {}, {}
+        with open(
+            seed_dir(seed) / TRUTH_DIR / "part_groups.csv", encoding="utf-8", newline=""
+        ) as f:
+            for r in csv.DictReader(f):
+                group[r["part_key"]] = r["group"]
+                if r["kind"] == "oem":
+                    oem_in.setdefault(r["group"], set()).add(r["part_key"])
+        validated = decide(con, settings)
+        trusted = {(a, b): Decision("validated", 100) for a, bs in all_claims(con).items()
+                   for b in bs}  # fmt: skip
+        parts = listed_parts(con)
+        judged = [p for p in parts if oem_in.get(group.get(p))]
+        seed_result = {"listed_parts": len(parts), "no_true_oem_part": len(parts) - len(judged)}
+        for form, decisions in (("validated", validated), ("all_claims", trusted)):
+            index = build_index(con, decisions)
+            literal = passes = strict = 0
+            fails = {"reaches no OEM part": 0, "reaches only OEM parts outside its group": 0}
+            for p in judged:
+                reached = traced_oem(index, p)
+                literal += all(p in traced_by(index, o) for o in reached)
+                true = oem_in[group[p]]
+                ok = any(o in true and p in traced_by(index, o) for o in reached)
+                passes += ok
+                strict += ok and set(reached) <= true
+                if not ok:
+                    fails["reaches no OEM part" if not reached
+                          else "reaches only OEM parts outside its group"] += 1  # fmt: skip
+            n = len(judged)
+            seed_result[form] = {"round_trip": round(passes / n, 4),
+                                 "strict_round_trip": round(strict / n, 4),
+                                 "literal_round_trip": round(literal / n, 4),
+                                 "failures": fails}  # fmt: skip
+            if form == "validated":
+                in_conflict = 0
+                for p in parts:
+                    found = conflicts(index, traced_oem(index, p))
+                    in_conflict += bool(found)
+                    for c in found:
+                        conflict_rows.append({
+                            "seed": seed, "part": p, "oem_a": c["oem"][0], "oem_b": c["oem"][1],
+                            "why": "; ".join(c["why"]),
+                            "trail_a": " > ".join(c["trails"][0]),
+                            "trail_b": " > ".join(c["trails"][1]),
+                            "same_true_group": group.get(c["oem"][0]) == group.get(c["oem"][1]),
+                        })  # fmt: skip
+                seed_result["parts_in_conflict"] = in_conflict
+            else:
+                seed_result["parts_in_conflict_all_claims"] = sum(
+                    bool(conflicts(index, traced_oem(index, p))) for p in parts
+                )
+        seed_result["judged_parts"] = len(judged)
+        per_seed[str(seed)] = seed_result
+        con.close()
+    summary = {}
+    for form in ("validated", "all_claims"):
+        summary[form] = {
+            m: spread([per_seed[s][form][m] for s in per_seed])
+            for m in ("round_trip", "strict_round_trip", "literal_round_trip")
+        }
+    target = cfg["hypotheses"]["h3"]["round_trip_min"]
+    result = {
+        "fictional": True,
+        "definition": "docs/DECISIONS.md, Phase 5: how H3 is measured",
+        "seeds": cfg["seeds"]["heldout"],
+        "validator": frozen,
+        "commit": _git_commit(),
+        "target": target,
+        "summary": summary,
+        "verdict": {
+            "h3_met_validated": summary["validated"]["round_trip"]["mean"] >= target,
+            "h3_met_on_every_seed_validated": all(
+                per_seed[s]["validated"]["round_trip"] >= target for s in per_seed
+            ),
+            "h3_met_all_claims": summary["all_claims"]["round_trip"]["mean"] >= target,
+        },
+        "conflicts": len(conflict_rows),
+        "parts_in_conflict": spread([per_seed[s]["parts_in_conflict"] for s in per_seed]),
+        "parts_in_conflict_all_claims": spread(
+            [per_seed[s]["parts_in_conflict_all_claims"] for s in per_seed]
+        ),
+        "per_seed": per_seed,
+    }
+    (out_dir / "summary.json").write_bytes(
+        (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    )
+    with open(out_dir / "conflicts.csv", "w", encoding="utf-8", newline="") as f:
+        fields = ["seed", "part", "oem_a", "oem_b", "why", "trail_a", "trail_b",
+                  "same_true_group"]  # fmt: skip
+        w = csv.DictWriter(f, fieldnames=fields, lineterminator="\n")
+        w.writeheader()
+        w.writerows(conflict_rows)
+    return result

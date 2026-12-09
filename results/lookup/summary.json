@@ -1,0 +1,197 @@
+{
+  "commit": "e37705c+uncommitted",
+  "conflicts": 1,
+  "definition": "docs/DECISIONS.md, Phase 5: how H3 is measured",
+  "fictional": true,
+  "parts_in_conflict": {
+    "max": 1,
+    "mean": 0.2,
+    "min": 0
+  },
+  "parts_in_conflict_all_claims": {
+    "max": 432,
+    "mean": 343.6,
+    "min": 282
+  },
+  "per_seed": {
+    "201": {
+      "all_claims": {
+        "failures": {
+          "reaches no OEM part": 667,
+          "reaches only OEM parts outside its group": 150
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.8294,
+        "strict_round_trip": 0.6825
+      },
+      "judged_parts": 4788,
+      "listed_parts": 4788,
+      "no_true_oem_part": 0,
+      "parts_in_conflict": 1,
+      "parts_in_conflict_all_claims": 282,
+      "validated": {
+        "failures": {
+          "reaches no OEM part": 2231,
+          "reaches only OEM parts outside its group": 22
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.5294,
+        "strict_round_trip": 0.5104
+      }
+    },
+    "202": {
+      "all_claims": {
+        "failures": {
+          "reaches no OEM part": 699,
+          "reaches only OEM parts outside its group": 70
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.8269,
+        "strict_round_trip": 0.6281
+      },
+      "judged_parts": 4442,
+      "listed_parts": 4442,
+      "no_true_oem_part": 0,
+      "parts_in_conflict": 0,
+      "parts_in_conflict_all_claims": 317,
+      "validated": {
+        "failures": {
+          "reaches no OEM part": 1678,
+          "reaches only OEM parts outside its group": 19
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.618,
+        "strict_round_trip": 0.5786
+      }
+    },
+    "203": {
+      "all_claims": {
+        "failures": {
+          "reaches no OEM part": 387,
+          "reaches only OEM parts outside its group": 144
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.9046,
+        "strict_round_trip": 0.7289
+      },
+      "judged_parts": 5567,
+      "listed_parts": 5567,
+      "no_true_oem_part": 0,
+      "parts_in_conflict": 0,
+      "parts_in_conflict_all_claims": 389,
+      "validated": {
+        "failures": {
+          "reaches no OEM part": 2402,
+          "reaches only OEM parts outside its group": 27
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.5637,
+        "strict_round_trip": 0.5457
+      }
+    },
+    "204": {
+      "all_claims": {
+        "failures": {
+          "reaches no OEM part": 391,
+          "reaches only OEM parts outside its group": 147
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.9042,
+        "strict_round_trip": 0.7211
+      },
+      "judged_parts": 5618,
+      "listed_parts": 5618,
+      "no_true_oem_part": 0,
+      "parts_in_conflict": 0,
+      "parts_in_conflict_all_claims": 432,
+      "validated": {
+        "failures": {
+          "reaches no OEM part": 2476,
+          "reaches only OEM parts outside its group": 33
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.5534,
+        "strict_round_trip": 0.5317
+      }
+    },
+    "205": {
+      "all_claims": {
+        "failures": {
+          "reaches no OEM part": 446,
+          "reaches only OEM parts outside its group": 165
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.8822,
+        "strict_round_trip": 0.7199
+      },
+      "judged_parts": 5188,
+      "listed_parts": 5188,
+      "no_true_oem_part": 0,
+      "parts_in_conflict": 0,
+      "parts_in_conflict_all_claims": 298,
+      "validated": {
+        "failures": {
+          "reaches no OEM part": 2049,
+          "reaches only OEM parts outside its group": 35
+        },
+        "literal_round_trip": 1.0,
+        "round_trip": 0.5983,
+        "strict_round_trip": 0.5732
+      }
+    }
+  },
+  "seeds": [
+    201,
+    202,
+    203,
+    204,
+    205
+  ],
+  "summary": {
+    "all_claims": {
+      "literal_round_trip": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0
+      },
+      "round_trip": {
+        "max": 0.9046,
+        "mean": 0.8695,
+        "min": 0.8269
+      },
+      "strict_round_trip": {
+        "max": 0.7289,
+        "mean": 0.6961,
+        "min": 0.6281
+      }
+    },
+    "validated": {
+      "literal_round_trip": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0
+      },
+      "round_trip": {
+        "max": 0.618,
+        "mean": 0.5726,
+        "min": 0.5294
+      },
+      "strict_round_trip": {
+        "max": 0.5786,
+        "mean": 0.5479,
+        "min": 0.5104
+      }
+    }
+  },
+  "target": 0.99,
+  "validator": {
+    "code_unchanged": true,
+    "settings_unchanged": true,
+    "tag": "validator-v1"
+  },
+  "verdict": {
+    "h3_met_all_claims": false,
+    "h3_met_on_every_seed_validated": false,
+    "h3_met_validated": false
+  }
+}
