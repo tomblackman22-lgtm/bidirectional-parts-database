@@ -58,7 +58,10 @@ because then a fresh clone could not run the check.
 **Commit identity.** All commits use the owner's GitHub no-reply address, set in the
 repo's local git config. Merges are made locally and pushed, not with GitHub's merge
 button. CI checks the author and committer address of every commit. On an earlier project,
-merges made on the website were recorded under a personal address.
+merges made on the website were recorded under a personal address. On 9 Dec 2026 the owner
+confirmed that both GitHub settings are on: "Keep my email addresses private" and "Block
+command line pushes that expose my email". The first commit and the test merge on the
+Phase 0 branch both show the no-reply address.
 
 **Personal-data scan without writing the personal data down.** The owner's personal email
 address and employer names are held in a GitHub Actions secret, `PII_PATTERNS`, and
