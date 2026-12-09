@@ -101,6 +101,23 @@ def cmd_run(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_heldout(args: argparse.Namespace) -> int:
+    from partsdb.evaluate import run_heldout
+
+    r = run_heldout()
+    print("Wrote results/heldout/")
+    print(json.dumps({k: r[k] for k in ("validator", "verdict")}, indent=2))
+    print(json.dumps(r["summary"], indent=2))
+    print(json.dumps(r["stories"], indent=2))
+    print(
+        json.dumps(
+            {k: r[k] for k in ("wrong_links_accepted_by_type", "right_links_rejected_by_reason")},
+            indent=2,
+        )
+    )
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -117,8 +134,10 @@ def main(argv: list[str] | None = None) -> int:
     run = sub.add_parser("run", help="Phase 3: one logged fitment run over the development seeds")
     run.add_argument("mode", choices=["baseline", "baseline-number-only", "validator"])
     run.add_argument("--change", required=True, help="the one change this run makes")
+    sub.add_parser("heldout", help="Phase 4: held-out run of the baseline and validator-v1")
     args = ap.parse_args(argv)
     commands = {
+        "heldout": cmd_heldout,
         "run": cmd_run,
         "preflight": cmd_preflight,
         "costs": cmd_costs,

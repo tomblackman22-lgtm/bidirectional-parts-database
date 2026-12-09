@@ -16,6 +16,7 @@ identity:
 # after the validator-v1 tag exists (brief, section E5).
 seeds:
   development: [101, 102, 103, 104, 105]
+  heldout: [201, 202, 203, 204, 205]  # created after the validator-v1 tag (Phase 4)
 
 budget:
   cap_gbp: 10.00
