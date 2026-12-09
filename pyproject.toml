@@ -13,6 +13,10 @@ dependencies = [
 partsdb = "partsdb.cli:main"
 
 [dependency-groups]
+# Only for calibrate/measure.py, run privately on the owner's machine.
+calibrate = [
+    "openpyxl>=3.1,<4",
+]
 dev = [
     "pytest>=9.2,<10",
     "ruff>=0.17,<0.18",

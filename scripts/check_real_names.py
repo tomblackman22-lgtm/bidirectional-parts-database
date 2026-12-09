@@ -20,39 +20,28 @@ A known false positive is allowed per file in `.real-names-allow`: one line per 
 from __future__ import annotations
 
 import argparse
-import hashlib
-import re
 import subprocess
 import sys
 from collections.abc import Iterator
-from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-HASH_FILE = ROOT / "scripts" / "real_names.sha256"
+sys.path.insert(0, str(ROOT / "src"))
+
+from partsdb.realnames import (  # noqa: E402
+    HASH_FILE,
+    canonical,
+    load_hashes,
+    scan_text,
+    sha,
+    title_forms,
+)
+
 PLAIN_FILE = ROOT / ".real-names.txt"
 ALLOW_FILE = ROOT / ".real-names-allow"
 MAX_BYTES = 5_000_000
-MAX_WORDS = 3
 
-WORD = re.compile(r"[^\W_](?:[\w&+]*[^\W_])?", re.UNICODE)
-
-
-def sha(text: str) -> str:
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()
-
-
-def words(phrase: str) -> list[str]:
-    return [w for w in WORD.findall(phrase.replace("_", " "))]
-
-
-def canonical(phrase: str) -> str:
-    return " ".join(words(phrase))
-
-
-def title_forms(phrase: str) -> set[str]:
-    base = canonical(phrase)
-    return {base, " ".join(w[:1].upper() + w[1:] for w in base.split()), base.upper()}
+__all__ = ["build", "load_allow", "load_hashes", "scan_text", "sha"]
 
 
 def build(plain: Path = PLAIN_FILE, out: Path = HASH_FILE) -> int:
@@ -74,17 +63,6 @@ def build(plain: Path = PLAIN_FILE, out: Path = HASH_FILE) -> int:
     return len(lines)
 
 
-def load_hashes(path: Path = HASH_FILE) -> tuple[set[str], set[str]]:
-    any_case: set[str] = set()
-    exact: set[str] = set()
-    for line in path.read_text(encoding="utf-8").splitlines():
-        if not line or line.startswith("#"):
-            continue
-        mode, digest = line.split()
-        (any_case if mode == "i" else exact).add(digest)
-    return any_case, exact
-
-
 def load_allow(path: Path = ALLOW_FILE) -> set[tuple[str, str]]:
     if not path.exists():
         return set()
@@ -94,23 +72,6 @@ def load_allow(path: Path = ALLOW_FILE) -> set[tuple[str, str]]:
             file, _, digest = line.partition("\t")
             pairs.add((file.strip(), digest.strip()))
     return pairs
-
-
-@dataclass(frozen=True)
-class Finding:
-    where: str
-    line: int
-    phrase: str
-
-
-def scan_text(where: str, text: str, any_case: set[str], exact: set[str]) -> Iterator[Finding]:
-    for n, line in enumerate(text.splitlines(), start=1):
-        ws = words(line)
-        for size in range(1, MAX_WORDS + 1):
-            for i in range(len(ws) - size + 1):
-                phrase = " ".join(ws[i : i + size])
-                if sha(phrase.lower()) in any_case or sha(phrase) in exact:
-                    yield Finding(where, n, phrase)
 
 
 def git(*args: str) -> bytes:

@@ -115,3 +115,14 @@ including:
 - the extra "number-only key" baseline run added to the planned runs.
 
 Any later change to the plan is recorded here before it is made.
+
+## Phase 1: calibration
+
+**Decision (9 December 2026, owner):** commit `calibration/measured.json` as measured.
+
+The owner reviewed the aggregate figures before they were committed. Eight generator settings now come from the measurement; the rest stay assumed, because the source files do not record which cross-references are wrong.
+
+Known limits, accepted as they are:
+- The double-space separator (about 10% of multi-number cells) may be padding inside a cell rather than a real separator.
+- The make-name prefix rate is probably counted too high, because any leading word of three or more letters is counted as a prefix.
+- With the measured settings, few parts are four or more hops from an OEM number. The chain-length analysis for H1 will therefore combine three hops and four or more into one group.

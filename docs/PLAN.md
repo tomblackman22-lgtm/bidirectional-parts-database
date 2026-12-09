@@ -27,7 +27,7 @@ Every part number is stored twice:
 
 | Raw | Style | `number_norm` |
 |---|---|---|
-| `31.42.6 781 503` | dotted groups | `314267815031` |
+| `31.42.6 781 503` | dotted groups | `31426781503` |
 | `4K0 615 301 A` | space-separated groups | `4K0615301A` |
 | `54302-1AB0A` | hyphenated | `543021AB0A` |
 | `0123456789` | plain digits | `0123456789` |
