@@ -126,3 +126,18 @@ Known limits, accepted as they are:
 - The double-space separator (about 10% of multi-number cells) may be padding inside a cell rather than a real separator.
 - The make-name prefix rate is probably counted too high, because any leading word of three or more letters is counted as a prefix.
 - With the measured settings, few parts are four or more hops from an OEM number. The chain-length analysis for H1 will therefore combine three hops and four or more into one group.
+
+## Phase 3: extraction for loading
+
+**Decision (9 December 2026):** the database loads claims extracted by the rules only. A row the rules cannot read (about 2.4% of rows) is left out and counted in the database (`catalogue_row.extracted = 0`).
+
+- **Option A:** rules plus the model on all five development seeds. This costs about £4.50 now, and about the same again for the held-out seeds in Phase 4, which would take total spend past the £10 cap.
+- **Option B (chosen):** rules only. This costs nothing. Phase 2 found that the rules read no row wrongly, so leaving rows out loses some claims but adds no errors.
+
+## Phase 3: support rule (change to PLAN.md section 5)
+
+**Decision (9 December 2026), made before run 04:** a link can also count as supported when one supplier makes it and its confidence is at least a set level (`single_supplier_min_confidence`).
+
+**Why:** in runs 02 and 03, most of the right fitments the validator lost came from links stated by one supplier with one attribute missing. Across the development seeds there were 6,688 such right links and 42 wrong ones. The plan's rule ("two independent suppliers, or every attribute known and agreeing") left all of them unvalidated.
+
+**Limits:** the level is tuned on the development seeds only, one value per run, and frozen at `validator-v1`. The held-out seeds then test it.
