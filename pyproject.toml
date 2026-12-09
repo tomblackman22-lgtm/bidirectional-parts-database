@@ -39,6 +39,7 @@ select = ["E", "F", "I", "UP", "B", "SIM"]
 [tool.ruff.lint.per-file-ignores]
 # The marking page's HTML and script are one long string.
 "src/partsdb/marking.py" = ["E501"]
+"src/partsdb/site.py" = ["E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
