@@ -102,9 +102,10 @@ def cmd_run(args: argparse.Namespace) -> int:
 
 
 def cmd_heldout(args: argparse.Namespace) -> int:
-    from partsdb.evaluate import run_heldout
+    from partsdb.evaluate import run_heldout, story_breakdown
 
     r = run_heldout()
+    story_breakdown()
     print("Wrote results/heldout/")
     print(json.dumps({k: r[k] for k in ("validator", "verdict")}, indent=2))
     print(json.dumps(r["summary"], indent=2))
@@ -115,6 +116,14 @@ def cmd_heldout(args: argparse.Namespace) -> int:
             indent=2,
         )
     )
+    return 0
+
+
+def cmd_marking(args: argparse.Namespace) -> int:
+    from partsdb.marking import write_pages
+
+    for path in write_pages():
+        print(f"Wrote {path}")
     return 0
 
 
@@ -135,8 +144,10 @@ def main(argv: list[str] | None = None) -> int:
     run.add_argument("mode", choices=["baseline", "baseline-number-only", "validator"])
     run.add_argument("--change", required=True, help="the one change this run makes")
     sub.add_parser("heldout", help="Phase 4: held-out run of the baseline and validator-v1")
+    sub.add_parser("marking", help="Phase 4: write the blind marking pages (after `heldout`)")
     args = ap.parse_args(argv)
     commands = {
+        "marking": cmd_marking,
         "heldout": cmd_heldout,
         "run": cmd_run,
         "preflight": cmd_preflight,

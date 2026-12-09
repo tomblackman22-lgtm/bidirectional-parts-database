@@ -591,3 +591,50 @@ def run_heldout(out_dir: Path | None = None) -> dict:
             writer.writeheader()
             writer.writerows(rows)
     return result
+
+
+def story_breakdown(out_dir: Path | None = None) -> dict:
+    """How often the validator accepted each wrong-link story, split by whether the row
+    sat with the story 7 or story 8 supplier. Uses only the held-out run's output files and
+    the truth; the validator is not run again."""
+    from partsdb.world.heldout import MEASURE_SUPPLIER, SIDE_CONVENTION_SUPPLIER
+
+    out_dir = out_dir or repo_path("results/heldout")
+    accepted = set()
+    with open(out_dir / "wrong_links_accepted.csv", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            accepted.add((int(r["seed"]), r["from_key"], r["to_key"]))
+    counts: dict[str, dict[str, list[int]]] = {}
+    for seed in load_config()["seeds"]["heldout"]:
+        d = seed_dir(seed)
+        with open(d / WORLD_DIR / "suppliers.csv", encoding="utf-8", newline="") as f:
+            names = [r["supplier"] for r in csv.DictReader(f)]
+        odd = {names[SIDE_CONVENTION_SUPPLIER]: "side convention supplier",
+               names[MEASURE_SUPPLIER]: "measured differently supplier"}  # fmt: skip
+        with open(d / TRUTH_DIR / "claims.csv", encoding="utf-8", newline="") as f:
+            for c in csv.DictReader(f):
+                if not c["error_type"].startswith("story"):
+                    continue
+                where = odd.get(c["supplier"], "other suppliers")
+                key = (seed, c["from_key"], part_key(c["written_brand"], c["written_number"]))
+                cell = counts.setdefault(c["error_type"], {}).setdefault(where, [0, 0])
+                cell[0] += 1
+                cell[1] += key in accepted
+    result = {
+        story: {
+            where: {"links": n, "accepted": a, "accepted_share": round(a / n, 4)}
+            for where, (n, a) in sorted(by.items())
+        }
+        for story, by in sorted(counts.items())
+    }
+    ordinary = [result[s]["other suppliers"] for s in ("story1", "story2", "story3", "story5")]
+    links, acc = sum(v["links"] for v in ordinary), sum(v["accepted"] for v in ordinary)
+    result["stories_1_2_3_5_other_suppliers"] = {
+        "links": links,
+        "accepted": acc,
+        "accepted_share": round(acc / links, 4),
+    }
+    (out_dir / "story_breakdown.json").write_bytes(
+        (json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8")
+    )
+    return result
