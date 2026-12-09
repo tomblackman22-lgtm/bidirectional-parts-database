@@ -1,0 +1,92 @@
+{
+  "stories_1_2_3_5_other_suppliers": {
+    "accepted": 139,
+    "accepted_share": 0.9521,
+    "links": 146
+  },
+  "story1": {
+    "measured differently supplier": {
+      "accepted": 5,
+      "accepted_share": 0.122,
+      "links": 41
+    },
+    "other suppliers": {
+      "accepted": 30,
+      "accepted_share": 0.9091,
+      "links": 33
+    },
+    "side convention supplier": {
+      "accepted": 34,
+      "accepted_share": 0.6667,
+      "links": 51
+    }
+  },
+  "story2": {
+    "measured differently supplier": {
+      "accepted": 9,
+      "accepted_share": 0.2143,
+      "links": 42
+    },
+    "other suppliers": {
+      "accepted": 39,
+      "accepted_share": 0.9512,
+      "links": 41
+    },
+    "side convention supplier": {
+      "accepted": 31,
+      "accepted_share": 0.7381,
+      "links": 42
+    }
+  },
+  "story3": {
+    "measured differently supplier": {
+      "accepted": 11,
+      "accepted_share": 0.2292,
+      "links": 48
+    },
+    "other suppliers": {
+      "accepted": 33,
+      "accepted_share": 0.9706,
+      "links": 34
+    },
+    "side convention supplier": {
+      "accepted": 22,
+      "accepted_share": 0.5116,
+      "links": 43
+    }
+  },
+  "story4": {
+    "measured differently supplier": {
+      "accepted": 0,
+      "accepted_share": 0.0,
+      "links": 37
+    },
+    "other suppliers": {
+      "accepted": 0,
+      "accepted_share": 0.0,
+      "links": 46
+    },
+    "side convention supplier": {
+      "accepted": 0,
+      "accepted_share": 0.0,
+      "links": 42
+    }
+  },
+  "story5": {
+    "measured differently supplier": {
+      "accepted": 11,
+      "accepted_share": 0.2157,
+      "links": 51
+    },
+    "other suppliers": {
+      "accepted": 37,
+      "accepted_share": 0.9737,
+      "links": 38
+    },
+    "side convention supplier": {
+      "accepted": 6,
+      "accepted_share": 0.1667,
+      "links": 36
+    }
+  }
+}
