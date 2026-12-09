@@ -81,17 +81,21 @@ def call(
     *,
     effort: str = "medium",
     max_tokens: int = 4000,
+    schema: dict | None = None,
     client=None,
 ) -> Reply:
     """One Messages call with the configured extraction model. Logs the cost before returning."""
     client = client or get_client()
     model = load_config()["models"]["extract"]
+    output_config: dict[str, Any] = {"effort": effort}
+    if schema is not None:
+        output_config["format"] = {"type": "json_schema", "schema": schema}
     resp = client.messages.create(
         model=model,
         max_tokens=max_tokens,
         system=system,
         messages=[{"role": "user", "content": user}],
-        output_config={"effort": effort},
+        output_config=output_config,
     )
     u = resp.usage
     usage = Usage(

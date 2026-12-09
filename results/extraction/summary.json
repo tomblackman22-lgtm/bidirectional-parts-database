@@ -1,0 +1,160 @@
+{
+  "cost": {
+    "gbp_per_1000_claims": 0.0719,
+    "method": "mean cost per model call x rows sent to the model per claim (rules over all rows of the development seeds) x 1,000",
+    "model_calls": 357,
+    "model_usd_total": 1.396,
+    "usd_per_model_call": 0.00391
+  },
+  "fictional": true,
+  "labelled_sample": {
+    "hard": {
+      "rules_plus_model_claims_correct_share": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0
+      }
+    },
+    "hard_rows": 100,
+    "random": {
+      "rows_sent_to_model_share": {
+        "max": 0.0475,
+        "mean": 0.0475,
+        "min": 0.0475
+      },
+      "rules_only_claims_correct_share": {
+        "max": 0.9533,
+        "mean": 0.9533,
+        "min": 0.9533
+      },
+      "rules_plus_model_claims_correct_share": {
+        "max": 1.0,
+        "mean": 1.0,
+        "min": 1.0
+      }
+    },
+    "random_rows": 400,
+    "runs": {
+      "extract-run1": {
+        "hard": {
+          "claims": 100,
+          "model_usd": 0.390064,
+          "rows": 100,
+          "rows_sent_to_model": 100,
+          "rows_sent_to_model_share": 1.0,
+          "rules_only_claims_correct_share": 0.0,
+          "rules_plus_model_claims_correct_share": 1.0
+        },
+        "random": {
+          "claims": 407,
+          "model_usd": 0.075444,
+          "rows": 400,
+          "rows_sent_to_model": 19,
+          "rows_sent_to_model_share": 0.0475,
+          "rules_only_claims_correct_share": 0.9533,
+          "rules_plus_model_claims_correct_share": 1.0
+        }
+      },
+      "extract-run2": {
+        "hard": {
+          "claims": 100,
+          "model_usd": 0.390144,
+          "rows": 100,
+          "rows_sent_to_model": 100,
+          "rows_sent_to_model_share": 1.0,
+          "rules_only_claims_correct_share": 0.0,
+          "rules_plus_model_claims_correct_share": 1.0
+        },
+        "random": {
+          "claims": 407,
+          "model_usd": 0.074744,
+          "rows": 400,
+          "rows_sent_to_model": 19,
+          "rows_sent_to_model_share": 0.0475,
+          "rules_only_claims_correct_share": 0.9533,
+          "rules_plus_model_claims_correct_share": 1.0
+        }
+      },
+      "extract-run3": {
+        "hard": {
+          "claims": 100,
+          "model_usd": 0.391404,
+          "rows": 100,
+          "rows_sent_to_model": 100,
+          "rows_sent_to_model_share": 1.0,
+          "rules_only_claims_correct_share": 0.0,
+          "rules_plus_model_claims_correct_share": 1.0
+        },
+        "random": {
+          "claims": 407,
+          "model_usd": 0.074164,
+          "rows": 400,
+          "rows_sent_to_model": 19,
+          "rows_sent_to_model_share": 0.0475,
+          "rules_only_claims_correct_share": 0.9533,
+          "rules_plus_model_claims_correct_share": 1.0
+        }
+      }
+    },
+    "seed": 101
+  },
+  "model": "claude-opus-5-5",
+  "rules_only_all_rows": {
+    "claims_correct_share": {
+      "max": 0.9784,
+      "mean": 0.9762,
+      "min": 0.9734
+    },
+    "rows_sent_to_model_share": {
+      "max": 0.0268,
+      "mean": 0.0237,
+      "min": 0.0216
+    },
+    "seeds": {
+      "101": {
+        "claims": 13990,
+        "claims_correct_share": 0.9784,
+        "rows": 13741,
+        "rows_correct_share": 0.9784,
+        "rows_sent_to_model_per_claim": 0.02123,
+        "rows_sent_to_model_share": 0.0216
+      },
+      "102": {
+        "claims": 13660,
+        "claims_correct_share": 0.978,
+        "rows": 13413,
+        "rows_correct_share": 0.9782,
+        "rows_sent_to_model_per_claim": 0.02138,
+        "rows_sent_to_model_share": 0.0218
+      },
+      "103": {
+        "claims": 14500,
+        "claims_correct_share": 0.9756,
+        "rows": 14234,
+        "rows_correct_share": 0.9758,
+        "rows_sent_to_model_per_claim": 0.02379,
+        "rows_sent_to_model_share": 0.0242
+      },
+      "104": {
+        "claims": 14026,
+        "claims_correct_share": 0.9758,
+        "rows": 13782,
+        "rows_correct_share": 0.9759,
+        "rows_sent_to_model_per_claim": 0.02367,
+        "rows_sent_to_model_share": 0.0241
+      },
+      "105": {
+        "claims": 13149,
+        "claims_correct_share": 0.9734,
+        "rows": 12927,
+        "rows_correct_share": 0.9732,
+        "rows_sent_to_model_per_claim": 0.02631,
+        "rows_sent_to_model_share": 0.0268
+      }
+    }
+  },
+  "wrong_extractions": {
+    "rules_silent": 0,
+    "sample_runs": 0
+  }
+}

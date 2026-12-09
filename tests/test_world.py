@@ -48,6 +48,14 @@ def test_same_seed_gives_identical_files(world, tmp_path):
     assert digest(tmp_path) == digest(first)
 
 
+def test_rewriting_leaves_no_files_from_an_earlier_world(tmp_path):
+    stale = tmp_path / WORLD_DIR / "catalogues" / "old.csv"
+    stale.parent.mkdir(parents=True)
+    stale.write_text("left over", encoding="utf-8")
+    write(generate(101), tmp_path)
+    assert not stale.exists()
+
+
 def test_different_seeds_give_different_worlds(world, tmp_path):
     _, first = world
     write(generate(102), tmp_path)

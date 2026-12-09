@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import sys
 
@@ -77,6 +78,17 @@ def cmd_generate(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_extraction(args: argparse.Namespace) -> int:
+    from partsdb.evaluate import run_extraction
+
+    result = run_extraction(runs=args.runs, trial=args.trial)
+    if not args.trial:
+        print("Wrote results/extraction/summary.json and results/extraction/wrong.csv")
+        print(json.dumps(result["labelled_sample"]["random"], indent=2))
+        print(json.dumps(result["cost"], indent=2))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -87,8 +99,16 @@ def main(argv: list[str] | None = None) -> int:
     gen = sub.add_parser("generate", help="write the fictional world for one or more seeds")
     gen.add_argument("--seed", type=int, action="append", help="default: the development seeds")
     gen.add_argument("--out", help="parent folder (default: out/)")
+    ext = sub.add_parser("extraction", help="Phase 2: measure extraction (paid model calls)")
+    ext.add_argument("--runs", type=int, default=3, help="model runs over the sample")
+    ext.add_argument("--trial", type=int, default=0, help="only N hard rows, once")
     args = ap.parse_args(argv)
-    commands = {"preflight": cmd_preflight, "costs": cmd_costs, "generate": cmd_generate}
+    commands = {
+        "preflight": cmd_preflight,
+        "costs": cmd_costs,
+        "generate": cmd_generate,
+        "extraction": cmd_extraction,
+    }
     return commands[args.command](args)
 
 

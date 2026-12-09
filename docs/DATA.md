@@ -110,7 +110,7 @@ number under two brands is two parts.
 
 Counts for the five development seeds are in `results/world_summary.json`. For example,
 seed 101 has
-13818<!-- src: results/world_summary.json#seeds.101.claims --> cross-reference claims, of
+13990<!-- src: results/world_summary.json#seeds.101.claims --> cross-reference claims, of
 which
-8.2%<!-- src: results/world_summary.json#seeds.101.wrong_claim_share pct --> are wrong
+7.7%<!-- src: results/world_summary.json#seeds.101.wrong_claim_share pct --> are wrong
 before any checking.
