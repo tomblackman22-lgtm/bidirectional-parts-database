@@ -47,3 +47,4 @@ validator:
   min_independent: 2     # independent suppliers needed for support
   threshold: 0           # least confidence for a validated link
   attributes_from: part  # part: most common value over all rows; row: the claim's own row
+  single_supplier_min_confidence: 75  # one supplier is support at this confidence (null: off)

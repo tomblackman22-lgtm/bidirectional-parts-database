@@ -20,6 +20,8 @@ class Settings:
     min_independent: int = 2  # independent suppliers needed for support
     threshold: int = 0  # least confidence for a validated link
     attributes_from: str = "part"  # part: most common value over all rows; row: claim's row
+    # Also supported: one supplier, confidence at least this (None: off). DECISIONS.md.
+    single_supplier_min_confidence: int | None = None
 
     @classmethod
     def from_config(cls, cfg: dict) -> Settings:
@@ -143,7 +145,12 @@ def decide(con: sqlite3.Connection, s: Settings) -> dict[tuple[str, str], Decisi
         independent = len({source[sid] for sid, _ in claims})
         ev["independent_suppliers"] = independent
         conf += 30 if independent >= s.min_independent else 15
-        supported = independent >= s.min_independent or all_known
+        single = s.single_supplier_min_confidence
+        supported = (
+            independent >= s.min_independent
+            or all_known
+            or (single is not None and min(conf, 100) >= single)
+        )
         status = "validated" if supported and conf >= s.threshold else "unvalidated"
         out[(a, b)] = Decision(status, min(conf, 100), ev)
     return out
