@@ -1,6 +1,6 @@
 # Windows equivalent of the Makefile. Usage: powershell -File make.ps1 <target>
 # Targets: check (default), lint, test, scan, names, emails, numbers, generate, calibrate,
-#          extraction, preflight, costs
+#          extraction, preflight, costs, heldout, roundtrip
 param([string]$Target = "check")
 $ErrorActionPreference = "Stop"
 
@@ -22,6 +22,8 @@ $targets = @{
     extraction = { Invoke-Step uv, run, --locked, partsdb, extraction }
     preflight = { Invoke-Step uv, run, --locked, partsdb, preflight }
     costs     = { Invoke-Step uv, run, --locked, partsdb, costs }
+    heldout   = { Invoke-Step uv, run, --locked, partsdb, heldout }
+    roundtrip = { Invoke-Step uv, run, --locked, partsdb, roundtrip }
 }
 
 if ($Target -eq "check") {

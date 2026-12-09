@@ -1,4 +1,4 @@
-.PHONY: check lint test scan names emails numbers generate calibrate extraction preflight costs
+.PHONY: check lint test scan names emails numbers generate calibrate extraction preflight costs heldout roundtrip
 
 # Everything CI runs that needs no API key. On Windows: powershell -File make.ps1 <target>
 check: lint test scan names emails numbers
@@ -40,3 +40,11 @@ preflight:
 
 costs:
 	uv run --locked partsdb costs
+
+# Phase 4: held-out stories, baseline and validator-v1 (refuses if the validator changed).
+heldout:
+	uv run --locked partsdb heldout
+
+# Phase 5: H3 round trip and conflicts on the held-out seeds (run heldout first).
+roundtrip:
+	uv run --locked partsdb roundtrip
