@@ -1,0 +1,219 @@
+{
+  "change": "one supplier is support at confidence 75 or more",
+  "commit": "e672ba7",
+  "fictional": true,
+  "mode": "validator",
+  "seeds": {
+    "101": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 5968,
+          "wrong": 8,
+          "wrong_share": 0.0013
+        },
+        "2": {
+          "pairs": 3060,
+          "wrong": 12,
+          "wrong_share": 0.0039
+        },
+        "3+": {
+          "pairs": 584,
+          "wrong": 8,
+          "wrong_share": 0.0137
+        }
+      },
+      "coverage": 0.7254,
+      "links": {
+        "rejected": 2859,
+        "unvalidated": 615,
+        "validated": 5663
+      },
+      "pairs": 9612,
+      "right_kept": 0.884,
+      "right_pairs": 9584,
+      "true_pairs": 13212,
+      "wrong_pairs": 28,
+      "wrong_removed": 0.9833,
+      "wrong_share": 0.0029
+    },
+    "102": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6822,
+          "wrong": 6,
+          "wrong_share": 0.0009
+        },
+        "2": {
+          "pairs": 3644,
+          "wrong": 12,
+          "wrong_share": 0.0033
+        },
+        "3+": {
+          "pairs": 736,
+          "wrong": 6,
+          "wrong_share": 0.0082
+        }
+      },
+      "coverage": 0.7295,
+      "links": {
+        "rejected": 1704,
+        "unvalidated": 879,
+        "validated": 7244
+      },
+      "pairs": 11202,
+      "right_kept": 0.8537,
+      "right_pairs": 11178,
+      "true_pairs": 15322,
+      "wrong_pairs": 24,
+      "wrong_removed": 0.9896,
+      "wrong_share": 0.0021
+    },
+    "103": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 7052,
+          "wrong": 2,
+          "wrong_share": 0.0003
+        },
+        "2": {
+          "pairs": 3720,
+          "wrong": 2,
+          "wrong_share": 0.0005
+        },
+        "3+": {
+          "pairs": 778,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.7283,
+      "links": {
+        "rejected": 1764,
+        "unvalidated": 922,
+        "validated": 7396
+      },
+      "pairs": 11550,
+      "right_kept": 0.8618,
+      "right_pairs": 11546,
+      "true_pairs": 15854,
+      "wrong_pairs": 4,
+      "wrong_removed": 0.9982,
+      "wrong_share": 0.0003
+    },
+    "104": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 7212,
+          "wrong": 6,
+          "wrong_share": 0.0008
+        },
+        "2": {
+          "pairs": 3370,
+          "wrong": 18,
+          "wrong_share": 0.0053
+        },
+        "3+": {
+          "pairs": 546,
+          "wrong": 16,
+          "wrong_share": 0.0293
+        }
+      },
+      "coverage": 0.7593,
+      "links": {
+        "rejected": 1669,
+        "unvalidated": 938,
+        "validated": 7753
+      },
+      "pairs": 11128,
+      "right_kept": 0.8609,
+      "right_pairs": 11088,
+      "true_pairs": 14602,
+      "wrong_pairs": 40,
+      "wrong_removed": 0.9827,
+      "wrong_share": 0.0036
+    },
+    "105": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6080,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 3082,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 800,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.7629,
+      "links": {
+        "rejected": 2244,
+        "unvalidated": 556,
+        "validated": 6183
+      },
+      "pairs": 9962,
+      "right_kept": 0.8863,
+      "right_pairs": 9962,
+      "true_pairs": 13058,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    }
+  },
+  "settings": {
+    "attributes_from": "part",
+    "copy_share": 0.5,
+    "dim_tolerance": 2,
+    "min_independent": 2,
+    "single_supplier_min_confidence": 75,
+    "threshold": 0
+  },
+  "summary": {
+    "compounding_prediction": {
+      "2": 0.0013,
+      "3+": 0.002
+    },
+    "coverage": {
+      "max": 0.7629,
+      "mean": 0.7411,
+      "min": 0.7254
+    },
+    "right_kept": {
+      "max": 0.8863,
+      "mean": 0.8693,
+      "min": 0.8537
+    },
+    "wrong_removed": {
+      "max": 1.0,
+      "mean": 0.9908,
+      "min": 0.9827
+    },
+    "wrong_share": {
+      "max": 0.0036,
+      "mean": 0.0018,
+      "min": 0.0
+    },
+    "wrong_share_by_chain_length": {
+      "1": {
+        "max": 0.0013,
+        "mean": 0.0007,
+        "min": 0.0
+      },
+      "2": {
+        "max": 0.0053,
+        "mean": 0.0026,
+        "min": 0.0
+      },
+      "3+": {
+        "max": 0.0293,
+        "mean": 0.0102,
+        "min": 0.0
+      }
+    }
+  }
+}

@@ -30,7 +30,7 @@ UNTAGGED_OK = {"docs/DECISIONS.md", "docs/IDEAS.md", "docs/COSTS.md"}
 NUM = r"-?\d[\d,]*(?:\.\d+)?"
 TAG = re.compile(
     rf"(?P<prefix>[£$])?(?P<num>{NUM})(?P<suffix>%|p)?\s*"
-    r"<!--\s*src:\s*(?P<path>[^#\s]+)#(?P<key>[\w.\-]+)(?P<flags>(?:\s+\w+)*)\s*-->"
+    r"<!--\s*src:\s*(?P<path>[^#\s]+)#(?P<key>[\w.\-+]+)(?P<flags>(?:\s+\w+)*)\s*-->"
 )
 FIGURE = re.compile(rf"(?:[£$]{NUM}|{NUM}\s?%)")
 FENCE = re.compile(r"^\s*(```|~~~)")

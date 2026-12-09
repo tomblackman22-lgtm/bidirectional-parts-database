@@ -1,0 +1,187 @@
+{
+  "change": "every claim trusted",
+  "commit": "ca76193",
+  "fictional": true,
+  "mode": "baseline",
+  "seeds": {
+    "101": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6744,
+          "wrong": 354,
+          "wrong_share": 0.0525
+        },
+        "2": {
+          "pairs": 4180,
+          "wrong": 562,
+          "wrong_share": 0.1344
+        },
+        "3+": {
+          "pairs": 1598,
+          "wrong": 764,
+          "wrong_share": 0.4781
+        }
+      },
+      "coverage": 0.8206,
+      "pairs": 12522,
+      "right_kept": 1.0,
+      "right_pairs": 10842,
+      "true_pairs": 13212,
+      "wrong_pairs": 1680,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.1342
+    },
+    "102": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 7718,
+          "wrong": 358,
+          "wrong_share": 0.0464
+        },
+        "2": {
+          "pairs": 5218,
+          "wrong": 722,
+          "wrong_share": 0.1384
+        },
+        "3+": {
+          "pairs": 2472,
+          "wrong": 1234,
+          "wrong_share": 0.4992
+        }
+      },
+      "coverage": 0.8546,
+      "pairs": 15408,
+      "right_kept": 1.0,
+      "right_pairs": 13094,
+      "true_pairs": 15322,
+      "wrong_pairs": 2314,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.1502
+    },
+    "103": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 8028,
+          "wrong": 318,
+          "wrong_share": 0.0396
+        },
+        "2": {
+          "pairs": 5188,
+          "wrong": 642,
+          "wrong_share": 0.1237
+        },
+        "3+": {
+          "pairs": 2412,
+          "wrong": 1270,
+          "wrong_share": 0.5265
+        }
+      },
+      "coverage": 0.8451,
+      "pairs": 15628,
+      "right_kept": 1.0,
+      "right_pairs": 13398,
+      "true_pairs": 15854,
+      "wrong_pairs": 2230,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.1427
+    },
+    "104": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 8120,
+          "wrong": 300,
+          "wrong_share": 0.0369
+        },
+        "2": {
+          "pairs": 4900,
+          "wrong": 704,
+          "wrong_share": 0.1437
+        },
+        "3+": {
+          "pairs": 2176,
+          "wrong": 1312,
+          "wrong_share": 0.6029
+        }
+      },
+      "coverage": 0.8821,
+      "pairs": 15196,
+      "right_kept": 1.0,
+      "right_pairs": 12880,
+      "true_pairs": 14602,
+      "wrong_pairs": 2316,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.1524
+    },
+    "105": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6790,
+          "wrong": 328,
+          "wrong_share": 0.0483
+        },
+        "2": {
+          "pairs": 4316,
+          "wrong": 582,
+          "wrong_share": 0.1348
+        },
+        "3+": {
+          "pairs": 1782,
+          "wrong": 738,
+          "wrong_share": 0.4141
+        }
+      },
+      "coverage": 0.8608,
+      "pairs": 12888,
+      "right_kept": 1.0,
+      "right_pairs": 11240,
+      "true_pairs": 13058,
+      "wrong_pairs": 1648,
+      "wrong_removed": 0.0,
+      "wrong_share": 0.1279
+    }
+  },
+  "settings": null,
+  "summary": {
+    "compounding_prediction": {
+      "2": 0.0875,
+      "3+": 0.1283
+    },
+    "coverage": {
+      "max": 0.8821,
+      "mean": 0.8526,
+      "min": 0.8206
+    },
+    "right_kept": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0
+    },
+    "wrong_removed": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0
+    },
+    "wrong_share": {
+      "max": 0.1524,
+      "mean": 0.1415,
+      "min": 0.1279
+    },
+    "wrong_share_by_chain_length": {
+      "1": {
+        "max": 0.0525,
+        "mean": 0.0447,
+        "min": 0.0369
+      },
+      "2": {
+        "max": 0.1437,
+        "mean": 0.135,
+        "min": 0.1237
+      },
+      "3+": {
+        "max": 0.6029,
+        "mean": 0.5042,
+        "min": 0.4141
+      }
+    }
+  }
+}

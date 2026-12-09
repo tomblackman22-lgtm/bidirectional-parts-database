@@ -1,0 +1,218 @@
+{
+  "change": "validator as planned",
+  "commit": "ca76193",
+  "fictional": true,
+  "mode": "validator",
+  "seeds": {
+    "101": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 5546,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 2424,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 344,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6293,
+      "links": {
+        "rejected": 3276,
+        "unvalidated": 951,
+        "validated": 4910
+      },
+      "pairs": 8314,
+      "right_kept": 0.7668,
+      "right_pairs": 8314,
+      "true_pairs": 13212,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    },
+    "102": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6058,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 2826,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 538,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6149,
+      "links": {
+        "rejected": 2258,
+        "unvalidated": 1533,
+        "validated": 6036
+      },
+      "pairs": 9422,
+      "right_kept": 0.7196,
+      "right_pairs": 9422,
+      "true_pairs": 15322,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    },
+    "103": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6306,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 2936,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 518,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6156,
+      "links": {
+        "rejected": 2418,
+        "unvalidated": 1398,
+        "validated": 6266
+      },
+      "pairs": 9760,
+      "right_kept": 0.7285,
+      "right_pairs": 9760,
+      "true_pairs": 15854,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    },
+    "104": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6410,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 2622,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 390,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6453,
+      "links": {
+        "rejected": 2270,
+        "unvalidated": 1542,
+        "validated": 6548
+      },
+      "pairs": 9422,
+      "right_kept": 0.7315,
+      "right_pairs": 9422,
+      "true_pairs": 14602,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    },
+    "105": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 5604,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 2332,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 588,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6528,
+      "links": {
+        "rejected": 2692,
+        "unvalidated": 919,
+        "validated": 5372
+      },
+      "pairs": 8524,
+      "right_kept": 0.7584,
+      "right_pairs": 8524,
+      "true_pairs": 13058,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    }
+  },
+  "settings": {
+    "attributes_from": "part",
+    "copy_share": 0.5,
+    "dim_tolerance": 0,
+    "min_independent": 2,
+    "threshold": 0
+  },
+  "summary": {
+    "compounding_prediction": {
+      "2": 0.0,
+      "3+": 0.0
+    },
+    "coverage": {
+      "max": 0.6528,
+      "mean": 0.6316,
+      "min": 0.6149
+    },
+    "right_kept": {
+      "max": 0.7668,
+      "mean": 0.741,
+      "min": 0.7196
+    },
+    "wrong_removed": {
+      "max": 1.0,
+      "mean": 1.0,
+      "min": 1.0
+    },
+    "wrong_share": {
+      "max": 0.0,
+      "mean": 0.0,
+      "min": 0.0
+    },
+    "wrong_share_by_chain_length": {
+      "1": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0
+      },
+      "2": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0
+      },
+      "3+": {
+        "max": 0.0,
+        "mean": 0.0,
+        "min": 0.0
+      }
+    }
+  }
+}

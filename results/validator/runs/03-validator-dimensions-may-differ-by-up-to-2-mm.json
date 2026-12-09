@@ -1,0 +1,218 @@
+{
+  "change": "dimensions may differ by up to 2 mm",
+  "commit": "69daf47",
+  "fictional": true,
+  "mode": "validator",
+  "seeds": {
+    "101": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 5780,
+          "wrong": 8,
+          "wrong_share": 0.0014
+        },
+        "2": {
+          "pairs": 2674,
+          "wrong": 12,
+          "wrong_share": 0.0045
+        },
+        "3+": {
+          "pairs": 424,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6705,
+      "links": {
+        "rejected": 2859,
+        "unvalidated": 1003,
+        "validated": 5275
+      },
+      "pairs": 8878,
+      "right_kept": 0.817,
+      "right_pairs": 8858,
+      "true_pairs": 13212,
+      "wrong_pairs": 20,
+      "wrong_removed": 0.9881,
+      "wrong_share": 0.0023
+    },
+    "102": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6336,
+          "wrong": 2,
+          "wrong_share": 0.0003
+        },
+        "2": {
+          "pairs": 3066,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 592,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6521,
+      "links": {
+        "rejected": 1704,
+        "unvalidated": 1621,
+        "validated": 6502
+      },
+      "pairs": 9994,
+      "right_kept": 0.7631,
+      "right_pairs": 9992,
+      "true_pairs": 15322,
+      "wrong_pairs": 2,
+      "wrong_removed": 0.9991,
+      "wrong_share": 0.0002
+    },
+    "103": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6660,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 3238,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 602,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.6623,
+      "links": {
+        "rejected": 1764,
+        "unvalidated": 1513,
+        "validated": 6805
+      },
+      "pairs": 10500,
+      "right_kept": 0.7837,
+      "right_pairs": 10500,
+      "true_pairs": 15854,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    },
+    "104": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 6776,
+          "wrong": 6,
+          "wrong_share": 0.0009
+        },
+        "2": {
+          "pairs": 2870,
+          "wrong": 18,
+          "wrong_share": 0.0063
+        },
+        "3+": {
+          "pairs": 468,
+          "wrong": 16,
+          "wrong_share": 0.0342
+        }
+      },
+      "coverage": 0.6899,
+      "links": {
+        "rejected": 1669,
+        "unvalidated": 1623,
+        "validated": 7068
+      },
+      "pairs": 10114,
+      "right_kept": 0.7821,
+      "right_pairs": 10074,
+      "true_pairs": 14602,
+      "wrong_pairs": 40,
+      "wrong_removed": 0.9827,
+      "wrong_share": 0.004
+    },
+    "105": {
+      "by_chain_length": {
+        "1": {
+          "pairs": 5872,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "2": {
+          "pairs": 2624,
+          "wrong": 0,
+          "wrong_share": 0.0
+        },
+        "3+": {
+          "pairs": 680,
+          "wrong": 0,
+          "wrong_share": 0.0
+        }
+      },
+      "coverage": 0.7027,
+      "links": {
+        "rejected": 2244,
+        "unvalidated": 970,
+        "validated": 5769
+      },
+      "pairs": 9176,
+      "right_kept": 0.8164,
+      "right_pairs": 9176,
+      "true_pairs": 13058,
+      "wrong_pairs": 0,
+      "wrong_removed": 1.0,
+      "wrong_share": 0.0
+    }
+  },
+  "settings": {
+    "attributes_from": "part",
+    "copy_share": 0.5,
+    "dim_tolerance": 2,
+    "min_independent": 2,
+    "threshold": 0
+  },
+  "summary": {
+    "compounding_prediction": {
+      "2": 0.001,
+      "3+": 0.0016
+    },
+    "coverage": {
+      "max": 0.7027,
+      "mean": 0.6755,
+      "min": 0.6521
+    },
+    "right_kept": {
+      "max": 0.817,
+      "mean": 0.7925,
+      "min": 0.7631
+    },
+    "wrong_removed": {
+      "max": 1.0,
+      "mean": 0.994,
+      "min": 0.9827
+    },
+    "wrong_share": {
+      "max": 0.004,
+      "mean": 0.0013,
+      "min": 0.0
+    },
+    "wrong_share_by_chain_length": {
+      "1": {
+        "max": 0.0014,
+        "mean": 0.0005,
+        "min": 0.0
+      },
+      "2": {
+        "max": 0.0063,
+        "mean": 0.0022,
+        "min": 0.0
+      },
+      "3+": {
+        "max": 0.0342,
+        "mean": 0.0068,
+        "min": 0.0
+      }
+    }
+  }
+}

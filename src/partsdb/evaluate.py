@@ -300,3 +300,142 @@ def run_extraction(runs: int = 3, trial: int = 0, call=None, out_dir: Path | Non
         writer.writeheader()
         writer.writerows(rules_wrong + model_wrong)
     return result
+
+
+# ---------------------------------------------------------------- Phase 3: fitment
+
+
+def true_fitment(seed: int, fit: dict[str, set[int]]) -> dict[str, set[int]]:
+    """The vehicles each part truly fits: the OEM-level fitment of every OEM part in its
+    equivalence group."""
+    groups: dict[str, str] = {}
+    members: dict[str, list[str]] = {}
+    with open(seed_dir(seed) / TRUTH_DIR / "part_groups.csv", encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            groups[r["part_key"]] = r["group"]
+            members.setdefault(r["group"], []).append(r["part_key"])
+    by_group = {g: set().union(*(fit.get(k, set()) for k in ks)) for g, ks in members.items()}
+    return {k: by_group[g] for k, g in groups.items()}
+
+
+def bucket(hops: int) -> str:
+    return str(hops) if hops < 3 else "3+"
+
+
+def measure(derived: dict[str, dict[int, int]], truth: dict[str, set[int]]) -> dict:
+    pairs = wrong = 0
+    true_total = sum(len(truth.get(p, ())) for p in derived)
+    by_len: dict[str, list[int]] = {b: [0, 0] for b in ("1", "2", "3+")}
+    wrong_pairs, right_pairs = set(), set()
+    for part, vehicles in derived.items():
+        true = truth.get(part, set())
+        for v, hops in vehicles.items():
+            pairs += 1
+            bad = v not in true
+            wrong += bad
+            by_len[bucket(hops)][0] += 1
+            by_len[bucket(hops)][1] += bad
+            (wrong_pairs if bad else right_pairs).add((part, v))
+    return {
+        "pairs": pairs,
+        "wrong_pairs": wrong,
+        "right_pairs": pairs - wrong,
+        "true_pairs": true_total,
+        "wrong_share": round(wrong / pairs, 4) if pairs else 0.0,
+        "coverage": round((pairs - wrong) / true_total, 4) if true_total else 0.0,
+        "by_chain_length": {
+            b: {"pairs": n, "wrong": w, "wrong_share": round(w / n, 4) if n else None}
+            for b, (n, w) in by_len.items()
+        },
+        "_wrong": wrong_pairs,
+        "_right": right_pairs,
+    }
+
+
+def _git_commit() -> str:
+    import subprocess
+
+    try:
+        out = subprocess.run(["git", "rev-parse", "--short", "HEAD"], capture_output=True,
+                             text=True, cwd=repo_path("."), check=True)  # fmt: skip
+        status = ["git", "status", "--porcelain", "--", "src", "config.yaml"]
+        dirty = subprocess.run(status, capture_output=True, text=True, cwd=repo_path(".")).stdout
+        return out.stdout.strip() + ("+uncommitted" if dirty.strip() else "")
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown"
+
+
+def run_fitment(mode: str, change: str, seeds: list[int] | None = None,
+                out_dir: Path | None = None) -> dict:  # fmt: skip
+    """One logged run: build each seed's database, derive fitment and measure it.
+
+    mode: baseline | baseline-number-only | validator
+    """
+    from partsdb.database import build, connect
+    from partsdb.fitment import baseline, derive, listed_parts, oem_fitment
+    from partsdb.validator import Settings, decide, save, validated_edges
+
+    cfg = load_config()
+    seeds = seeds or cfg["seeds"]["development"]
+    settings = Settings.from_config(cfg)
+    per_seed = {}
+    for seed in seeds:
+        con = connect(build(seed_dir(seed)))
+        fit = oem_fitment(con)
+        truth = true_fitment(seed, fit)
+        base = measure(baseline(con), truth)
+        if mode == "baseline":
+            m = base
+        elif mode == "baseline-number-only":
+            m = measure(baseline(con, "number"), truth)
+        elif mode == "validator":
+            decisions = decide(con, settings)
+            save(con, "current", decisions)
+            m = measure(derive(validated_edges(decisions), fit, listed_parts(con)), truth)
+            statuses = Counter(d.status for d in decisions.values())
+            m["links"] = dict(sorted(statuses.items()))
+        else:
+            raise ValueError(mode)
+        con.close()
+        m["wrong_removed"] = round(1 - len(m["_wrong"] & base["_wrong"]) / len(base["_wrong"]), 4)
+        m["right_kept"] = round(len(m["_right"] & base["_right"]) / len(base["_right"]), 4)
+        per_seed[str(seed)] = {k: v for k, v in m.items() if not k.startswith("_")}
+
+    def over(key: str) -> dict:
+        return spread([v[key] for v in per_seed.values()])
+
+    def over_len(b: str) -> dict:
+        vals = [v["by_chain_length"][b]["wrong_share"] for v in per_seed.values()]
+        return (
+            spread([x for x in vals if x is not None]) if any(x is not None for x in vals) else {}
+        )
+
+    p1 = statistics.mean(v["by_chain_length"]["1"]["wrong_share"] for v in per_seed.values())
+    result = {
+        "fictional": True,
+        "mode": mode,
+        "change": change,
+        "commit": _git_commit(),
+        "settings": settings.__dict__ if mode == "validator" else None,
+        "seeds": per_seed,
+        "summary": {
+            "wrong_share": over("wrong_share"),
+            "coverage": over("coverage"),
+            "wrong_removed": over("wrong_removed"),
+            "right_kept": over("right_kept"),
+            "wrong_share_by_chain_length": {b: over_len(b) for b in ("1", "2", "3+")},
+            # What simple compounding of the one-hop error rate would predict.
+            "compounding_prediction": {
+                "2": round(1 - (1 - p1) ** 2, 4),
+                "3+": round(1 - (1 - p1) ** 3, 4),
+            },
+        },
+    }
+    out_dir = out_dir or repo_path("results/validator/runs")
+    out_dir.mkdir(parents=True, exist_ok=True)
+    n = len(list(out_dir.glob("*.json")))
+    slug = "".join(c if c.isalnum() else "-" for c in change.lower()).strip("-")[:50]
+    path = out_dir / f"{n:02d}-{mode}-{slug}.json"
+    path.write_bytes((json.dumps(result, indent=2, sort_keys=True) + "\n").encode("utf-8"))
+    result["path"] = path.as_posix()
+    return result
