@@ -189,3 +189,9 @@ Both are reported over validated links (`validator-v1`) and over all claims as s
   is now [ARCHITECTURE.md](ARCHITECTURE.md) (Part identity), section 2 its Data model and
   section 5 its Validator. The plan itself can be read at the tag:
   `git show validator-v1:docs/PLAN.md`.
+- **Real-name block-list approved** (owner, 9 December 2026), with additions: eight more
+  makes, twelve more parts brands, and the names of catalogue standards and marketplaces
+  that the brief rules out, so that none is mentioned by accident. One proposed addition, a
+  two-letter brand, was dropped: it matched a group inside an invented part number in the
+  extraction logs, and any two-letter name would keep doing so. The list now has 300 hashes
+  and the full history passes.
