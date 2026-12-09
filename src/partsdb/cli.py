@@ -89,6 +89,18 @@ def cmd_extraction(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_run(args: argparse.Namespace) -> int:
+    from partsdb.evaluate import run_fitment
+
+    r = run_fitment(args.mode, args.change)
+    s = r["summary"]
+    print(f"Wrote {r['path']}")
+    for key in ("wrong_share", "coverage", "wrong_removed", "right_kept"):
+        print(f"{key}: mean {s[key]['mean']} (range {s[key]['min']} to {s[key]['max']})")
+    print("wrong share by chain length:", json.dumps(s["wrong_share_by_chain_length"]))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
@@ -102,8 +114,12 @@ def main(argv: list[str] | None = None) -> int:
     ext = sub.add_parser("extraction", help="Phase 2: measure extraction (paid model calls)")
     ext.add_argument("--runs", type=int, default=3, help="model runs over the sample")
     ext.add_argument("--trial", type=int, default=0, help="only N hard rows, once")
+    run = sub.add_parser("run", help="Phase 3: one logged fitment run over the development seeds")
+    run.add_argument("mode", choices=["baseline", "baseline-number-only", "validator"])
+    run.add_argument("--change", required=True, help="the one change this run makes")
     args = ap.parse_args(argv)
     commands = {
+        "run": cmd_run,
         "preflight": cmd_preflight,
         "costs": cmd_costs,
         "generate": cmd_generate,

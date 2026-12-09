@@ -38,3 +38,12 @@ git_identity:
   allowed_committer_emails:
     - 296997766+tomblackman22-lgtm@users.noreply.github.com
     - noreply@github.com   # GitHub's own committer on web merges
+
+# Validator settings (PLAN.md section 5). Each logged run changes one of these, in its own
+# commit, and writes results/validator/runs/NN-*.json. Frozen at the validator-v1 tag.
+validator:
+  dim_tolerance: 0       # mm a dimension may differ and still agree
+  copy_share: 0.5        # identical-row share above which two suppliers count as one
+  min_independent: 2     # independent suppliers needed for support
+  threshold: 0           # least confidence for a validated link
+  attributes_from: part  # part: most common value over all rows; row: the claim's own row
