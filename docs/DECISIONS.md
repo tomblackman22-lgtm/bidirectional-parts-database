@@ -147,3 +147,14 @@ Known limits, accepted as they are:
 **Decision (9 December 2026, owner):** no `validator-v2`. The project continues with `validator-v1` as tested on the held-out seeds.
 
 After the trial marks, the owner pointed out that attributes should do more of the work. The attributes that decide fit vary by part type. More matching attributes should mean more confidence. A match against the OEM part is worth more than a match against another aftermarket part, because the OEM part is the most accurate source. These ideas are recorded in [IDEAS.md](IDEAS.md) and are not built. Building them would need new development runs and fresh held-out seeds.
+
+## Phase 5: how H3 is measured (recorded before the held-out run)
+
+**Problem.** Taken literally, "the round trip through the OEM part returns the starting part" cannot fail inside one lookup. The lookup goes from a part to the OEM parts it reaches and back to every part that reaches that OEM part, over the same links. So any part reached on the way out is found again on the way back. The test `test_both_directions_agree` checks this; it is a property of correct code, not a finding.
+
+**Decision.** The round trip goes through the part's **true** OEM part, as a buyer would make it: they start from the OEM number on their car and expect to find the part, then start from the part and expect to reach that OEM number. For each listed aftermarket or performance part whose true equivalence group contains an OEM part:
+
+- **Round trip passes** if the lookup from the part reaches at least one OEM part in its true group, and the lookup from that OEM part returns the part.
+- **Strict round trip** also requires that the part reaches no OEM part outside its true group.
+
+Both are reported over validated links (`validator-v1`) and over all claims as stated (the baseline), as the mean and range over the five held-out seeds. The literal round trip is also reported, to show that it is 100%. Parts whose true group has no OEM part are counted and left out. The validator code and settings must match the tag, as in Phase 4.
