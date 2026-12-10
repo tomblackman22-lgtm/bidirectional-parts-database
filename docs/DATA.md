@@ -26,7 +26,8 @@ without any real data entering the repository ([DECISIONS.md](DECISIONS.md), Pha
    variable. It contains no data and no paths, runs only on the owner's machine and never
    in CI.
 3. **Aggregates only.** It writes `calibration/measured.json`: the share of each numbering
-   style (labelled `style_1` to `style_n`), the length of normalised numbers, how many
+   style (described by shape only: plain digits, spaced, dotted, hyphenated, letter prefix or
+   mixed), the length of normalised numbers, how many
    numbers one cell holds, the separators and labels used, how often a number appears under
    more than one brand, and cross-references per part. No brand, make, part number, model
    or record appears in it, and groups under 20 records are merged or dropped.
